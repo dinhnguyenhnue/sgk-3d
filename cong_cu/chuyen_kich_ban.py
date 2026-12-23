@@ -1,0 +1,100 @@
+"""Chuyển kịch bản video (lesson.json + timing.json) thành sach/tin-du-lieu.js.
+Chạy lại khi kịch bản thay đổi: python -X utf8 cong_cu/chuyen_kich_ban.py"""
+import glob, json, re
+from pathlib import Path
+
+G = Path(__file__).parent.parent
+NGUON = "D:/AI/Make-AI-video/Tin_hoc"
+LOAI = {"flow": "f", "compare": "s", "cards": "c", "term": "k", "code": "m", "sheet": "b", "blocks": "l", "timeline": "t", "netmap": "n"}
+
+
+def nhan(i):
+    return str(i.get("label") or i.get("text") or i.get("code") or "")
+
+
+def tach(s):
+    return re.sub(r"[^\w\s]", " ", str(s).lower()).split()
+
+
+def moc(ds, sc, a):
+    """Giây (tính từ đầu cảnh) mà lời đọc nhắc tới từng ý, để mô hình chạy theo lời."""
+    w = sc["words"]
+    k = [re.sub(r"[^\w]", "", x["k"]) for x in w]
+    ra = []
+    for at in ds:
+        n = 1
+        if isinstance(at, list):
+            at, n = at
+        p, dem, t = tach(at or ""), 0, None
+        for i in range(len(k) - len(p) + 1 if p else 0):
+            if k[i:i + len(p)] == p:
+                dem += 1
+                if dem == n:
+                    t = w[i]["t"] - a[0]
+                    break
+        ra.append(t)
+    m = len(ra)
+    for i, t in enumerate(ra):
+        if t is None:
+            ra[i] = a[1] * (i + 0.6) / (m + 0.4)
+        if i and ra[i] < ra[i - 1] + 0.3:
+            ra[i] = ra[i - 1] + 0.3
+    return [round(min(t, a[1] - 0.2), 2) for t in ra]
+
+
+def canh(s, tg, sc):
+    k = LOAI[s["kind"]]
+    a = tg.get(s["id"])
+    c = {"k": k, "h": s.get("title") or s.get("term") or "", "x": s["text"], "a": a}
+    ds = {"s": lambda: [s["left"].get("at"), s["right"].get("at")], "k": lambda: [s.get("def_at")], "b": lambda: [t.get("at") for t in s["steps"]],
+          "n": lambda: [i.get("at") for i in (s.get("nodes") or s["items"])]}.get(k, lambda: [i.get("at") for i in s["items"]])()
+    if a and ds:
+        c["tm"] = moc(ds, sc[s["id"]], a)
+    if k in "fc":
+        c["i"] = [[i.get("icon", "star"), nhan(i)] for i in s["items"]]
+    elif k == "t":
+        c["i"] = [[i.get("icon", "star"), nhan(i), str(i.get("year", ""))] for i in s["items"]]
+    elif k == "n":
+        c["i"] = [[i.get("dev") or i.get("icon", "computer"), nhan(i)] for i in (s.get("nodes") or s["items"])]
+    elif k == "s":
+        c["i"] = [[s[x].get("icon", "star"), nhan(s[x]), str(s[x].get("desc", ""))] for x in ("left", "right")]
+    elif k == "k":
+        c["i"] = [[s.get("icon", "book"), s["term"], s["def"]]]
+    elif k == "m":
+        c["i"] = [i.get("code", "") for i in s["items"]]
+        c["r"] = [o["text"] for o in s.get("output") or []]
+    elif k == "b":
+        c["i"] = s["cells"]
+        c["v"] = s["range"]
+        c["st"] = [{x: y for x, y in t.items() if x not in ("at", "paste_at")} for t in s["steps"]]
+    elif k == "l":
+        c["i"] = [[i["cat"], i["text"], i.get("indent", 0)] for i in s["items"]]
+    return c
+
+
+ra = {}
+for p in sorted(glob.glob(NGUON + "/Lop_*/Bai_*")):
+    m = re.search(r"Lop_(\d+)[\\/]Bai_(\d+[ab]?)(_KHMT|_UD)?", p)
+    ma = f"{m[1]}.{m[2]}{ {'_KHMT': 'k', '_UD': 'u'}.get(m[3], '') }"
+    j = json.load(open(p + "/lesson.json", encoding="utf8"))
+    t = {s["id"]: s for s in json.load(open(p + "/timing.json", encoding="utf8"))["scenes"]}
+    tg = {k: [round(s["start"], 2), round(s["duration"], 2)] for k, s in t.items()}
+    b = {"t": j["title"], "o": j["objectives"], "b": [], "q": [], "am": 1}
+    for s in j["scenes"]:
+        k = s["kind"]
+        if k == "hook":
+            b["d"] = {"h": s["title"], "x": s["text"], "i": [[i.get("icon", "star"), nhan(i)] for i in s["items"]], "a": tg[s["id"]]}
+        elif k == "quiz":
+            b["q"].append([s["question"], s["options"], s["answer"], re.sub(r"^Đáp án [A-D]\s*[:,.]\s*", "", s["answer_text"])])
+        elif k == "recap":
+            b["r"] = [nhan(i) for i in s["items"]]
+            w = [x["k"] for x in t[s["id"]]["words"]]
+            cat = next((t[s["id"]]["words"][n]["t"] for n in range(len(w) - 1) if w[n] == "theo" and w[n + 1].startswith("dõi")), None)
+            a = tg[s["id"]]
+            b["ra"] = [a[0], round(min(a[1], cat - (0 if cat < a[0] else a[0])) - 0.1, 2)] if cat else a
+        elif k in LOAI and s["id"] != "goals":
+            b["b"].append(canh(s, tg, t))
+    b.setdefault("d", {"h": j["title"], "x": "", "i": b["b"][0].get("i", [])[:3] if isinstance(b["b"][0].get("i"), list) and b["b"][0]["k"] in "fcts" else [["question", "Em nghĩ sao?"]], "a": None})
+    ra[ma] = b
+(G / "sach/tin-du-lieu.js").write_text("/* Sinh tự động từ kịch bản video bằng cong_cu/chuyen_kich_ban.py, đừng sửa tay */\nwindow.TIN=" + json.dumps(ra, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf8")
+print(len(ra), "bài", sum(len(b["b"]) for b in ra.values()), "cảnh; thời gian chốt mẫu:", ra["6.01"]["ra"], [k for k, b in ra.items() if b["ra"][1] < 2])
