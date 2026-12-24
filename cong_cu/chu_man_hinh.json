@@ -1,0 +1,3183 @@
+{
+ "3.01": {
+  "quiz1": {
+   "goc": "d6a8f4",
+   "v": "Đây là điều Minh biết được về An nên là thông tin. Minh muốn kết bạn với An mới là quyết định."
+  },
+  "quiz2": {
+   "goc": "63f91b",
+   "v": "Em nghe tiếng còi bằng tai nên đó là âm thanh."
+  }
+ },
+ "3.02": {
+  "quiz1": {
+   "goc": "18dd4b",
+   "v": "Bộ não suy nghĩ và ra quyết định. Mắt và tai chỉ thu nhận thông tin."
+  },
+  "quiz2": {
+   "goc": "1fc7a0",
+   "v": "Đèn nhận ra trời đã tối, xử lí thông tin đó rồi tự bật sáng."
+  }
+ },
+ "3.03": {
+  "quiz1": {
+   "goc": "c2385f",
+   "v": "Bàn phím có các phím chữ và số để gõ. Chuột để chỉ và nháy, loa để phát tiếng."
+  },
+  "quiz2": {
+   "goc": "f5b1ea",
+   "v": "Dây hở có thể làm em bị điện giật. Không chạm vào, gọi ngay người lớn."
+  }
+ },
+ "3.04": {
+  "quiz1": {
+   "goc": "28c509",
+   "v": "Khoảng cách 50 đến 80 cm giúp mắt đỡ mỏi. Gần quá hại mắt, xa quá không đọc rõ."
+  },
+  "quiz2": {
+   "goc": "d2fa19",
+   "v": "Nhấn nhanh hai lần là nháy đúp. Kéo thả là nhấn giữ rồi kéo đi."
+  }
+ },
+ "3.05": {
+  "quiz1": {
+   "goc": "25d255",
+   "v": "Gờ nổi ở phím F và J giúp hai ngón trỏ tìm đúng chỗ mà không cần nhìn."
+  },
+  "quiz2": {
+   "goc": "3951a3",
+   "v": "Ngón trỏ tay phải đặt ở phím J. Phím F dành cho ngón trỏ tay trái."
+  }
+ },
+ "3.06": {
+  "quiz1": {
+   "goc": "06d11a",
+   "v": "Trình duyệt web như Chrome, Edge mở trang web khi em gõ địa chỉ."
+  },
+  "quiz2": {
+   "goc": "5e2987",
+   "v": "Đóng lại để không xem tiếp nội dung xấu, rồi báo để người lớn giúp em."
+  }
+ },
+ "3.07": {
+  "quiz1": {
+   "goc": "21a368",
+   "v": "Đồ vật có chỗ riêng thì khi cần em tìm thấy ngay."
+  },
+  "quiz2": {
+   "goc": "7b864c",
+   "v": "Từ điển xếp theo vần chữ cái, nên biết chữ đầu là biết tìm ở đoạn nào."
+  }
+ },
+ "3.08": {
+  "quiz1": {
+   "goc": "dc5e72",
+   "v": "Mỗi bài văn, bức tranh, bài hát em lưu trong máy là một tệp."
+  },
+  "quiz2": {
+   "goc": "f94561",
+   "v": "Thư mục giống ngăn kéo, chứa được tệp và thư mục con. Tệp thì không chứa được thư mục."
+  }
+ },
+ "3.09": {
+  "quiz1": {
+   "goc": "9e9361",
+   "v": "Chọn thư mục rồi nhấn F2 để đổi tên. Phím Delete dùng để xoá."
+  },
+  "quiz2": {
+   "goc": "198cae",
+   "v": "Xoá thư mục là xoá luôn mọi thứ bên trong, nên phải xem kĩ trước khi xoá."
+  }
+ },
+ "3.10": {
+  "quiz1": {
+   "goc": "80ba3a",
+   "v": "Người xấu có thể lợi dụng địa chỉ nhà. Em không trả lời và kể ngay cho bố mẹ."
+  },
+  "quiz2": {
+   "goc": "e90c96",
+   "v": "Ai có mật khẩu đều vào được tài khoản của em, nên mật khẩu phải giữ kín nhất."
+  }
+ },
+ "3.11": {
+  "quiz1": {
+   "goc": "075f99",
+   "v": "New Slide thêm một trang chiếu mới. Save để lưu bài, Esc để thoát trình chiếu."
+  },
+  "quiz2": {
+   "goc": "66d574",
+   "v": "F5 chiếu bài ra toàn màn hình. Muốn thoát thì nhấn Esc."
+  }
+ },
+ "3.13": {
+  "quiz1": {
+   "goc": "8dee78",
+   "v": "Ngón trỏ đặt ở nút trái vì em nháy nút này nhiều nhất. Ngón giữa đặt ở nút phải."
+  },
+  "quiz2": {
+   "goc": "4fe4fe",
+   "v": "Lăn nút cuộn ở giữa chuột thì trang web chạy lên, chạy xuống."
+  }
+ },
+ "3.14": {
+  "quiz1": {
+   "goc": "8491b5",
+   "v": "Phải có nước chanh trong cốc rồi mới thêm đường, nước và khuấy đều."
+  },
+  "quiz2": {
+   "goc": "7b12b5",
+   "v": "Việc nhỏ dễ hiểu, dễ làm. Làm xong từng việc nhỏ là xong việc lớn."
+  }
+ },
+ "3.15": {
+  "quiz1": {
+   "goc": "8009c5",
+   "v": "Phần đứng sau chữ “nếu” là điều kiện. Mặc áo ấm là việc làm khi trời lạnh."
+  },
+  "quiz2": {
+   "goc": "1feab9",
+   "v": "Đèn xanh thì được đi, nhưng em vẫn phải quan sát để chắc chắn xe đã dừng."
+  }
+ },
+ "3.16": {
+  "quiz1": {
+   "goc": "d82eaf",
+   "v": "Máy tính giúp chèn ảnh, gõ chữ. Nghĩ ý tưởng và quyết định là việc của em."
+  },
+  "quiz2": {
+   "goc": "0070a5",
+   "v": "Phải biết đã có gì, cần tạo gì thì mới chia việc và làm đúng được."
+  }
+ },
+ "4.01": {
+  "quiz1": {
+   "goc": "b6a065",
+   "v": "Trò chơi là chương trình chạy trong máy nên là phần mềm. Bàn phím, máy in chạm vào được nên là phần cứng."
+  },
+  "quiz2": {
+   "goc": "706225",
+   "v": "Phần mềm ra lệnh cho phần cứng. Không có phần mềm, máy không biết phải làm gì."
+  }
+ },
+ "4.02": {
+  "quiz1": {
+   "goc": "1a4c2f",
+   "v": "Tay trái: ngón út gõ phím 1, áp út gõ 2, ngón giữa gõ 3, ngón trỏ gõ 4 và 5."
+  },
+  "quiz2": {
+   "goc": "74576c",
+   "v": "Ngón tay luôn về hàng phím cơ sở để lần gõ sau bắt đầu từ đúng chỗ."
+  }
+ },
+ "4.03": {
+  "quiz1": {
+   "goc": "a98711",
+   "v": "Bài hát em nghe bằng tai nên là âm thanh. Văn bản để đọc, hình ảnh để nhìn."
+  },
+  "quiz2": {
+   "goc": "518f97",
+   "v": "Con trỏ thành bàn tay báo rằng chỗ đó nháy vào được để sang trang khác."
+  }
+ },
+ "4.04": {
+  "quiz1": {
+   "goc": "462734",
+   "v": "Google tìm các trang web theo từ khoá em gõ, nên gọi là máy tìm kiếm."
+  },
+  "quiz2": {
+   "goc": "38487d",
+   "v": "Từ khoá nói đủ việc cần tìm và loài hoa. Chỉ gõ “hoa” hay “cây” thì kết quả quá chung."
+  }
+ },
+ "4.05": {
+  "quiz1": {
+   "goc": "ebe3c1",
+   "v": "Ctrl+C rồi Ctrl+V tạo thêm một bản. Ctrl+X rồi Ctrl+V thì chuyển hẳn sang chỗ khác."
+  },
+  "quiz2": {
+   "goc": "5aef5f",
+   "v": "Tệp vừa xoá nằm trong Recycle Bin, giống thùng rác, em lấy lại được."
+  }
+ },
+ "4.06": {
+  "quiz1": {
+   "goc": "cd7a63",
+   "v": "Phần mềm có phí phải mua bản quyền. Bản bẻ khoá là dùng trái phép."
+  },
+  "quiz2": {
+   "goc": "b0c39b",
+   "v": "Hỏi người lớn trước để biết phần mềm có an toàn và có được phép dùng không."
+  }
+ },
+ "4.07": {
+  "telex": {
+   "goc": "83e8ab",
+   "x": "Bật Unikey, chọn kiểu gõ Telex. Gõ aa được chữ â, gõ dd được chữ đ. Thêm chữ s là dấu sắc, thêm chữ f là dấu huyền."
+  },
+  "quiz1": {
+   "goc": "718132",
+   "v": "Kiểu Telex: gõ dd được đ, gõ aa được â."
+  },
+  "quiz2": {
+   "goc": "33d63d",
+   "v": "New Slide trong thẻ Home thêm trang chiếu mới. Pictures dùng để chèn ảnh."
+  }
+ },
+ "4.08": {
+  "quiz1": {
+   "goc": "9e4fe5",
+   "v": "Nút B để in đậm, I để in nghiêng, U để gạch chân."
+  },
+  "quiz2": {
+   "goc": "143edf",
+   "v": "Nền tối cần chữ sáng thì mới nổi rõ. Chữ xanh đậm hay đen sẽ chìm vào nền."
+  }
+ },
+ "4.09": {
+  "quiz1": {
+   "goc": "4e8fc8",
+   "v": "Thẻ Transitions chứa các hiệu ứng khi chuyển từ trang này sang trang khác."
+  },
+  "quiz2": {
+   "goc": "5695f5",
+   "v": "F5 bắt đầu trình chiếu, còn Esc để thoát."
+  }
+ },
+ "4.10": {
+  "quiz1": {
+   "goc": "4e3890",
+   "v": "Backspace xoá chữ bên trái con trỏ, Delete xoá chữ bên phải."
+  },
+  "quiz2": {
+   "goc": "9cc5dd",
+   "v": "Giữ phím Shift rồi gõ chữ cái thì được chữ hoa. Enter là xuống đoạn mới."
+  }
+ },
+ "4.11": {
+  "quiz1": {
+   "goc": "5cc486",
+   "v": "Đổi chỗ là di chuyển: Ctrl+X để cắt, Ctrl+V để dán vào chỗ mới. Dùng Ctrl+C thì câu cũ vẫn còn."
+  },
+  "quiz2": {
+   "goc": "361461",
+   "v": "Save As lưu thành tệp tên khác nên bản gốc còn nguyên. Save thì ghi đè lên bản gốc."
+  }
+ },
+ "4.12": {
+  "quiz1": {
+   "goc": "43a278",
+   "v": "Hàng phím cơ sở là chỗ đặt tay. Quen hàng này rồi mới vươn sang hàng khác."
+  },
+  "quiz2": {
+   "goc": "6bbef0",
+   "v": "Gõ đúng trước thì tay quen phím, tốc độ sẽ tăng dần."
+  }
+ },
+ "4.13": {
+  "quiz1": {
+   "goc": "36c989",
+   "v": "Lá cờ xanh chạy chương trình, nút tròn đỏ dừng chương trình."
+  },
+  "quiz2": {
+   "goc": "f7f654",
+   "v": "Nhân vật di chuyển, nói chuyện trên sân khấu. Vùng lập trình là chỗ ghép lệnh."
+  }
+ },
+ "4.14": {
+  "quiz1": {
+   "goc": "782285",
+   "v": "Nhóm Chuyển động màu xanh lam. Sự kiện màu vàng, Hiển thị màu tím."
+  },
+  "quiz2": {
+   "goc": "94f4f0",
+   "v": "Kéo khối lệnh trả về khu vực danh sách lệnh thì khối đó bị xoá."
+  }
+ },
+ "4.15": {
+  "quiz1": {
+   "goc": "9187b5",
+   "v": "Có kịch bản thì biết cần nhân vật nào, cảnh nào và ghép lệnh theo thứ tự nào."
+  },
+  "quiz2": {
+   "goc": "689661",
+   "v": "Phông nền là cảnh phía sau sân khấu, nên muốn đổi cảnh thì chọn phông nền."
+  }
+ },
+ "4.16": {
+  "quiz1": {
+   "goc": "703096",
+   "v": "Lệnh này làm chó quay mặt về phía bướm, rồi mới di chuyển tới."
+  },
+  "quiz2": {
+   "goc": "f88cb9",
+   "v": "Tệp Scratch có đuôi .sb3. Đuôi .docx là văn bản, .pptx là bài trình chiếu."
+  }
+ },
+ "5.01": {
+  "quiz1": {
+   "goc": "d9b1ab",
+   "v": "Bức tranh em vẽ trên máy là một sản phẩm số do em tạo ra."
+  },
+  "quiz2": {
+   "goc": "1f76f3",
+   "v": "Gọi video là trò chuyện, gửi và nhận thông tin với người ở xa."
+  }
+ },
+ "5.02": {
+  "quiz1": {
+   "goc": "391669",
+   "v": "Kính lúp là biểu tượng của ô tìm kiếm. Ngôi nhà thường đưa em về trang chủ."
+  },
+  "quiz2": {
+   "goc": "474205",
+   "v": "Báo xếp bài theo chuyên mục, nên tin thể thao nằm trong chuyên mục Thể thao."
+  }
+ },
+ "5.03": {
+  "quiz1": {
+   "goc": "e0c9a1",
+   "v": "Biết rõ mình cần gì thì mới chọn đúng từ khoá và chọn đúng kết quả."
+  },
+  "quiz2": {
+   "goc": "96fa93",
+   "v": "Từ khoá nói đủ ba ý: giờ mở cửa, bảo tàng, Hà Nội, nên kết quả đúng ngay thứ cần tìm."
+  }
+ },
+ "5.04": {
+  "quiz1": {
+   "goc": "c4d7fd",
+   "v": "Thư mục như ngăn kéo, chứa được tệp và thư mục con. Tệp không chứa được tệp khác."
+  },
+  "quiz2": {
+   "goc": "8fcaab",
+   "v": "Tên thư mục cho biết ngay bên trong là tranh, lần sau dễ tìm lại."
+  }
+ },
+ "5.05": {
+  "quiz1": {
+   "goc": "5b282d",
+   "v": "Bài thơ thuộc về tác giả. Ghi tên và nguồn là tôn trọng bản quyền."
+  },
+  "quiz2": {
+   "goc": "52491c",
+   "v": "Tin nhắn là chuyện riêng. Xem khi bạn chưa cho phép là xâm phạm riêng tư."
+  }
+ },
+ "5.06": {
+  "quiz1": {
+   "goc": "62de7b",
+   "v": "Nút I là in nghiêng, phím tắt Ctrl+I. B là in đậm, U là gạch chân."
+  },
+  "quiz2": {
+   "goc": "5e0002",
+   "v": "Wrap Text quyết định chữ nằm quanh ảnh thế nào. Font Color đổi màu chữ, Font Size đổi cỡ chữ."
+  }
+ },
+ "5.07": {
+  "quiz1": {
+   "goc": "6d2792",
+   "v": "Ctrl+X cắt đoạn văn khỏi chỗ cũ, Ctrl+V dán vào chỗ mới. Dùng Ctrl+C thì chỗ cũ vẫn còn."
+  },
+  "quiz2": {
+   "goc": "7a76d1",
+   "v": "Máy cần biết em muốn sao chép phần nào, nên phải chọn, tức là bôi đen đoạn đó trước."
+  }
+ },
+ "5.08": {
+  "quiz1": {
+   "goc": "8bd3b0",
+   "v": "Công cụ tô màu đổ màu vào cả vùng kín. Cục tẩy để xoá, chèn chữ để viết."
+  },
+  "quiz2": {
+   "goc": "d13bd0",
+   "v": "Ctrl+Z quay lại ngay trước nét vừa vẽ, các nét khác vẫn còn."
+  }
+ },
+ "5.09": {
+  "quiz1": {
+   "goc": "c793dd",
+   "v": "Có ý tưởng và thông điệp thì mới biết vẽ hình gì, chọn màu gì."
+  },
+  "quiz2": {
+   "goc": "d0e7bf",
+   "v": "Nhìn tên tệp là biết nội dung áp phích. Tên abc hay 1 thì không nói lên gì."
+  }
+ },
+ "5.10": {
+  "quiz1": {
+   "goc": "fa2d12",
+   "v": "Tuần tự nghĩa là xong lệnh trên mới tới lệnh dưới."
+  },
+  "quiz2": {
+   "goc": "6aaee0",
+   "v": "Lá cờ xanh chạy chương trình, nút đỏ để dừng."
+  }
+ },
+ "5.11": {
+  "quiz1": {
+   "goc": "3c268a",
+   "v": "Lệnh này lặp mãi tới khi bấm dừng. Lệnh lặp lại 10 lần chỉ chạy đúng 10 lần."
+  },
+  "quiz2": {
+   "goc": "9f2d10",
+   "v": "Không phải ghép đi ghép lại các khối giống nhau, muốn sửa chỉ sửa một chỗ."
+  }
+ },
+ "5.12": {
+  "quiz1": {
+   "goc": "1b90c8",
+   "v": "Đi mãi không dừng thì dùng lệnh liên tục. Lệnh lặp lại 10 lần sẽ dừng sau 10 lần."
+  },
+  "quiz2": {
+   "goc": "c89fee",
+   "v": "Đổi qua lại giữa các trang phục làm chân mèo trông như đang bước."
+  }
+ },
+ "5.13": {
+  "quiz1": {
+   "goc": "ad9050",
+   "v": "Mang áo mưa hay không tuỳ vào điều kiện trời mưa, nên là rẽ nhánh."
+  },
+  "quiz2": {
+   "goc": "27946a",
+   "v": "Điều kiện đúng thì làm nhánh này, sai thì làm nhánh kia, không bao giờ làm cả hai."
+  }
+ },
+ "5.14": {
+  "quiz1": {
+   "goc": "a4997f",
+   "v": "Thay đổi một lượng 1 là cộng thêm 1 vào giá trị cũ. Đặt thành 1 thì điểm luôn bằng 1."
+  },
+  "quiz2": {
+   "goc": "155f2d",
+   "v": "Lệnh hỏi và đợi cất lời em gõ vào biến trả lời để dùng tiếp."
+  }
+ },
+ "5.15": {
+  "ops": {
+   "goc": "ed5e34",
+   "x": "Nhóm Các phép toán màu xanh lá có phép cộng (+), trừ (−), nhân (*), chia (/) và các phép so sánh lớn hơn (>), bằng (=), nhỏ hơn (<)."
+  },
+  "prog": {
+   "goc": "8a23f2",
+   "x": "Khi bấm cờ xanh, mèo hỏi cạnh dài bao nhiêu. Đặt biến Canh thành câu trả lời. Rồi mèo nói kết quả của biểu thức Canh * 4, chính là chu vi.",
+   "h": "Chu vi = *Canh \\* 4*"
+  },
+  "area": {
+   "goc": "f0f2bf",
+   "x": "Ví dụ, tính diện tích tam giác vuông: khối bên trong Dài * Rộng được tính trước, rồi khối bên ngoài chia 2 được tính sau."
+  },
+  "recap": {
+   "r": [
+    "Phép toán *+ − \\* /*, so sánh",
+    "Biểu thức dùng *biến và số*",
+    "Lồng nhau: *trong trước, ngoài sau*"
+   ]
+  },
+  "quiz1": {
+   "goc": "56ce4d",
+   "v": "Canh bằng 5 nên Canh * 4 là 5 × 4 = 20, đúng bằng chu vi hình vuông."
+  },
+  "quiz2": {
+   "goc": "b7e941",
+   "v": "Khối lồng bên trong được tính trước, giống phép tính trong ngoặc."
+  }
+ },
+ "5.16": {
+  "ball": {
+   "goc": "754f18",
+   "x": "Lệnh cho bóng: liên tục rơi xuống bằng cách thay đổi y một lượng −5. Nếu chạm mèo thì cộng 1 điểm và bóng quay lên trên ở vị trí ngẫu nhiên."
+  },
+  "quiz2": {
+   "goc": "baabfb",
+   "op": [
+    "x một lượng 5",
+    "y một lượng −5",
+    "kích thước"
+   ],
+   "v": "Số y là độ cao. Giảm y thì bóng đi xuống, còn x chỉ đổi trái phải."
+  },
+  "mo_dau": {
+   "h": "Trò chơi *mèo bắt bóng* bắt đầu từ đâu?",
+   "x": "Một quả bóng rơi từ trên cao, chú mèo chạy qua chạy lại để đón. Trò chơi ấy được làm ra như thế nào? Việc đầu tiên phải làm là gì?",
+   "i": [
+    [
+     "game",
+     "Mèo bắt bóng"
+    ],
+    [
+     "code",
+     "Ghép lệnh"
+    ],
+    [
+     "question",
+     "Làm gì trước?"
+    ]
+   ],
+   "doc": "Một quả bóng rơi từ trên cao, chú mèo chạy qua chạy lại để đón. Trò chơi ấy được làm ra như thế nào? Việc đầu tiên phải làm là gì?",
+   "a": [
+    0,
+    7.14,
+    "5.16-mo_dau"
+   ]
+  },
+  "quiz1": {
+   "goc": "0ce838",
+   "v": "Kịch bản cho biết cần nhân vật nào, biến nào và mỗi nhân vật làm gì."
+  }
+ },
+ "6.01": {
+  "quiz1": {
+   "goc": "3a2715",
+   "v": "USB dùng để lưu trữ dữ liệu nên là vật mang tin. Nội dung bài trình chiếu mới cho em thông tin."
+  },
+  "quiz2": {
+   "goc": "73877d",
+   "v": "Con số 39 độ là dữ liệu. Hiểu ra rằng mình đang sốt mới là thông tin."
+  }
+ },
+ "6.02": {
+  "quiz1": {
+   "goc": "8dd04d",
+   "v": "CPU tính toán và xử lí. Bàn phím để nhập, màn hình để hiện kết quả."
+  },
+  "quiz2": {
+   "goc": "90c0a4",
+   "v": "Ghi vào vở là giữ thông tin lại để dùng về sau, tức là lưu trữ."
+  }
+ },
+ "6.03": {
+  "hook": {
+   "goc": "4114d3",
+   "x": "Con người dùng chữ, số, hình ảnh, âm thanh để diễn đạt. Nhưng máy tính chỉ làm việc với hai kí hiệu 0 và 1. Làm sao máy hiểu được mọi thứ?"
+  },
+  "encode": {
+   "goc": "71fac8",
+   "x": "Hãy mã hoá số 4 trong dãy từ 0 đến 7. Chia đôi dãy, số 4 ở nửa phải, ghi 1. Chia đôi tiếp, số 4 ở nửa trái, ghi 0. Lần cuối, vẫn ở nửa trái, ghi 0. Vậy số 4 được mã hoá thành 100."
+  },
+  "bit": {
+   "goc": "e5cb67",
+   "x": "Mỗi kí hiệu 0 hoặc 1 gọi là một bit, viết tắt của binary digit. Bit là đơn vị nhỏ nhất dùng để lưu trữ thông tin."
+  },
+  "units": {
+   "goc": "98d2ec",
+   "x": "8 bit tạo thành 1 Byte. 1 Kilobyte (KB) bằng 1024 Byte. Cứ thế, Megabyte (MB), Gigabyte (GB), Terabyte (TB), mỗi bậc gấp 1024 lần bậc trước."
+  },
+  "myth": {
+   "goc": "926e97",
+   "x": "Nhiều người nghĩ 1 KB bằng 1000 Byte, đó chỉ là cách làm tròn. Theo hệ nhị phân của máy tính, 1 KB bằng 1024 Byte."
+  },
+  "quiz1": {
+   "goc": "f6ce1c",
+   "v": "Ghép 8 bit lại thành 1 Byte. Còn 1024 là số Byte trong 1 KB."
+  },
+  "quiz2": {
+   "goc": "a5efd0",
+   "v": "1 GB bằng 1024 MB, 1 MB bằng 1024 KB, nên Gigabyte lớn nhất."
+  }
+ },
+ "6.04": {
+  "quiz1": {
+   "goc": "d64a93",
+   "v": "Router nối các máy và dẫn đường cho dữ liệu. Máy tính, máy in, điện thoại mới là thiết bị đầu cuối."
+  },
+  "quiz2": {
+   "goc": "973989",
+   "v": "Nhiều máy dùng chung một máy in là chia sẻ thiết bị, tiết kiệm chi phí."
+  }
+ },
+ "6.05": {
+  "quiz1": {
+   "goc": "3a3c47",
+   "v": "Internet nối hàng triệu mạng trên thế giới lại với nhau, không phải một chiếc máy hay một phần mềm."
+  },
+  "quiz2": {
+   "goc": "fd6baf",
+   "v": "Người xem phản hồi lại được người đăng, tức là trao đổi hai chiều."
+  }
+ },
+ "6.06": {
+  "quiz1": {
+   "goc": "519ea4",
+   "v": "Chrome dùng để mở trang web. Word soạn văn bản, Paint để vẽ."
+  },
+  "quiz2": {
+   "goc": "0c407c",
+   "v": "Internet là hạ tầng nối các máy. Web là một trong các dịch vụ chạy trên đó, như thư điện tử."
+  }
+ },
+ "6.07": {
+  "quiz1": {
+   "goc": "81c16d",
+   "v": "Google tìm trang web theo từ khoá. Word và Paint là phần mềm ứng dụng trên máy."
+  },
+  "quiz2": {
+   "goc": "7d3339",
+   "v": "Dấu ngoặc kép buộc máy tìm đúng cả cụm, không tách rời từng từ."
+  }
+ },
+ "6.08": {
+  "address": {
+   "goc": "1fa09a",
+   "x": "Địa chỉ thư gồm ba phần: tên người dùng, kí hiệu @ (đọc là a còng) bắt buộc phải có, và tên nhà cung cấp dịch vụ. Ví dụ: an.nguyen@gmail.com."
+  },
+  "quiz1": {
+   "goc": "5c6190",
+   "v": "Địa chỉ đúng có tên người dùng, kí hiệu @ và tên nhà cung cấp dịch vụ."
+  },
+  "quiz2": {
+   "goc": "f48ae7",
+   "v": "Không đăng xuất thì người dùng máy sau đọc được thư của em."
+  }
+ },
+ "6.09": {
+  "password": {
+   "goc": "c3b3e6",
+   "x": "Mật khẩu như 123456 rất dễ đoán. Mật khẩu mạnh nên dài, có chữ hoa, chữ thường, số và kí hiệu. Và không cho ai biết mật khẩu."
+  },
+  "quiz1": {
+   "goc": "a7a1a9",
+   "v": "Mật khẩu này dài, có chữ hoa, chữ thường, số và kí hiệu nên khó đoán."
+  },
+  "quiz2": {
+   "goc": "741777",
+   "v": "Đây là chiêu lừa lấy mật khẩu. Không nơi trao thưởng nào cần mật khẩu của em."
+  }
+ },
+ "6.10": {
+  "quiz1": {
+   "goc": "5a07e4",
+   "v": "Chủ đề chính nằm giữa để các nhánh toả ra mọi phía."
+  },
+  "quiz2": {
+   "goc": "ea3dce",
+   "v": "Từ khoá ngắn giúp nhìn là nhớ. Viết cả đoạn văn thì sơ đồ rối."
+  }
+ },
+ "6.11": {
+  "quiz1": {
+   "goc": "aac7d2",
+   "v": "Nút căn giữa luôn đặt chữ đúng giữa, dù em đổi cỡ chữ. Gõ phím cách thì sẽ lệch."
+  },
+  "quiz2": {
+   "goc": "56b207",
+   "v": "Orientation trong thẻ Layout cho chọn giấy đứng hay ngang."
+  }
+ },
+ "6.12": {
+  "quiz1": {
+   "goc": "e2cb4b",
+   "v": "Thẻ Insert có nút Table, kéo chuột để chọn số hàng, số cột."
+  },
+  "quiz2": {
+   "goc": "4c0a23",
+   "v": "Merge Cells gộp các ô đang chọn thành một ô. Insert Above là chèn thêm hàng."
+  }
+ },
+ "6.13": {
+  "quiz1": {
+   "goc": "455efe",
+   "v": "Ctrl+H mở hộp thay thế. Ctrl+F để tìm, Ctrl+S để lưu."
+  },
+  "quiz2": {
+   "goc": "1b8b99",
+   "v": "Replace All đổi hết một lượt. Replace chỉ đổi chỗ đang chọn, Find Next chỉ tìm tiếp."
+  }
+ },
+ "6.14": {
+  "quiz1": {
+   "goc": "7bb98f",
+   "v": "Cover Page trong thẻ Insert có sẵn nhiều mẫu trang bìa."
+  },
+  "quiz2": {
+   "goc": "550f36",
+   "v": "Mỗi phần do một bạn làm nên phông, cỡ, lề khác nhau, cần chỉnh cho thống nhất rồi mới in."
+  }
+ },
+ "7.01": {
+  "quiz1": {
+   "goc": "4f0e7b",
+   "v": "Máy quét đưa hình ảnh trên giấy vào máy tính. Máy in và loa đưa kết quả ra ngoài."
+  },
+  "quiz2": {
+   "goc": "678ce6",
+   "v": "Nó nhận lệnh khi em chạm, đồng thời hiện hình cho em xem."
+  }
+ },
+ "7.02": {
+  "quiz1": {
+   "goc": "1527a0",
+   "v": "Android quản lí và điều khiển điện thoại. Word, Chrome là phần mềm ứng dụng."
+  },
+  "quiz2": {
+   "goc": "8abe1f",
+   "v": "Đuôi .xlsx là của bảng tính Excel. Văn bản Word có đuôi .docx."
+  }
+ },
+ "7.03": {
+  "quiz1": {
+   "goc": "1197c9",
+   "v": "Ctrl+X cắt tệp khỏi chỗ cũ, Ctrl+V đặt vào thư mục mới. Dùng Ctrl+C thì chỗ cũ vẫn còn."
+  },
+  "quiz2": {
+   "goc": "da0c21",
+   "v": "Có bản sao ở nơi khác thì máy hỏng vẫn còn bài."
+  }
+ },
+ "7.04": {
+  "quiz1": {
+   "goc": "c3d5a5",
+   "v": "Thư điện tử gửi được tệp đính kèm và chỉ người nhận đọc được. Bình luận, diễn đàn thì ai cũng thấy."
+  },
+  "quiz2": {
+   "goc": "2649e2",
+   "v": "Số điện thoại của gia đình là thông tin riêng. Không trả lời và báo ngay cho người lớn."
+  }
+ },
+ "7.05": {
+  "quiz1": {
+   "goc": "3feb0e",
+   "v": "Vào tài khoản của người khác khi chưa được phép là truy cập không hợp lệ."
+  },
+  "quiz2": {
+   "goc": "f2db72",
+   "v": "Người lớn giúp em xử lí an toàn. Nhắn lại hay giấu kín đều dễ bị hại thêm."
+  }
+ },
+ "7.06": {
+  "quiz1": {
+   "goc": "be5f22",
+   "v": "Địa chỉ ô viết tên cột trước, số hàng sau: C5."
+  },
+  "quiz2": {
+   "goc": "aed4b4",
+   "v": "Hộp tên hiện địa chỉ ô đang chọn, thanh công thức hiện nội dung của ô."
+  }
+ },
+ "7.07": {
+  "types": {
+   "goc": "c06927",
+   "x": "Khi em nhập dữ liệu, bảng tính tự nhận biết kiểu: văn bản, số, ngày tháng và công thức. Công thức luôn bắt đầu bằng dấu =, sau đó là biểu thức toán học."
+  },
+  "ops": {
+   "goc": "6e1b3c",
+   "x": "Các phép toán gồm: cộng (+), trừ (-), nhân (*), chia (/) và lũy thừa (^). Thứ tự thực hiện giống như trong toán học."
+  },
+  "way1": {
+   "goc": "154e31",
+   "x": "Cách thứ nhất: tại ô E4, em gõ =25*10 và được 250 cây. Nhưng nếu đổi số vị trí thành 30, kết quả vẫn là 250. Bảng tính không tự cập nhật!"
+  },
+  "way2": {
+   "goc": "ddd2f2",
+   "x": "Cách thứ hai: em gõ =C4*D4, dùng địa chỉ ô thay cho con số. Bây giờ đổi số vị trí thành 30, ô E4 tự cập nhật thành 300. Đó chính là tính toán tự động!"
+  },
+  "copy": {
+   "goc": "8dae5f",
+   "x": "Muốn tính cho các loại cây khác? Em chọn ô E4, nhấn Ctrl+C để sao chép. Chọn ô E5 đến E6, nhấn Ctrl+V để dán. Nhìn ô E6: công thức đã tự đổi thành =C6*D6."
+  },
+  "quiz1": {
+   "goc": "7641e4",
+   "v": "Giữa số 2 và dấu ngoặc phải có phép nhân: =2*(3+4)."
+  },
+  "quiz2": {
+   "goc": "94a713",
+   "v": "Công thức dời xuống 6 hàng nên C4, D4 thành C10, D10."
+  }
+ },
+ "7.08": {
+  "hook": {
+   "goc": "9546bb",
+   "x": "Bảng điểm có 40 bạn. Muốn tính tổng, gõ cộng từng ô thì công thức rất dài, dễ sai. Có cách nào gọn hơn không?"
+  },
+  "term": {
+   "goc": "ee85db",
+   "x": "Hàm là công thức được định nghĩa sẵn. Cách viết: dấu =, tên hàm, rồi vùng dữ liệu đặt trong ngoặc."
+  },
+  "demo": {
+   "goc": "4afc5b",
+   "x": "Ở ô B9, gõ =SUM(B4:B8) để tính tổng: 40. Ô B10 gõ =AVERAGE(B4:B8) để tính trung bình: 8. Ô B11 gõ =MAX(B4:B8) để tìm điểm cao nhất: 10."
+  },
+  "quiz1": {
+   "goc": "7f7b6d",
+   "v": "Hàm MIN tìm số nhỏ nhất, MAX tìm số lớn nhất, SUM tính tổng."
+  },
+  "quiz2": {
+   "goc": "f71abe",
+   "v": "COUNT đếm số ô có chứa số. Có 5 ô nên kết quả là 5, không phải tổng 40."
+  }
+ },
+ "7.09": {
+  "quiz1": {
+   "goc": "2b2525",
+   "v": "Merge & Center gộp các ô đã chọn rồi đặt chữ vào giữa. Hide là ẩn hàng, cột."
+  },
+  "quiz2": {
+   "goc": "a30672",
+   "v": "Định dạng chỉ đổi cách hiển thị, giá trị trong ô vẫn là 2,456."
+  }
+ },
+ "7.10": {
+  "sheets": {
+   "goc": "32ddab",
+   "x": "Một bảng tính có thể có nhiều trang tính. Nháy dấu + để thêm trang. Nháy nút phải vào tên trang để đổi tên, di chuyển, sao chép, hoặc xoá."
+  },
+  "quiz1": {
+   "goc": "0b8b97",
+   "v": "Đường lưới chỉ hiện trên màn hình. Kẻ bằng Borders thì in ra mới có đường kẻ."
+  },
+  "quiz2": {
+   "goc": "069773",
+   "v": "Giấy ngang rộng hơn nên đủ chỗ cho nhiều cột."
+  }
+ },
+ "7.11": {
+  "hier": {
+   "goc": "824dae",
+   "x": "Trình bày nội dung theo cấp: ý lớn ở ngoài, ý nhỏ lùi vào trong. Nhấn Tab để lùi vào thành ý nhỏ, nhấn Shift+Tab để đưa ra thành ý lớn."
+  },
+  "quiz1": {
+   "goc": "228a5e",
+   "v": "Trang tiêu đề cho người xem biết chủ đề và ai trình bày."
+  },
+  "quiz2": {
+   "goc": "cacb65",
+   "v": "Phím Tab lùi dòng vào thành ý nhỏ, Shift+Tab đưa ra thành ý lớn."
+  }
+ },
+ "7.12": {
+  "quiz1": {
+   "goc": "a98bfa",
+   "v": "Send to Back đưa ảnh xuống dưới nên chữ hiện ra. Bring to Front thì ảnh càng che."
+  },
+  "quiz2": {
+   "goc": "7e607c",
+   "v": "Mỗi trang 5 đến 7 dòng ngắn để người xem kịp đọc mà vẫn nghe em nói."
+  }
+ },
+ "7.13": {
+  "quiz1": {
+   "goc": "f90bf3",
+   "v": "Animations là hiệu ứng cho từng chữ, từng ảnh. Transitions là khi chuyển trang."
+  },
+  "quiz2": {
+   "goc": "70725b",
+   "v": "Hiệu ứng đơn giản giúp người xem chú ý vào nội dung."
+  }
+ },
+ "7.14": {
+  "quiz1": {
+   "goc": "3d9d6b",
+   "v": "Xét lần lượt Lan, Minh, Hoa rồi mới tới Tùng, nên cần 4 lần."
+  },
+  "quiz2": {
+   "goc": "a699fc",
+   "v": "Thấy là dừng ngay. Không thấy thì phải xét tới hết danh sách."
+  }
+ },
+ "8.01": {
+  "quiz1": {
+   "goc": "533273",
+   "v": "Pascaline là máy cơ học, cộng trừ bằng bánh răng. Đèn điện tử và vi xử lí ra đời sau rất lâu."
+  },
+  "quiz2": {
+   "goc": "6e97fc",
+   "v": "Thế hệ thứ nhất, như ENIAC, dùng đèn điện tử chân không. Bóng bán dẫn là thế hệ thứ hai, mạch tích hợp là thế hệ thứ ba."
+  }
+ },
+ "8.02": {
+  "quiz1": {
+   "goc": "3a4edc",
+   "v": "Ảnh số sao chép được y hệt, nên gửi đi rồi máy em vẫn còn bản gốc."
+  },
+  "quiz2": {
+   "goc": "7ef19f",
+   "v": "Website của nhà trường là nguồn chính thức, có người chịu trách nhiệm."
+  }
+ },
+ "8.03": {
+  "quiz1": {
+   "goc": "0d45ab",
+   "v": "Dấu ngoặc kép buộc máy tìm đúng cả cụm từ, không tách rời từng từ."
+  },
+  "quiz2": {
+   "goc": "da291c",
+   "v": "Ghi nguồn để tôn trọng tác giả và để người đọc kiểm tra lại được."
+  }
+ },
+ "8.04": {
+  "quiz1": {
+   "goc": "1cfd73",
+   "v": "Bài hát thuộc về tác giả, dùng khi chưa xin phép là vi phạm bản quyền."
+  },
+  "quiz2": {
+   "goc": "b0044b",
+   "v": "Hùa theo hay chia sẻ đều làm bạn tổn thương thêm. Báo thầy cô để được giúp."
+  }
+ },
+ "8.05": {
+  "wrong": {
+   "goc": "f69131",
+   "x": "Ở ô E4, Khoa gõ =C4*D4*F4, được 5000 nghìn đồng. Khi sao chép xuống E5, công thức thành =C5*D5*F5. Ô F5 trống, nên kết quả bằng 0."
+  },
+  "abs": {
+   "goc": "3bc4b9",
+   "x": "Ô tỉ giá phải luôn cố định. Ta dùng địa chỉ tuyệt đối, thêm dấu $ trước tên cột và tên hàng: $F$4. Nhấn phím F4 để thêm nhanh dấu $."
+  },
+  "right": {
+   "goc": "c622c5",
+   "x": "Giờ gõ lại ở E4: =C4*D4*$F$4. Sao chép xuống E5, C4 và D4 đổi thành C5, D5, còn $F$4 giữ nguyên. Kết quả đúng: 3750 nghìn đồng."
+  },
+  "quiz1": {
+   "goc": "1bd930",
+   "v": "A1 là địa chỉ tương đối nên thành A2, còn $B$1 là tuyệt đối nên giữ nguyên."
+  },
+  "quiz2": {
+   "goc": "1132d6",
+   "v": "Nhấn F4 để thêm nhanh dấu $. F2 là để sửa ô."
+  }
+ },
+ "8.06": {
+  "quiz1": {
+   "goc": "63dce8",
+   "v": "Từ cao xuống thấp, từ lớn đến nhỏ là giảm dần."
+  },
+  "quiz2": {
+   "goc": "5fe6ee",
+   "v": "Lọc chỉ ẩn các hàng không thoả mãn. Bỏ lọc là chúng hiện lại."
+  }
+ },
+ "8.07": {
+  "quiz1": {
+   "goc": "db5d70",
+   "v": "Biểu đồ đường cho thấy nhiệt độ lên xuống theo từng ngày. Biểu đồ tròn dùng cho tỉ lệ."
+  },
+  "quiz2": {
+   "goc": "2c6354",
+   "v": "Phải chọn vùng dữ liệu trước để phần mềm biết vẽ từ số liệu nào."
+  }
+ },
+ "8.08": {
+  "level": {
+   "goc": "17539c",
+   "x": "Danh sách có thể nhiều cấp. Đặt con trỏ đầu dòng, nhấn Tab để lùi vào thành mục con. Nhấn Shift+Tab để đưa lên lại mục chính."
+  },
+  "quiz1": {
+   "goc": "bcdadd",
+   "v": "Các bước nấu cơm có thứ tự trước sau nên cần đánh số."
+  },
+  "quiz2": {
+   "goc": "a02365",
+   "v": "Phím Tab lùi dòng vào một cấp thành mục con. Enter chỉ tạo mục mới cùng cấp."
+  }
+ },
+ "8.09": {
+  "quiz1": {
+   "goc": "28e335",
+   "v": "Đầu trang và chân trang lặp lại ở mọi trang, hợp để đặt số trang."
+  },
+  "quiz2": {
+   "goc": "4947d5",
+   "v": "Nháy đúp vào lề dưới để mở chân trang. Sửa một lần, mọi trang đều đổi."
+  }
+ },
+ "8.10": {
+  "quiz1": {
+   "goc": "42271a",
+   "v": "Nền tối cần chữ sáng để tương phản, người ngồi xa vẫn đọc được."
+  },
+  "quiz2": {
+   "goc": "6005e9",
+   "v": "Trang chiếu chỉ ghi ý chính, phần chi tiết để người thuyết trình nói."
+  }
+ },
+ "8.11": {
+  "quiz1": {
+   "goc": "d5920e",
+   "v": "Các bản mẫu Theme nằm ở thẻ Design. Transitions là hiệu ứng chuyển trang."
+  },
+  "quiz2": {
+   "goc": "672345",
+   "v": "Bản mẫu đặt sẵn màu, phông, bố cục nên không phải chỉnh từng trang."
+  }
+ },
+ "8.12": {
+  "quiz1": {
+   "goc": "f7c03c",
+   "v": "Viết thuật toán bằng ngôn ngữ lập trình thì máy tính mới hiểu và thực hiện được."
+  },
+  "quiz2": {
+   "goc": "cf3782",
+   "v": "Quay đủ một vòng là 360 độ, chia cho 3 lần quay được 120 độ."
+  }
+ },
+ "8.13": {
+  "expr": {
+   "goc": "a6082c",
+   "x": "Biểu thức là sự kết hợp của hằng, biến và phép toán, ví dụ điểm số + 1, hay tuổi > 12. Biểu thức so sánh cho kết quả kiểu logic, đúng hoặc sai."
+  },
+  "quiz1": {
+   "goc": "e8602e",
+   "v": "Điểm số thay đổi trong lúc chơi nên phải lưu bằng biến. Hằng thì không đổi."
+  },
+  "quiz2": {
+   "goc": "cc0407",
+   "v": "Phép so sánh cho kết quả đúng hoặc sai, tức là kiểu logic."
+  }
+ },
+ "8.16": {
+  "quiz1": {
+   "goc": "73e45e",
+   "v": "Lập trình viên trực tiếp làm ra phần mềm. Nghề khác chỉ dùng tin học để hỗ trợ."
+  },
+  "quiz2": {
+   "goc": "0c407c",
+   "v": "Khả năng học tin học không phụ thuộc giới tính."
+  }
+ },
+ "9.01": {
+  "quiz1": {
+   "goc": "7db693",
+   "v": "Thước kẻ gỗ không nhận và xử lí thông tin. Máy ATM, robot lau nhà đều có bộ xử lí bên trong."
+  },
+  "quiz2": {
+   "goc": "4df0e5",
+   "v": "Nghiện mạng xã hội hại sức khoẻ và việc học, đó là mặt trái."
+  }
+ },
+ "9.02": {
+  "quiz1": {
+   "goc": "cb9443",
+   "v": "Điểm chuẩn đổi theo từng năm. Thông tin năm 2019 đã cũ nên thiếu tính mới."
+  },
+  "quiz2": {
+   "goc": "3b44cf",
+   "v": "Đúng sự thật là tính chính xác. Tính mới nói về thời gian, tính đầy đủ nói về các khía cạnh cần có."
+  }
+ },
+ "9.03": {
+  "quiz1": {
+   "goc": "3d8cf6",
+   "v": "Rõ mục đích và yêu cầu thì mới chọn đúng từ khoá và biết kết quả nào hợp."
+  },
+  "quiz2": {
+   "goc": "9241ff",
+   "v": "Trợ lí AI có thể sai hoặc lỗi thời, nên phải đối chiếu với nguồn chính thống."
+  }
+ },
+ "9.04": {
+  "laws": {
+   "goc": "f9f4be",
+   "g": "từ ngày 1/7/2026, *Luật Chuyển đổi số* thay cho Luật Công nghệ thông tin, và *Luật An ninh mạng* có bản mới."
+  },
+  "quiz1": {
+   "goc": "9f91c4",
+   "v": "Tin giả gây hoang mang. Người chia sẻ cũng bị xử lí, dù không phải người viết ra."
+  },
+  "quiz2": {
+   "goc": "b1f568",
+   "v": "Dùng bản bẻ khoá là dùng phần mềm mà không có quyền, tức là vi phạm bản quyền."
+  }
+ },
+ "9.05": {
+  "quiz1": {
+   "goc": "bcaa87",
+   "v": "Phần mềm này mô phỏng việc lái máy bay thật. Nghe nhạc, soạn thảo thì không mô phỏng gì."
+  },
+  "quiz2": {
+   "goc": "0cddc8",
+   "v": "Thí nghiệm chạy trên máy nên có sai cũng không gây nguy hiểm."
+  }
+ },
+ "9.06": {
+  "result": {
+   "goc": "2fcbe8",
+   "x": "Kéo đỉnh kiểu gì đi nữa, tổng ba góc vẫn là 180°. Số đo không đổi, tính chất được kiểm chứng với mọi tam giác."
+  },
+  "quiz1": {
+   "goc": "20fcf3",
+   "v": "Measure là đo. Construct là dựng hình, Display là chỉnh cách hiển thị."
+  },
+  "quiz2": {
+   "goc": "215185",
+   "v": "Mỗi vị trí kéo tới là một hình mới, nên kiểm tra được rất nhiều trường hợp."
+  }
+ },
+ "9.07": {
+  "quiz1": {
+   "goc": "1eb1f0",
+   "v": "Sơ đồ tư duy cho thấy toàn bộ ý và nhánh việc, dễ chia cho từng bạn."
+  },
+  "quiz2": {
+   "goc": "879e57",
+   "v": "Ngắn gọn, có hình thì người nghe nắm ý nhanh. Nhiều chữ, nhiều hiệu ứng làm rối mắt."
+  }
+ },
+ "9.08": {
+  "present": {
+   "goc": "8ac646",
+   "x": "Khi trình bày, em thuyết minh lần lượt theo từng nhánh. Lắng nghe góp ý của nhóm để hoàn thiện. Cuối cùng xuất sơ đồ ra tệp ảnh hoặc tệp PDF để chia sẻ."
+  },
+  "quiz1": {
+   "goc": "3fd5f3",
+   "v": "Các nhánh đều mọc ra từ chủ đề trung tâm nên phải tạo nó trước."
+  },
+  "quiz2": {
+   "goc": "b806ff",
+   "v": "Liên kết gắn vào nhánh, nháy vào là mở được video."
+  }
+ },
+ "9.09a": {
+  "mo_dau": {
+   "h": "Làm sao *chặn số nhập sai*?",
+   "x": "Cả nhà cùng ghi chi tiêu vào một bảng tính. Người gõ ba trăm bằng chữ, người gõ nhầm số âm, thế là tổng tiền sai. Bảng tính có tự chặn giúp được không?",
+   "i": [
+    [
+     "table",
+     "Sổ chi tiêu"
+    ],
+    [
+     "warning",
+     "Nhập sai"
+    ],
+    [
+     "shield",
+     "Chặn lại?"
+    ]
+   ],
+   "doc": "Cả nhà cùng ghi chi tiêu vào một bảng tính. Người gõ ba trăm bằng chữ, người gõ nhầm số âm, thế là tổng tiền sai. Bảng tính có tự chặn giúp được không?",
+   "a": [
+    0,
+    7.99,
+    "9.09a-mo_dau"
+   ]
+  },
+  "quiz1": {
+   "goc": "9dc43b",
+   "v": "Stop chặn và bắt nhập lại. Warning chỉ cảnh báo, Information chỉ thông báo."
+  },
+  "quiz2": {
+   "goc": "a7f502",
+   "v": "List cho chọn từ danh sách có sẵn. Whole number là số nguyên, Date là ngày tháng."
+  }
+ },
+ "9.09b": {
+  "quiz1": {
+   "goc": "5f512c",
+   "v": "Storyboard là nơi xếp thứ tự các cảnh. Project Library là kho tư liệu, Preview để xem thử."
+  },
+  "quiz2": {
+   "goc": "ea8a6d",
+   "v": "Có ý tưởng và kịch bản thì mới biết cần quay gì, ghép thế nào."
+  }
+ },
+ "9.10a": {
+  "demo": {
+   "goc": "9675af",
+   "x": "Ở ô E4, gõ =COUNTIF(A4:A9,\"Ăn uống\"), kết quả là 3 lần. Ở ô E5, gõ =COUNTIF(B4:B9,\">=100\") để đếm các khoản từ 100 trở lên, kết quả là 2."
+  },
+  "myth": {
+   "goc": "596181",
+   "x": "Viết thiếu dấu ngoặc kép quanh điều kiện so sánh sẽ bị báo lỗi. Cách viết đúng là \">=100\", đặt trong ngoặc kép."
+  },
+  "quiz1": {
+   "goc": "bcc060",
+   "v": "COUNTIF đếm số ô thoả điều kiện. Muốn tính tổng có điều kiện thì dùng SUMIF."
+  },
+  "quiz2": {
+   "goc": "2ecb79",
+   "v": "Vùng dữ liệu đứng trước, điều kiện đứng sau. Điều kiện có phép so sánh phải đặt trong ngoặc kép."
+  }
+ },
+ "9.10b": {
+  "quiz1": {
+   "goc": "276def",
+   "v": "Add from PC lấy tệp từ máy tính. Finish video để xuất phim, Split để tách clip."
+  },
+  "quiz2": {
+   "goc": "f8280b",
+   "v": "Phần mềm nhớ chỗ để tệp. Dời tệp lung tung thì dự án không tìm thấy nữa."
+  }
+ },
+ "9.11a": {
+  "demo": {
+   "goc": "cb9da8",
+   "x": "Ở ô E4, gõ =SUMIF(A4:A9,\"Ăn uống\",B4:B9), được 260 nghìn. Tương tự, khoản đi lại được 90 nghìn. Vẽ biểu đồ để so sánh ngay."
+  },
+  "quiz1": {
+   "goc": "259fb7",
+   "v": "Vùng B4:B9 là sum_range, chứa số tiền cần cộng. A4:A9 là vùng xét điều kiện."
+  },
+  "quiz2": {
+   "goc": "4d01b8",
+   "v": "Không ghi sum_range thì hàm cộng luôn các ô trong vùng range."
+  }
+ },
+ "9.11b": {
+  "quiz1": {
+   "goc": "02b13b",
+   "v": "Trim cắt bỏ phần đầu hoặc cuối clip. Split tách clip làm hai, Duration đặt thời lượng ảnh."
+  },
+  "quiz2": {
+   "goc": "680c60",
+   "v": "Tách clip thành hai đoạn thì mới có chỗ ở giữa để đặt ảnh vào."
+  }
+ },
+ "9.12a": {
+  "demo": {
+   "goc": "c23930",
+   "x": "Ở ô D4, gõ =IF(C4>B4,\"Vượt\",\"Trong hạn\"): nếu số đã chi ở C4 lớn hơn hạn mức ở B4 thì ghi Vượt, ngược lại ghi Trong hạn. Ăn uống đã vượt. Sao chép công thức xuống các dòng dưới, bảng tính tự kết luận cho từng khoản."
+  },
+  "nested": {
+   "goc": "75154e",
+   "x": "Khi có ba trường hợp, ta lồng một hàm IF vào phần sai của hàm IF ngoài. Trên 100% là vượt, từ 90% là sát, còn lại là tốt. Ba mức hiện ra: Vượt, Sát, Tốt."
+  },
+  "tip": {
+   "goc": "93c4bf",
+   "x": "Mẹo nhớ: có n trường hợp thì cần n − 1 hàm IF. Và nhớ đếm đủ dấu đóng ngoặc ở cuối công thức."
+  },
+  "quiz1": {
+   "goc": "a60abd",
+   "v": "8 lớn hơn hoặc bằng 5 là đúng, nên hàm trả về giá trị thứ hai là Đạt."
+  },
+  "quiz2": {
+   "goc": "9d3d18",
+   "v": "Có n trường hợp thì cần n − 1 hàm IF, nên 4 mức cần 3 hàm IF."
+  }
+ },
+ "9.12b": {
+  "fix": {
+   "goc": "96dd20",
+   "x": "Speed giúp tua nhanh hoặc làm chậm clip. Rotate xoay clip 90 độ, sửa những cảnh quay điện thoại bị nghiêng."
+  },
+  "quiz1": {
+   "goc": "f17044",
+   "v": "Rotate xoay clip 90 độ cho thẳng. Speed đổi tốc độ, Filters đổi màu."
+  },
+  "quiz2": {
+   "goc": "84409f",
+   "v": "Add title card tạo riêng một cảnh tiêu đề. Trim để cắt, Motion làm ảnh chuyển động."
+  }
+ },
+ "9.13a": {
+  "report": {
+   "goc": "8c3f89",
+   "x": "Dùng SUMIF tính tổng theo khoản ăn uống, sao chép xuống cho từng khoản. Dùng SUM tính tổng chi. Dùng IF so với ngân sách 4500 nghìn đồng. Rồi vẽ biểu đồ để nhìn cơ cấu."
+  },
+  "quiz1": {
+   "goc": "521ce6",
+   "v": "Biểu đồ tròn cho thấy mỗi khoản chiếm bao nhiêu phần trong tổng."
+  },
+  "quiz2": {
+   "goc": "8935ca",
+   "v": "SUMIF cộng tiền của riêng một khoản. COUNTIF chỉ đếm số lần, IF chỉ xét đúng sai."
+  }
+ },
+ "9.13b": {
+  "quiz1": {
+   "goc": "f3a1c0",
+   "v": "Finish video tạo tệp MP4 xem được ở mọi máy. Save chỉ lưu dự án để sửa tiếp."
+  },
+  "quiz2": {
+   "goc": "833628",
+   "v": "Nhạc nhỏ lại thì mới nghe rõ lời thuyết minh."
+  }
+ },
+ "9.14": {
+  "quiz1": {
+   "goc": "3746ea",
+   "v": "Chưa rõ bài toán cho gì, cần gì thì không thể thiết kế thuật toán."
+  },
+  "quiz2": {
+   "goc": "9483dc",
+   "v": "Phân rã là chia nhỏ để giải từng phần rồi ghép lại."
+  }
+ },
+ "9.15": {
+  "quiz1": {
+   "goc": "b5e0f0",
+   "v": "Có chiều dài và chiều rộng thì tính được diện tích. Diện tích là Output."
+  },
+  "quiz2": {
+   "goc": "3e919d",
+   "v": "Mang ô hay không tuỳ vào điều kiện trời mưa, nên là rẽ nhánh."
+  }
+ },
+ "9.16": {
+  "hook": {
+   "goc": "f6a3d4",
+   "x": "Một người thợ được trả 25 nghìn mỗi giờ cho 40 giờ đầu, giờ làm thêm được trả gấp rưỡi. Hãy viết chương trình tính tiền công."
+  },
+  "algo": {
+   "goc": "d0700a",
+   "x": "Thuật toán: nhập số giờ t. Nếu t ≤ 40, tiền công bằng t × 25. Ngược lại, tiền công bằng 40 × 25 + (t − 40) × 37,5. Cuối cùng in tiền công."
+  },
+  "quiz1": {
+   "goc": "a84f28",
+   "v": "Lỗi lôgic không hiện thông báo, nên phải thử với nhiều bộ dữ liệu."
+  },
+  "quiz2": {
+   "goc": "974f94",
+   "v": "40 giờ đầu: 40 × 25 = 1000. 5 giờ thêm: 5 × 37,5 = 187,5. Cộng lại là 1187,5 nghìn đồng."
+  }
+ },
+ "9.17": {
+  "quiz1": {
+   "goc": "8f6662",
+   "v": "Khoa học máy tính nghiên cứu thuật toán, trí tuệ nhân tạo. Ứng dụng tin học làm ra phần mềm, quản trị mạng."
+  },
+  "quiz2": {
+   "goc": "f3c36c",
+   "v": "Cơ hội phụ thuộc vào năng lực và sự chăm chỉ. Ngành nào cũng cần người làm tin học."
+  }
+ },
+ "10.01": {
+  "ctx": {
+   "goc": "47ddc6",
+   "x": "Cùng một dữ liệu 37 có thể là nhiệt độ cơ thể, cũng có thể là số học sinh một lớp. Thông tin phụ thuộc vào ngữ cảnh."
+  },
+  "units": {
+   "goc": "cd4b5e",
+   "x": "1 Byte gồm 8 bit, là đơn vị nhỏ nhất máy tính truy cập được. Kilobyte (KB), Megabyte (MB), Gigabyte (GB), Terabyte (TB), mỗi bậc gấp 1024 lần bậc trước."
+  },
+  "quiz1": {
+   "goc": "a9ffc4",
+   "v": "Mỗi bậc gấp 1024 lần bậc trước: 1 GB = 1024 MB."
+  },
+  "quiz2": {
+   "goc": "ea8a13",
+   "v": "Dữ liệu là thứ máy lưu và xử lí, thông tin là ý nghĩa rút ra. Cùng số 37 có thể là nhiệt độ hay sĩ số lớp."
+  }
+ },
+ "10.02": {
+  "quiz1": {
+   "goc": "57502c",
+   "v": "Đồng hồ thông minh tự hoạt động và kết nối, trao đổi dữ liệu. Máy tính bỏ túi và quạt hẹn giờ thì không."
+  },
+  "quiz2": {
+   "goc": "fadf08",
+   "v": "Lần thứ tư dựa trên công nghệ số và AI. Máy hơi nước là lần thứ nhất, điện năng là lần thứ hai."
+  }
+ },
+ "10.03": {
+  "ascii": {
+   "goc": "c22a55",
+   "x": "Trong bảng mã ASCII, chữ A có mã 65. ASCII gốc dùng 7 bit, mã hoá 128 kí tự. Bản mở rộng dùng 8 bit, được 256 kí tự."
+  },
+  "cmp": {
+   "goc": "109f96",
+   "x": "ASCII 8 bit chỉ có 256 vị trí, không đủ cho mọi ngôn ngữ. Unicode mã hoá được hàng trăm nghìn kí tự, dùng chung cho mọi quốc gia."
+  },
+  "utf": {
+   "goc": "183611",
+   "x": "Việt Nam dùng UTF-8: chữ không dấu chiếm 1 byte. Chữ “đ” và một số nguyên âm có dấu như “é”, “â” chiếm 2 byte. Nhiều nguyên âm có dấu khác chiếm 3 byte, như “ấ” trong từ ấm.",
+   "i": [
+    [
+     "op:a",
+     "1 byte"
+    ],
+    [
+     "op:đ",
+     "2 byte"
+    ],
+    [
+     "op:ấ",
+     "3 byte"
+    ]
+   ],
+   "doc": "Việt Nam dùng UTF-8: chữ không dấu chiếm một byte. Chữ đê và một số nguyên âm có dấu chiếm hai byte. Nhiều nguyên âm có dấu khác chiếm ba byte.",
+   "at": [
+    "không dấu",
+    "chữ đê",
+    "nhiều nguyên"
+   ],
+   "a": [
+    0,
+    8.18,
+    "10.03-utf"
+   ],
+   "tm": [
+    1.74,
+    3.12,
+    6.04
+   ]
+  },
+  "quiz2": {
+   "goc": "a8736a",
+   "q": "Trong UTF-8, chữ \"đ\" chiếm mấy byte?",
+   "v": "Chữ “đ” được ghi bằng hai byte c4 91. Chữ không dấu chỉ cần 1 byte, còn “ấ”, “ạ” cần 3 byte."
+  },
+  "quiz1": {
+   "goc": "288a0d",
+   "v": "Unicode cấp mã riêng cho kí tự của mọi ngôn ngữ. ASCII chỉ có 128 hoặc 256 kí tự."
+  }
+ },
+ "10.04": {
+  "hook": {
+   "goc": "a93a3f",
+   "x": "Bên trong máy tính là hàng tỉ công tắc nhỏ, tắt là 0, bật là 1. Chỉ với hai chữ số đó, làm sao máy tính biểu diễn mọi con số?"
+  },
+  "base2": {
+   "goc": "732edd",
+   "x": "Hệ nhị phân là hệ đếm cơ số 2, chỉ dùng hai chữ số 0 và 1. Mỗi hàng có giá trị gấp đôi hàng liền kề bên phải."
+  },
+  "d2b": {
+   "goc": "941b25",
+   "x": "Đổi 13 sang nhị phân: chia liên tiếp cho 2 tới khi thương bằng 0. 13 : 2 = 6 dư 1; 6 : 2 = 3 dư 0; 3 : 2 = 1 dư 1; 1 : 2 = 0 dư 1. Đọc ngược các số dư từ dưới lên: 1101.",
+   "i": [
+    [
+     "op:÷",
+     "13 : 2 = 6 dư 1"
+    ],
+    [
+     "op:÷",
+     "6 : 2 = 3 dư 0"
+    ],
+    [
+     "op:÷",
+     "3 : 2 = 1 dư 1, 1 : 2 = 0 dư 1"
+    ],
+    [
+     "op:↑",
+     "Đọc ngược: 1101"
+    ]
+   ],
+   "doc": "Đổi mười ba: chia liên tiếp cho hai. Mười ba chia hai được sáu, dư một. Sáu chia hai được ba, dư không. Ba chia hai được một, dư một. Một chia hai được không, dư một. Đọc ngược các số dư từ dưới lên: một, một, không, một.",
+   "at": [
+    [
+     "mười ba",
+     2
+    ],
+    "sáu chia",
+    "ba chia hai được một",
+    "đọc ngược"
+   ],
+   "a": [
+    0,
+    12.54,
+    "10.04-d2b"
+   ],
+   "tm": [
+    1.9,
+    3.9,
+    5.5,
+    9.2
+   ]
+  },
+  "b2d": {
+   "goc": "a5db89",
+   "x": "Đổi ngược lại, ta cộng các luỹ thừa của 2 ở vị trí có chữ số 1: 8 + 4 + 1 = 13. Hàng có chữ số 0 thì bỏ qua."
+  },
+  "sign": {
+   "goc": "9470e9",
+   "x": "Với số nguyên có dấu, bit tận cùng bên trái là bit dấu: 0 là số dương, 1 là số âm. Có ba cách mã hoá là mã thuận, mã bù 1 và mã bù 2."
+  },
+  "add": {
+   "goc": "b95d16",
+   "x": "Bảng cộng nhị phân rất đơn giản: 0 + 0 = 0, 0 + 1 = 1, còn 1 + 1 = 10, viết 0 nhớ 1."
+  },
+  "quiz1": {
+   "goc": "cb3c38",
+   "v": "110 = 1 × 4 + 1 × 2 + 0 × 1 = 6."
+  },
+  "quiz2": {
+   "goc": "f41e43",
+   "v": "1 + 1 = 2, viết trong hệ nhị phân là 10: viết 0 nhớ 1."
+  }
+ },
+ "10.05": {
+  "prop": {
+   "goc": "251270",
+   "x": "Mệnh đề là một khẳng định chỉ có thể đúng hoặc sai. Giá trị đúng sai gọi là giá trị chân lí, đúng kí hiệu là 1, sai kí hiệu là 0."
+  },
+  "table": {
+   "goc": "8d91c4",
+   "x": "Nhìn bảng chân trị: AND chỉ bằng 1 ở một hàng duy nhất, khi cả hai bằng 1. OR chỉ bằng 0 khi cả hai bằng 0. XOR bằng 0 khi hai giá trị giống nhau."
+  },
+  "repr": {
+   "goc": "0c0339",
+   "x": "Chỉ cần 1 bit để biểu diễn dữ liệu lôgic: 1 là đúng, 0 là sai. Riêng Python coi số 0 là sai, mọi số khác 0 đều là đúng."
+  },
+  "quiz1": {
+   "goc": "30b923",
+   "v": "XOR chỉ bằng 1 khi hai giá trị khác nhau. Ở đây hai giá trị giống nhau."
+  },
+  "quiz2": {
+   "goc": "56bcd3",
+   "v": "Thứ tự ưu tiên là NOT, rồi AND, cuối cùng là OR."
+  }
+ },
+ "10.06": {
+  "fmt": {
+   "goc": "757ca6",
+   "x": "Định dạng .wav lưu dữ liệu PCM gốc nên tệp lớn. Định dạng .mp3 nén có mất mát một phần chất lượng để tệp nhỏ hơn nhiều."
+  },
+  "rgb": {
+   "goc": "dc4f1e",
+   "x": "Màn hình pha màu từ ba màu đỏ, lục, lam. Mỗi màu dùng 8 bit, tức 256 sắc độ. Tổng cộng 24 bit cho khoảng 16,7 triệu màu."
+  },
+  "img": {
+   "goc": "66e011",
+   "x": "Ảnh bitmap lưu từng điểm ảnh. Định dạng .jpeg nén có mất mát cho tệp nhỏ. Định dạng .png nén không mất mát và hỗ trợ nền trong suốt."
+  },
+  "quiz1": {
+   "goc": "dcf826",
+   "v": "Chu kì nhỏ hơn thì lấy mẫu dày hơn, sát sóng âm thật hơn. Đổi lại tệp lớn hơn."
+  },
+  "quiz2": {
+   "goc": "fc00b7",
+   "v": "24 bit cho 2²⁴ = 16 777 216 màu, khoảng 16,7 triệu."
+  }
+ },
+ "10.07": {
+  "quiz1": {
+   "goc": "b44264",
+   "v": "Thanh trạng thái nằm trên cùng, báo kết nối, giờ và pin. Nút quay lại ở thanh điều hướng."
+  },
+  "quiz2": {
+   "goc": "be299b",
+   "v": "Chạm giữ vào tệp thì hiện các nút sao chép, di chuyển, xoá."
+  }
+ },
+ "10.08": {
+  "quiz1": {
+   "goc": "c83775",
+   "v": "Internet do nhiều tổ chức cùng vận hành theo quy chuẩn chung, không thuộc riêng ai."
+  },
+  "quiz2": {
+   "goc": "c8dbab",
+   "v": "Google Docs là phần mềm dùng ngay qua mạng, tức SaaS. PaaS cho thuê nền tảng, IaaS cho thuê hạ tầng."
+  }
+ },
+ "10.09": {
+  "quiz1": {
+   "goc": "0f914f",
+   "v": "Worm tự lây qua lỗ hổng. Virus phải bám vào phần mềm khác, Trojan thì giả dạng để người dùng tự cài."
+  },
+  "quiz2": {
+   "goc": "4d012b",
+   "v": "Đáp trả làm mâu thuẫn tăng thêm. Nên lưu bằng chứng và báo người lớn."
+  }
+ },
+ "10.10": {
+  "quiz1": {
+   "goc": "b20c58",
+   "v": "Google Translate nhận chữ gõ vào, giọng nói và tệp tải lên, không nhận thư giấy."
+  },
+  "quiz2": {
+   "goc": "8b45b2",
+   "v": "Học liệu mở được công khai để ai cũng học miễn phí, như học liệu của MIT."
+  }
+ },
+ "10.11": {
+  "quiz1": {
+   "goc": "c93c5e",
+   "v": "Người chia sẻ cũng làm tin sai lan rộng nên cũng bị xử lí."
+  },
+  "quiz2": {
+   "goc": "e35d37",
+   "v": "Đứng tên, công bố tác phẩm là quyền nhân thân. Sao chép, cho thuê là quyền tài sản."
+  }
+ },
+ "10.12": {
+  "quiz1": {
+   "goc": "e2642f",
+   "v": "Logo phải phóng to, thu nhỏ nhiều. Đồ hoạ vectơ phóng to vẫn nét."
+  },
+  "quiz2": {
+   "goc": "b6a993",
+   "v": "Inkscape vẽ vectơ. GIMP và Paint xử lí ảnh điểm ảnh."
+  }
+ },
+ "10.13": {
+  "quiz1": {
+   "goc": "00e556",
+   "v": "Intersection là phép giao, giữ phần chung. Union là hợp, Difference là hiệu."
+  },
+  "quiz2": {
+   "goc": "b9d00a",
+   "v": "Stroke là đường viền, Fill là phần tô bên trong."
+  }
+ },
+ "10.14": {
+  "quiz1": {
+   "goc": "363491",
+   "v": "Điểm neo trơn có hai đường chỉ hướng thẳng hàng nên đường cong liền mạch. Điểm neo góc tạo chỗ gãy."
+  },
+  "quiz2": {
+   "goc": "14b3df",
+   "v": "Put on Path trong bảng chọn Text đặt chữ theo đường. Object to Path đổi hình khối thành đường."
+  }
+ },
+ "10.15": {
+  "quiz1": {
+   "goc": "d850da",
+   "v": "Mỗi nhóm vẽ riêng, sau đó di chuyển, chỉnh lớp cả nhóm mà không rối."
+  },
+  "quiz2": {
+   "goc": "7e2481",
+   "v": "Export PNG Image xuất ra tệp ảnh. Save As lưu bản vẽ để sửa tiếp."
+  }
+ },
+ "10.16": {
+  "shell": {
+   "goc": "0d80f5",
+   "x": "Ở chế độ gõ lệnh trực tiếp, em gõ lệnh sau dấu nhắc >>>, máy thực hiện ngay: 2 + 3 * 4 ra 14. Lệnh print() in ra Xin chào."
+  },
+  "quiz1": {
+   "goc": "d2d964",
+   "v": "Lệnh print() đặt một dấu cách giữa các giá trị và không in dấu nháy."
+  },
+  "quiz2": {
+   "goc": "d6b33e",
+   "v": "Trong cửa sổ soạn thảo của Python, F5 chạy cả chương trình. Enter chỉ xuống dòng."
+  }
+ },
+ "10.17": {
+  "assign": {
+   "goc": "0c322c",
+   "x": "Biến là tên một vùng nhớ, được tạo khi gán. Gán ten = \"An\", tuoi = 15. Lệnh tiếp theo tăng tuoi thêm 1. In ra: An 16."
+  },
+  "rules": {
+   "goc": "97bdc2",
+   "x": "Tên biến chỉ gồm chữ cái tiếng Anh, chữ số và dấu gạch dưới (_), không bắt đầu bằng chữ số, và phân biệt chữ hoa với chữ thường."
+  },
+  "ops": {
+   "goc": "5b960b",
+   "x": "17 / 5 được 3.4. Dấu // lấy thương nguyên, được 3. Dấu % lấy số dư, được 2. Dấu ** là luỹ thừa: 2 ** 3 được 8."
+  },
+  "str": {
+   "goc": "029bd1",
+   "x": "Với xâu kí tự, dấu + nối hai xâu: \"Tin\" + \"học\" thành Tinhọc viết liền. Dấu * với số nguyên thì lặp lại xâu: \"ha\" * 3 thành hahaha.",
+   "h": "*+* nối, *\\** lặp"
+  },
+  "swap": {
+   "goc": "fd62b9",
+   "x": "Python cho phép gán nhiều biến cùng lúc. Muốn hoán đổi x và y, chỉ cần một lệnh, không cần biến trung gian. In ra 7 3."
+  },
+  "recap": {
+   "r": [
+    "Biến tạo ra khi *gán*",
+    "*//* thương, *%* dư, *\\*\\** luỹ thừa",
+    "Không trùng *từ khoá*"
+   ]
+  },
+  "quiz1": {
+   "goc": "6ae4f8",
+   "v": "17 chia 5 được 3, còn dư 2. Dấu % lấy phần dư."
+  },
+  "quiz2": {
+   "goc": "74c70c",
+   "v": "Tên này chỉ gồm chữ, số và dấu gạch dưới. 2so bắt đầu bằng số, for là từ khoá."
+  }
+ },
+ "10.18": {
+  "bug": {
+   "goc": "ade331",
+   "x": "Thử nhập hai số 12 và 5, rồi cộng lại. Máy in ra 125! Vì sao vậy?"
+  },
+  "why": {
+   "goc": "5144a4",
+   "x": "Lệnh input() luôn trả về xâu kí tự, dù em gõ số. Cộng hai xâu \"12\" và \"5\" thì chúng bị nối lại thành \"125\"."
+  },
+  "conv": {
+   "goc": "ab677f",
+   "x": "Python có ba lệnh đổi kiểu thường dùng: int() đổi thành số nguyên, float() đổi thành số thực, và str() đổi thành xâu kí tự."
+  },
+  "fix": {
+   "goc": "22dc74",
+   "x": "Ta bọc lệnh int() bên ngoài input() cho cả hai số. Chạy lại, 12 cộng 5 ra đúng 17."
+  },
+  "limit": {
+   "goc": "dd2087",
+   "x": "Lệnh int() đổi được xâu chứa số nguyên. Nhưng nếu xâu là một biểu thức như \"12+45\" thì chương trình báo lỗi."
+  },
+  "quiz1": {
+   "goc": "83664e",
+   "v": "Lệnh input() luôn trả về xâu kí tự, dù em gõ số."
+  },
+  "quiz2": {
+   "goc": "536f16",
+   "v": "Lệnh int() bỏ phần thập phân chứ không làm tròn, nên 3.7 thành 3."
+  }
+ },
+ "10.19": {
+  "hook": {
+   "goc": "18bfa4",
+   "x": "Nhập điểm bài thi. Nếu từ 5 trở lên thì đỗ, ngược lại thì trượt. Làm sao để chương trình biết lựa chọn như vậy?"
+  },
+  "logic": {
+   "goc": "e8f5de",
+   "x": "Biểu thức lôgic chỉ nhận True hoặc False. 7 > 5 là True. Dấu == kiểm tra bằng nhau: 3 == 4 là False. Ghép bằng and thì cả hai phải đúng."
+  },
+  "short": {
+   "goc": "ff69c2",
+   "x": "Nhập điểm. Nếu điểm từ 9 trở lên thì in ra Xuất sắc. Nếu sai, lệnh print() bị bỏ qua. Nhớ dấu hai chấm và lùi lề khối lệnh."
+  },
+  "full": {
+   "goc": "12401b",
+   "x": "Dạng đủ có thêm else. Nếu điểm từ 5 trở lên thì in Đỗ, ngược lại thì in Trượt. Nhập 4.5, chương trình in Trượt."
+  },
+  "elif": {
+   "goc": "9bd728",
+   "x": "Có nhiều trường hợp thì dùng elif. Từ 8 trở lên là Giỏi. Nếu không, từ 6.5 trở lên là Khá. Còn lại thì Cố gắng thêm."
+  },
+  "quiz1": {
+   "goc": "0afe6d",
+   "v": "Dấu != hỏi hai bên có khác nhau không. 7 bằng 7 nên kết quả là False."
+  },
+  "quiz2": {
+   "goc": "90aae9",
+   "v": "Sau điều kiện phải có dấu hai chấm. Python không dùng từ then."
+  }
+ },
+ "10.20": {
+  "hook": {
+   "goc": "803a5e",
+   "x": "Nếu phải in một câu 100 lần, em có viết 100 lệnh print() không? Không cần! Chỉ một vòng lặp là đủ."
+  },
+  "range": {
+   "goc": "7a2ac5",
+   "x": "range(5) tạo các số từ 0 đến 4, không có số 5. range(2, 6) tạo các số từ 2 đến 5."
+  },
+  "for": {
+   "goc": "41b1a9",
+   "x": "Lệnh for cho biến i lần lượt nhận từng giá trị trong range, và lặp khối lệnh. Ở đây in ra ba dòng: Lần 0, Lần 1, Lần 2."
+  },
+  "sum": {
+   "goc": "068908",
+   "x": "Nhập n. Gán S = 0. Cho i chạy từ 1 đến n, mỗi lần cộng dồn i vào S. Cuối cùng in tổng. Với n = 10, tổng là 55."
+  },
+  "myth": {
+   "goc": "838b6b",
+   "x": "Nhiều bạn nghĩ range(n) chạy từ 1 đến n. Không phải! Nó chạy từ 0 đến n − 1, vừa đủ n số."
+  },
+  "quiz1": {
+   "goc": "7e2f31",
+   "v": "range(1, 4) bắt đầu từ 1 và dừng trước 4."
+  },
+  "quiz2": {
+   "goc": "675348",
+   "v": "Biến i nhận các giá trị 0, 1, 2, 3, 4, tất cả là 5 lần."
+  }
+ },
+ "10.21": {
+  "syntax": {
+   "goc": "dff0ba",
+   "x": "Bắt đầu với 0 đồng và 0 tuần. Khi tiền còn chưa đủ 1500, mỗi tuần thêm 200 và đếm số tuần. Cuối cùng in ra: 8 tuần."
+  },
+  "inf": {
+   "goc": "20e528",
+   "x": "Ở đây k bắt đầu bằng 1. Khi k > 0 thì in k và tăng k. Nhưng k cứ tăng mãi, điều kiện không bao giờ sai. Chương trình lặp vô hạn!"
+  },
+  "quiz1": {
+   "goc": "16dc54",
+   "v": "while lặp tới khi điều kiện sai nên hợp khi chưa biết số lần. Biết trước số lần thì dùng for."
+  },
+  "quiz2": {
+   "goc": "e2d66f",
+   "v": "Biến trong điều kiện phải thay đổi ở mỗi lượt, nếu không điều kiện đúng mãi."
+  }
+ },
+ "10.22": {
+  "hook": {
+   "goc": "4ccefa",
+   "x": "Lưu điểm của 40 bạn, chẳng lẽ tạo 40 biến? Chỉ cần một danh sách là đủ!"
+  },
+  "make": {
+   "goc": "b90b55",
+   "x": "Danh sách tạo bằng dấu ngoặc vuông, các phần tử cách nhau dấu phẩy. Khác với mảng ở nhiều ngôn ngữ, phần tử có thể khác kiểu. Lệnh len() cho biết số phần tử: 4."
+  },
+  "index": {
+   "goc": "bb8a05",
+   "x": "Phần tử được đánh số từ 0. diem[0] là phần tử đầu tiên: 8. Ta sửa phần tử chỉ số 3 thành 10, rồi in cả danh sách."
+  },
+  "loop": {
+   "goc": "cca5fb",
+   "x": "Để duyệt, cho d lần lượt nhận từng phần tử, cộng vào tổng. Chia tổng cho số phần tử, ta được điểm trung bình là 7.625."
+  },
+  "quiz1": {
+   "goc": "b3085b",
+   "v": "Chỉ số bắt đầu từ 0: A[0] là 4, A[1] là 5."
+  },
+  "quiz2": {
+   "goc": "167727",
+   "v": "append() luôn thêm vào cuối. Muốn chèn vào giữa thì dùng insert()."
+  }
+ },
+ "10.23": {
+  "insert": {
+   "goc": "3052f2",
+   "x": "Dũng đăng ký muộn. Phương thức insert() chèn Dũng vào vị trí 1, các phần tử phía sau dồn sang phải."
+  },
+  "quiz1": {
+   "goc": "5cc335",
+   "v": "remove(5) chỉ xoá số 5 đầu tiên gặp được, số 5 ở cuối vẫn còn."
+  },
+  "quiz2": {
+   "goc": "604c11",
+   "v": "insert(1, 2) đặt số 2 vào vị trí 1, số 3 bị đẩy sang phải."
+  }
+ },
+ "10.24": {
+  "idx": {
+   "goc": "f8b456",
+   "x": "Xâu là dãy các kí tự. Giống danh sách, ta truy cập kí tự qua chỉ số từ 0: s[0] là P, s[5] là n. Hàm len() cho độ dài: 6."
+  },
+  "imm": {
+   "goc": "e3540b",
+   "x": "Khác danh sách, xâu là bất biến. Gán s[0] = \"P\" để sửa chữ đầu thành P hoa thì Python báo lỗi."
+  },
+  "loop": {
+   "goc": "acfecb",
+   "x": "Cho ch lần lượt nhận từng kí tự của câu. Nếu ch là a thì tăng biến đếm. Cuối cùng in ra 5: câu có 5 chữ a."
+  },
+  "quiz1": {
+   "goc": "cbf89d",
+   "v": "Đếm cả dấu cách: T, i, n, dấu cách, h, ọ, c là 7 kí tự."
+  },
+  "quiz2": {
+   "goc": "37df8a",
+   "v": "Xâu là bất biến, không sửa được từng kí tự. Phải tạo xâu mới."
+  }
+ },
+ "10.25": {
+  "find": {
+   "goc": "c2fb6b",
+   "x": "Toán tử in kiểm tra xâu có chứa xâu con không: True. Phương thức find() trả về vị trí xuất hiện đầu tiên: 8. Không thấy thì trả về -1."
+  },
+  "myth": {
+   "goc": "3d2fb8",
+   "x": "Lỗi hay gặp là viết ngay.join(\"/\"), như thế là sai. Đúng phải là \"/\".join(ngay): kí tự nối đứng trước, danh sách nằm trong ngoặc."
+  },
+  "quiz1": {
+   "goc": "957b2f",
+   "v": "Vị trí tính từ 0: a là 0, b là 1, c là 2. find() trả về chỗ xuất hiện đầu tiên."
+  },
+  "quiz2": {
+   "goc": "0e1e1f",
+   "v": "Kí tự nối nằm giữa các phần tử, không đứng ở đầu hay cuối."
+  }
+ },
+ "10.26": {
+  "ret": {
+   "goc": "0a012c",
+   "x": "Hàm binh_phuong nhận x và dùng return để trả lại x * x. Gọi với 7, kết quả 49 được gán cho a. In a + 1 ra 50."
+  },
+  "quiz1": {
+   "goc": "b6326b",
+   "v": "Python dùng def để định nghĩa hàm, return để trả lại giá trị."
+  },
+  "quiz2": {
+   "goc": "8cb1ef",
+   "v": "Gọi f(3) thì x là 3, trả về 3 + 2 = 5."
+  }
+ },
+ "10.27": {
+  "pa": {
+   "goc": "598dee",
+   "x": "Trong định nghĩa hàm tong, a và b là tham số. Khi gọi tong(3, 4), 3 và 4 là đối số, được truyền vào a và b. Kết quả là 7."
+  },
+  "prime": {
+   "goc": "22862e",
+   "x": "Hàm prime kiểm tra n có phải số nguyên tố. Nhỏ hơn 2 thì không phải. Thử chia n cho các số từ 2 đến n − 1, gặp số chia hết thì trả lại False. Còn lại trả lại True."
+  },
+  "reuse": {
+   "goc": "cc8bec",
+   "x": "Viết một lần, dùng lại nhiều lần: duyệt x từ 1 đến 19, gọi hàm prime, in ra các số nguyên tố."
+  },
+  "quiz1": {
+   "goc": "b70bdb",
+   "v": "Tên viết lúc định nghĩa hàm là tham số. Giá trị đưa vào lúc gọi hàm mới là đối số."
+  },
+  "quiz2": {
+   "goc": "eb16ec",
+   "v": "Hàm cần hai đối số mà chỉ nhận một nên Python báo TypeError."
+  }
+ },
+ "10.28": {
+  "read": {
+   "goc": "1e8bb2",
+   "x": "Biến khai báo ở chương trình chính thì trong hàm vẫn đọc được giá trị. Gọi hàm chao(), in ra Chào lớp 10A1."
+  },
+  "nochange": {
+   "goc": "29b526",
+   "x": "Ngoài hàm, diem = 5. Trong hàm tang(), gán diem = 10 thì chỉ tạo một biến cục bộ mới. Gọi hàm xong, diem bên ngoài vẫn là 5."
+  },
+  "global": {
+   "goc": "a55d90",
+   "x": "Muốn hàm đổi được biến bên ngoài, khai báo lại bằng từ khoá global. Lần này gán xong, diem đổi thành 10."
+  },
+  "quiz1": {
+   "goc": "2fb9f3",
+   "v": "Biến tạo ra trong hàm chỉ dùng được trong hàm đó, nên là biến cục bộ."
+  },
+  "quiz2": {
+   "goc": "b7f154",
+   "v": "Khai báo global thì phép gán trong hàm mới đổi được biến bên ngoài."
+  }
+ },
+ "10.29": {
+  "exc": {
+   "goc": "5b7ad8",
+   "x": "Cú pháp đúng, chương trình chạy. Nhưng đến lệnh chia 10 cho 0 thì không thực hiện được. Python dừng và báo ZeroDivisionError."
+  },
+  "logic": {
+   "goc": "26aaf5",
+   "x": "Tính trung bình của 6 và 8, nhưng quên ngoặc: phép chia làm trước. Chương trình không báo lỗi, nhưng in ra 10, trong khi đúng phải là 7."
+  },
+  "quiz1": {
+   "goc": "dc7639",
+   "v": "Danh sách có 2 phần tử, chỉ số cuối là 1, nên A[5] vượt giới hạn."
+  },
+  "quiz2": {
+   "goc": "ffa003",
+   "v": "Lỗi lôgic vẫn chạy bình thường, chỉ kết quả sai, nên phải tự kiểm tra."
+  }
+ },
+ "10.30": {
+  "bug": {
+   "goc": "516f10",
+   "x": "Tìm số lớn nhất trong danh sách. Thử với số dương thì đúng. Nhưng với toàn số âm, chương trình in ra 0, trong khi đáp án là -1. Lỗi ở dòng gán lon = 0!"
+  },
+  "edge": {
+   "goc": "f9ad19",
+   "x": "Lỗi thường trốn ở vùng biên. Hãy thử cả số âm, số 0, danh sách rỗng, giá trị lớn nhất, chứ đừng chỉ thử dữ liệu bình thường."
+  },
+  "fix": {
+   "goc": "cf831d",
+   "x": "Sửa lại: lấy phần tử đầu tiên làm mốc thay vì số 0. Chạy lại, kết quả đúng là -1."
+  },
+  "quiz1": {
+   "goc": "409068",
+   "v": "Các giá trị đầu, cuối, rỗng hay bằng 0 dễ bị bỏ quên khi viết điều kiện."
+  },
+  "quiz2": {
+   "goc": "c9ba11",
+   "v": "Chương trình dừng ở dòng đó để em xem từng biến. Tìm và sửa lỗi vẫn là việc của em."
+  }
+ },
+ "10.31": {
+  "hook": {
+   "goc": "5afd46",
+   "x": "Phân tích 60 ra thừa số nguyên tố, giải phương trình bậc hai. Cùng viết chương trình Python để máy tính giải hộ!"
+  },
+  "fact": {
+   "goc": "6b1d7f",
+   "x": "Nhập n. Bắt đầu thử k = 2. Khi m còn lớn hơn 1, tìm ước nhỏ nhất k của m, in k, rồi chia m cho k và lặp lại. 60 phân tích thành 2, 2, 3, 5."
+  },
+  "quad": {
+   "goc": "16b111",
+   "x": "Giải đầy đủ: nếu a = 0 thì là phương trình bậc nhất. Ngược lại tính Δ. Δ > 0 có hai nghiệm, Δ = 0 có nghiệm kép, Δ < 0 thì vô nghiệm."
+  },
+  "quadcode": {
+   "goc": "568f3e",
+   "x": "Tính Δ, rồi dùng if, elif, else cho ba trường hợp: Δ > 0 thì hai nghiệm, Δ = 0 thì nghiệm kép, còn lại vô nghiệm."
+  },
+  "myth": {
+   "goc": "c0a007",
+   "x": "Nhiều bạn chỉ xét a khác 0. Nếu người dùng nhập a = 0, chương trình sẽ chia cho 0 và dừng với lỗi."
+  },
+  "quiz1": {
+   "goc": "9eb174",
+   "v": "12 chia 2 được 6, 6 chia 2 được 3, 3 chia 3 được 1. In ra ba ước đã dùng: 2 2 3."
+  },
+  "quiz2": {
+   "goc": "1c0109",
+   "v": "Δ < 0 thì không có căn bậc hai thực nên phương trình không có nghiệm."
+  }
+ },
+ "10.32": {
+  "mars": {
+   "goc": "b32c13",
+   "x": "Nhập trọng lượng trên Trái Đất. Gia tốc trọng trường Sao Hoả là 3,7 m/s². Theo công thức P = P₀ × 3,7 / 9,8, trọng lượng 500 N trên Trái Đất chỉ còn khoảng 189 N."
+  },
+  "leap": {
+   "goc": "419cc2",
+   "x": "Năm nhuận là năm chia hết cho 400, hoặc chia hết cho 4 nhưng không chia hết cho 100. Thử: 2024 là nhuận, 1900 thì không."
+  },
+  "myth": {
+   "goc": "ce291f",
+   "x": "Chỉ cần chia hết cho 4 là năm nhuận? Chưa đủ! Năm tròn thế kỉ như 1900 phải chia hết cho 400 mới nhuận."
+  },
+  "date": {
+   "goc": "7d56fa",
+   "x": "Kiểm tra một ngày hợp lệ: tháng từ 1 đến 12, tháng 2 có 28 hay 29 ngày tuỳ năm nhuận, và ngày phải nằm trong giới hạn của tháng."
+  },
+  "quiz1": {
+   "goc": "35dfd7",
+   "v": "split() tách thành ba từ, chỉ số −1 là phần tử cuối cùng."
+  },
+  "quiz2": {
+   "goc": "9220f8",
+   "v": "2100 chia hết cho 100 nhưng không chia hết cho 400 nên không nhuận."
+  }
+ },
+ "10.33": {
+  "quiz1": {
+   "goc": "739fc5",
+   "v": "Thiết kế là tạo hình ảnh đẹp và truyền được thông điệp, nên cần óc sáng tạo và mắt thẩm mĩ."
+  },
+  "quiz2": {
+   "goc": "1293be",
+   "v": "Freelance là làm tự do theo từng việc. Full-time là toàn thời gian, part-time là bán thời gian."
+  }
+ },
+ "10.34": {
+  "quiz1": {
+   "goc": "1f9b79",
+   "v": "Kiểm thử là chạy thử nhiều trường hợp để tìm lỗi trước khi chuyển giao."
+  },
+  "quiz2": {
+   "goc": "3e755a",
+   "v": "Kĩ sư phần mềm phân tích, thiết kế hệ thống. Lập trình viên viết mã theo thiết kế."
+  }
+ },
+ "11.01": {
+  "hist": {
+   "goc": "417ebd",
+   "x": "Thời DOS, người dùng phải gõ lệnh. Năm 1985, Windows ra đời với cửa sổ và chuột. Năm 1991, Linux xuất hiện. Windows 95 phổ biến khắp thế giới, và ngày nay hệ điều hành hỗ trợ cả màn hình cảm ứng."
+  },
+  "quiz1": {
+   "goc": "19b3ef",
+   "v": "Linux công khai mã nguồn. Windows và iOS là sản phẩm thương mại, không công khai mã nguồn."
+  },
+  "quiz2": {
+   "goc": "06943b",
+   "v": "Phần mềm gọi dịch vụ của hệ điều hành, rồi hệ điều hành mới điều khiển phần cứng."
+  }
+ },
+ "11.02": {
+  "disk": {
+   "goc": "0ea505",
+   "x": "Đĩa cứng chia thành các đường ghi tròn, mỗi đường chia thành các cung 512 byte. Máy đọc ghi theo từng liên cung, thường gồm 8 cung."
+  },
+  "quiz1": {
+   "goc": "b1b733",
+   "v": "Hợp mảnh xếp các mảnh của tệp nằm liền nhau nên đầu đọc ít phải di chuyển. Check disk chỉ tìm và sửa lỗi."
+  },
+  "quiz2": {
+   "goc": "a3e146",
+   "v": "Mỗi cung thường là 512 byte. Số 8 là số cung trong một liên cung."
+  }
+ },
+ "11.03": {
+  "quiz1": {
+   "goc": "1f6855",
+   "v": "Phần mềm nguồn mở công khai mã nguồn. Phần mềm thương mại thường giữ kín."
+  },
+  "quiz2": {
+   "goc": "74d273",
+   "v": "Google Docs mở ngay trong trình duyệt, không cần cài đặt."
+  }
+ },
+ "11.04": {
+  "cpu": {
+   "goc": "6f8908",
+   "x": "CPU gồm bộ số học lôgic để tính toán, và bộ điều khiển phối hợp các thiết bị. Tốc độ CPU đo bằng tần số xung nhịp, tính theo gigahertz (GHz)."
+  },
+  "gates": {
+   "goc": "e6505c",
+   "x": "Cổng AND là phép nhân lôgic, chỉ ra 1 khi cả hai đầu vào bằng 1. Cổng OR là phép cộng lôgic, ra 1 khi ít nhất một đầu vào bằng 1. Cổng NOT đảo giá trị."
+  },
+  "add": {
+   "goc": "702b7e",
+   "x": "Cộng hai bit x và y. 0 + 1 được 1. 1 + 1 = 10, tức là viết 0, nhớ 1. Số nhớ chính là x AND y, chữ số viết ra là x XOR y."
+  },
+  "quiz1": {
+   "goc": "551aa2",
+   "v": "RAM chỉ giữ dữ liệu khi có điện. ROM và ổ cứng vẫn giữ khi tắt máy."
+  },
+  "quiz2": {
+   "goc": "92a3a7",
+   "v": "AND chỉ bằng 1 khi cả hai đều bằng 1."
+  }
+ },
+ "11.05": {
+  "hook": {
+   "goc": "bc879a",
+   "x": "Em mua màn hình mới, hộp ghi 24 inch, 144 Hz. Những con số đó nghĩa là gì, và cắm vào cổng nào?"
+  },
+  "screen": {
+   "goc": "be5fc4",
+   "x": "Màn hình có kích thước đường chéo tính bằng inch, độ phân giải là số điểm ảnh, khả năng thể hiện màu, tần số quét tính bằng hertz (Hz), và thời gian phản hồi tính bằng mili giây (ms)."
+  },
+  "quiz1": {
+   "goc": "a4e317",
+   "v": "HDMI truyền cả hình lẫn tiếng. VGA chỉ truyền hình."
+  },
+  "quiz2": {
+   "goc": "76c4a6",
+   "v": "Hz là số lần màn hình vẽ lại mỗi giây. Inch đo kích thước, dpi là độ phân giải của máy in và chuột."
+  }
+ },
+ "11.06": {
+  "quiz1": {
+   "goc": "886dec",
+   "v": "Người có quyền chỉnh sửa làm được mọi việc của hai quyền kia và sửa được nội dung."
+  },
+  "quiz2": {
+   "goc": "bfdfe4",
+   "v": "Google Drive lưu tệp trên mạng. Paint và Notepad chạy trên máy."
+  }
+ },
+ "11.07": {
+  "tricks": {
+   "goc": "1a5b46",
+   "x": "Đặt cụm từ trong dấu nháy kép để tìm đúng cụm đó. Thêm filetype:pdf để chỉ tìm tệp PDF."
+  },
+  "ex": {
+   "goc": "502ae1",
+   "x": "Ví dụ: gõ \"đề thi tin học 11\" filetype:pdf. Kết quả chỉ còn các tệp PDF chứa đúng cụm từ đó."
+  },
+  "quiz1": {
+   "goc": "f4a82d",
+   "v": "Nháy kép buộc máy tìm đúng nguyên cụm, không tách từng từ."
+  },
+  "quiz2": {
+   "goc": "9b099b",
+   "v": "Từ khoá filetype:pdf lọc kết quả, chỉ giữ lại tệp PDF."
+  }
+ },
+ "11.08": {
+  "quiz1": {
+   "goc": "5f8dab",
+   "v": "Nhãn như giấy nhớ, một thư dán được nhiều nhãn. Thư mục thì mỗi thư chỉ nằm một chỗ."
+  },
+  "quiz2": {
+   "goc": "1ab775",
+   "v": "Chọn Bạn bè thì người ngoài không xem được. Công khai là ai cũng xem."
+  }
+ },
+ "11.09": {
+  "quiz1": {
+   "goc": "31a1f6",
+   "v": "Có mã OTP là kẻ gian lấy được tiền hoặc tài khoản. Ngân hàng không bao giờ hỏi mã này."
+  },
+  "quiz2": {
+   "goc": "f32c59",
+   "v": "Kẻ lừa đảo luôn giục em làm ngay. Chậm lại thì mới kịp kiểm tra."
+  }
+ },
+ "11.10": {
+  "quiz1": {
+   "goc": "3f16bc",
+   "v": "Cập nhật là thêm, sửa, xoá để dữ liệu đúng với thực tế."
+  },
+  "quiz2": {
+   "goc": "317f59",
+   "v": "Phải thống kê dữ liệu mượn sách mới ra kết quả, đó là khai thác thông tin."
+  }
+ },
+ "11.11": {
+  "quiz1": {
+   "goc": "998e54",
+   "v": "Cùng một dữ liệu lưu ba nơi là dư thừa, sửa sót một nơi là lệch nhau."
+  },
+  "quiz2": {
+   "goc": "e76345",
+   "v": "Điểm 15 không hợp lệ trên thang 10, nên dữ liệu không còn toàn vẹn."
+  }
+ },
+ "11.12": {
+  "quiz1": {
+   "goc": "2b0267",
+   "v": "Đó là cơ sở dữ liệu, hệ quản trị cơ sở dữ liệu và phần mềm ứng dụng."
+  },
+  "quiz2": {
+   "goc": "a6dacb",
+   "v": "Dữ liệu nằm ở nhiều trạm nối mạng là hệ phân tán. Nằm ở một máy là hệ tập trung."
+  }
+ },
+ "11.13": {
+  "fk": {
+   "goc": "c4fc4a",
+   "x": "Bảng mượn sách có trường mã thẻ, trỏ sang khoá chính của bảng độc giả. Đó là khoá ngoài. Từ mã HS02, ta tra được người mượn là Bình."
+  },
+  "quiz1": {
+   "goc": "23b80f",
+   "v": "Mỗi hàng là một bản ghi về một đối tượng, mỗi cột là một trường."
+  },
+  "quiz2": {
+   "goc": "91ef9a",
+   "v": "Mã thẻ không bao giờ trùng. Họ tên và lớp thì nhiều bạn giống nhau."
+  }
+ },
+ "11.14": {
+  "select": {
+   "goc": "5b3629",
+   "x": "Câu truy vấn: lấy họ tên, từ bảng docgia, với điều kiện lớp là 11A1. Kết quả trả về An và Chi."
+  },
+  "quiz1": {
+   "goc": "2e73c7",
+   "v": "SELECT lấy dữ liệu ra. CREATE tạo bảng, GRANT cấp quyền."
+  },
+  "quiz2": {
+   "goc": "140530",
+   "v": "CREATE TABLE định nghĩa bảng nên thuộc DDL. DML thao tác dữ liệu, DCL kiểm soát quyền."
+  }
+ },
+ "11.15": {
+  "quiz1": {
+   "goc": "38d0b1",
+   "v": "Học sinh cần biết điểm nhưng không được sửa. Nhập và sửa là việc của giáo viên."
+  },
+  "quiz2": {
+   "goc": "4a92be",
+   "v": "Có bản sao lưu thì khôi phục được. Mật khẩu và phân quyền chỉ chống truy cập trái phép."
+  }
+ },
+ "11.16": {
+  "quiz1": {
+   "goc": "413310",
+   "v": "SQL là ngôn ngữ làm việc với cơ sở dữ liệu. HTML tạo trang web, Scratch để học lập trình."
+  },
+  "quiz2": {
+   "goc": "f70e6f",
+   "v": "Ngành Hệ thống thông tin dạy thiết kế và quản trị cơ sở dữ liệu."
+  }
+ },
+ "11.17k": {
+  "hook": {
+   "goc": "75b217",
+   "x": "Lớp có 40 bạn, chẳng lẽ khai báo 40 biến d1, d2, d3...? Quá nhiều! Hãy gom tất cả vào một mảng."
+  },
+  "one": {
+   "goc": "2d2f68",
+   "x": "Trong Python, mảng một chiều là một danh sách list. Truy cập phần tử bằng chỉ số bắt đầu từ 0: A[0] là 1, A[5] là 11. Hàm len() cho biết mảng có 6 phần tử."
+  },
+  "idx": {
+   "goc": "4948e9",
+   "x": "Chú ý: chỉ số bắt đầu từ 0. Mảng có n phần tử thì chỉ số chạy từ 0 đến n − 1."
+  },
+  "two": {
+   "goc": "1c998d",
+   "x": "Mảng hai chiều là list mà mỗi phần tử lại là một list, mỗi hàng là một list con. A[1][2], tức hàng 1, cột 2, là 20."
+  },
+  "quiz1": {
+   "goc": "371ade",
+   "v": "Chỉ số bắt đầu từ 0: A[0] là 2, A[1] là 4."
+  },
+  "quiz2": {
+   "goc": "6ef7a0",
+   "v": "B[1] là hàng thứ hai, tức [3, 4]. Phần tử chỉ số 0 của hàng đó là 3."
+  }
+ },
+ "11.17u": {
+  "quiz1": {
+   "goc": "86ade3",
+   "v": "MySQL quản lí việc lưu và truy vấn dữ liệu, nên là hệ quản trị cơ sở dữ liệu."
+  },
+  "quiz2": {
+   "goc": "005f75",
+   "v": "HeidiSQL cho bấm chọn thay vì gõ lệnh. Dữ liệu vẫn do MySQL quản lí."
+  }
+ },
+ "11.18k": {
+  "avg": {
+   "goc": "5e5638",
+   "x": "Mảng marks có 4 điểm. Tổng chia số phần tử ra điểm trung bình 7.625. Hàm max() và min() cho điểm lớn nhất là 9, nhỏ nhất là 6.5."
+  },
+  "app": {
+   "goc": "bc6d42",
+   "x": "Bạn được thêm một điểm 10. Dùng append() để thêm vào cuối mảng, rồi in ra mảng mới."
+  },
+  "myth": {
+   "goc": "75ab1c",
+   "x": "Mảng có 4 phần tử mà gọi marks[4] sẽ báo IndexError, vì chỉ số cuối là 3."
+  },
+  "quiz1": {
+   "goc": "fc99c8",
+   "v": "append() thêm vào cuối. insert() chèn vào vị trí chỉ định, còn list không có lệnh add."
+  },
+  "quiz2": {
+   "goc": "46786e",
+   "v": "Tổng là 12, chia 3 được 4. Phép / trong Python luôn cho số thực nên in ra 4.0."
+  }
+ },
+ "11.18u": {
+  "quiz1": {
+   "goc": "2b408d",
+   "v": "Tên nhạc sĩ lặp lại ở nhiều hàng, vừa tốn chỗ vừa dễ sai lệch."
+  },
+  "quiz2": {
+   "goc": "891f2f",
+   "v": "Khoá này (UNIQUE) dùng cho trường không được trùng mà không phải khoá chính."
+  }
+ },
+ "11.19k": {
+  "lin": {
+   "goc": "4495da",
+   "x": "Tìm kiếm tuần tự xét lần lượt từng phần tử. Duyệt từ đầu, gặp phần tử bằng K thì trả lại vị trí, không thấy thì trả lại -1. Tìm 8 trong dãy, kết quả là vị trí 2."
+  },
+  "bin": {
+   "goc": "c16475",
+   "x": "Dãy đã sắp xếp tăng dần, cần tìm 25. Xét giữa dãy là 18, nhỏ hơn 25, bỏ nửa trái. Giữa phần còn lại là 31, lớn hơn, bỏ nửa phải. Còn lại 25, tìm thấy ở vị trí 4."
+  },
+  "bincode": {
+   "goc": "713295",
+   "x": "Chương trình tìm kiếm nhị phân giữ hai đầu left và right. Khi còn đoạn để xét, lấy phần tử giữa. Nếu bằng K thì trả lại. Nếu nhỏ hơn K, dời left sang phải. Ngược lại, dời right sang trái. Không thấy thì trả lại -1."
+  },
+  "quiz1": {
+   "goc": "d9925d",
+   "v": "Dãy phải sắp xếp thì so với phần tử giữa mới biết bỏ nửa nào."
+  },
+  "quiz2": {
+   "goc": "b20deb",
+   "v": "Vị trí hợp lệ bắt đầu từ 0, nên dùng −1 để báo không tìm thấy."
+  }
+ },
+ "11.19u": {
+  "quiz1": {
+   "goc": "9147b2",
+   "v": "Kiểu này tự tạo mã mới không trùng, lại tìm nhanh."
+  },
+  "quiz2": {
+   "goc": "f769ac",
+   "v": "UNIQUE cấm trùng. PRIMARY KEY là khoá chính, FOREIGN KEY là khoá ngoài."
+  }
+ },
+ "11.20k": {
+  "find": {
+   "goc": "e33cff",
+   "x": "Nhập tên cần tra. Nếu tên có trong mảng, tìm vị trí của tên rồi in điểm ở cùng vị trí. Nhập Chi, in ra 7.5. Không có thì báo Không có."
+  },
+  "quiz1": {
+   "goc": "8dda5e",
+   "v": "split() tách theo dấu cách, được tên và điểm."
+  },
+  "quiz2": {
+   "goc": "9b5c5e",
+   "v": "Chế độ \"w\" để ghi, \"r\" để đọc. Chế độ \"x\" chỉ tạo tệp mới, báo lỗi nếu tệp đã có."
+  }
+ },
+ "11.20u": {
+  "quiz1": {
+   "goc": "0004dd",
+   "v": "Hai trường phải cùng kiểu thì mới so sánh và liên kết được. Tên có thể khác nhau."
+  },
+  "quiz2": {
+   "goc": "104100",
+   "v": "Trường này trỏ sang khoá chính của bảng nhacsi nên là khoá ngoài."
+  }
+ },
+ "11.21k": {
+  "sel": {
+   "goc": "b0a105",
+   "x": "Dãy ban đầu 5, 2, 9, 1. Lượt 1, chọn số nhỏ nhất là 1, đổi lên đầu. Lượt 2, số 2 đã đúng chỗ. Lượt 3, đổi 5 và 9. Xong!"
+  },
+  "bub": {
+   "goc": "7aa670",
+   "x": "Hàm nổi bọt lấy độ dài n. Mỗi lượt, xét từng cặp kề nhau, nếu số trước lớn hơn số sau thì đổi chỗ. Chạy thử với dãy 5, 2, 9, 1, rồi in kết quả."
+  },
+  "quiz1": {
+   "goc": "77289f",
+   "v": "Nổi bọt so từng cặp kề nhau rồi đổi chỗ nếu sai thứ tự."
+  },
+  "quiz2": {
+   "goc": "1de796",
+   "v": "Số nhỏ nhất là 1, đổi chỗ với số 4 ở đầu dãy."
+  }
+ },
+ "11.21u": {
+  "quiz1": {
+   "goc": "6667a0",
+   "v": "DESC là giảm dần, ASC là tăng dần."
+  },
+  "quiz2": {
+   "goc": "ce0cfb",
+   "v": "Dấu % thay cho mọi chuỗi kí tự ở cả hai phía, nên chỉ cần chứa chữ Văn."
+  }
+ },
+ "11.22k": {
+  "tip": {
+   "goc": "1d85dc",
+   "x": "Mẹo nhỏ: trong phép so sánh, chỉ cần đổi dấu > thành < là chuyển sắp xếp tăng dần thành giảm dần."
+  },
+  "quiz1": {
+   "goc": "4618f0",
+   "v": "Giảm dần thì số lớn đứng trước, nên mỗi lượt tìm số lớn nhất đưa lên đầu."
+  },
+  "quiz2": {
+   "goc": "abb3da",
+   "v": "Tham số reverse=True đảo thành thứ tự giảm dần."
+  }
+ },
+ "11.22u": {
+  "hook": {
+   "goc": "acf4a7",
+   "x": "Em thêm một bản nhạc của nhạc sĩ mã 99, nhưng không có nhạc sĩ nào mã đó. Hệ quản trị sẽ từ chối!"
+  },
+  "del": {
+   "goc": "70abcf",
+   "x": "Thử xoá nhạc sĩ mã 1, trong khi vẫn còn bản nhạc tham chiếu tới. Hệ quản trị chặn lại và báo lỗi ràng buộc khoá ngoài."
+  },
+  "quiz1": {
+   "goc": "ef411d",
+   "v": "Khoá ngoài phải trỏ tới bản ghi có thật, nên chỉ lấy giá trị khoá chính đã có."
+  },
+  "quiz2": {
+   "goc": "cb77f4",
+   "v": "Xoá đi thì bản nhạc trỏ tới nhạc sĩ không tồn tại, nên hệ quản trị chặn lại."
+  }
+ },
+ "11.23k": {
+  "hook": {
+   "goc": "b7ad3d",
+   "x": "Chương trình chạy đúng với 10 bộ dữ liệu. Vậy bộ thứ 11 có chắc đúng không? Cùng tìm hiểu vai trò của kiểm thử."
+  },
+  "edge": {
+   "goc": "5f04fd",
+   "x": "Hàm trung bình lấy tổng chia số phần tử. Với dữ liệu bình thường ra 5. Nhưng với mảng rỗng, chia cho 0 và báo lỗi. Dữ liệu biên đã tìm ra lỗi!"
+  },
+  "quiz1": {
+   "goc": "cd85ca",
+   "v": "Kiểm thử chỉ tìm ra lỗi và tăng độ tin cậy, không thể thử hết mọi trường hợp."
+  },
+  "quiz2": {
+   "goc": "647449",
+   "v": "Mảng rỗng là trường hợp nhỏ nhất có thể có, thuộc dữ liệu biên."
+  }
+ },
+ "11.23u": {
+  "quiz1": {
+   "goc": "e44c74",
+   "v": "INNER JOIN ghép hai bảng. WHERE lọc bản ghi, ORDER BY sắp xếp."
+  },
+  "quiz2": {
+   "goc": "d434ab",
+   "v": "AS đặt tên tạm cho cột, giúp phân biệt hai cột cùng tên."
+  }
+ },
+ "11.24k": {
+  "one": {
+   "goc": "c713b6",
+   "x": "Tính tổng mảng bằng một vòng lặp. Phép cộng chạy n lần, nên độ phức tạp là O(n)."
+  },
+  "two": {
+   "goc": "dfd382",
+   "x": "Hai vòng lặp lồng nhau, vòng trong chạy n lần cho mỗi lượt vòng ngoài. Phép tích cực chạy n² lần: O(n²)."
+  },
+  "rules": {
+   "goc": "12694d",
+   "x": "Quy tắc: các đoạn nối tiếp nhau thì lấy độ phức tạp lớn nhất. Vòng lặp lồng nhau thì nhân lại. Bỏ qua hằng số: O(3n) vẫn là O(n)."
+  },
+  "scale": {
+   "goc": "b70433",
+   "x": "Xếp từ nhanh đến chậm: O(1) là hằng số. O(log n) như tìm kiếm nhị phân. O(n) là tuyến tính, như tìm kiếm tuần tự. O(n²) như các thuật toán sắp xếp đơn giản."
+  },
+  "quiz1": {
+   "goc": "a3b3c0",
+   "v": "Vòng trong chạy n lần cho mỗi lượt vòng ngoài: n × n = n² lần."
+  },
+  "quiz2": {
+   "goc": "06a53c",
+   "v": "Bỏ hằng số 3 và 5, chỉ giữ phần tăng theo n."
+  }
+ },
+ "11.24u": {
+  "backup": {
+   "goc": "5fb5a3",
+   "x": "Sao lưu: chọn cơ sở dữ liệu, chọn xuất ra tệp .sql, đánh dấu các tuỳ chọn xoá đối tượng cũ và chèn dữ liệu."
+  },
+  "quiz1": {
+   "goc": "efb64e",
+   "v": "Tệp .sql chứa các lệnh tạo bảng và chèn dữ liệu, chạy lại là có đủ như cũ."
+  },
+  "quiz2": {
+   "goc": "bbe6c2",
+   "v": "Load SQL file nạp tệp sao lưu vào cửa sổ truy vấn để chạy. Export là chiều ngược lại."
+  }
+ },
+ "11.25k": {
+  "hook": {
+   "goc": "63e23f",
+   "x": "Hôm nay em là thám tử thời gian: đọc chương trình, đếm vòng lặp, và đoán ra độ phức tạp O lớn."
+  },
+  "lin": {
+   "goc": "e63ae5",
+   "x": "Tìm kiếm tuần tự có một vòng lặp. Trường hợp xấu nhất, phép so sánh chạy n lần. Độ phức tạp là O(n)."
+  },
+  "sel": {
+   "goc": "ebe9d6",
+   "x": "Sắp xếp chọn có vòng ngoài và vòng bên trong lồng nhau. Phép so sánh chạy khoảng n²/2 lần. Bỏ hằng số, ta có O(n²)."
+  },
+  "tbl": {
+   "goc": "1896f1",
+   "x": "Với 1000 phần tử, tìm nhị phân chỉ cần khoảng 10 phép. Tìm tuần tự cần 1000 phép. Còn sắp xếp chọn cần cỡ 1 triệu phép."
+  },
+  "quiz1": {
+   "goc": "878619",
+   "v": "Nổi bọt có hai vòng lặp lồng nhau nên số phép so sánh tăng theo n²."
+  },
+  "quiz2": {
+   "goc": "54a44d",
+   "v": "2¹⁰ = 1024, nên chia đôi 1000 phần tử khoảng 10 lần là hết."
+  }
+ },
+ "11.25u": {
+  "quiz1": {
+   "goc": "0a6660",
+   "v": "Crop cắt khung ảnh. Zoom chỉ phóng to khi xem, Rotate để xoay."
+  },
+  "quiz2": {
+   "goc": "a98f95",
+   "v": "Ảnh bitmap là lưới điểm ảnh, mỗi điểm một màu. Đường cong là của ảnh vectơ."
+  }
+ },
+ "11.26k": {
+  "prob": {
+   "goc": "dfcdd5",
+   "x": "Bài toán: đếm số cặp nghịch đảo trong mảng, tức là cặp vị trí i đứng trước j, nhưng A[i] lại lớn hơn A[j]."
+  },
+  "code": {
+   "goc": "8742c9",
+   "x": "Chương trình hoàn chỉnh: biến đếm bằng 0. Hai vòng lặp duyệt mọi cặp. Kiểm tra nghịch đảo thì tăng biến đếm. Cuối cùng trả lại kết quả. Thử với 3, 1, 2: có 2 cặp."
+  },
+  "quiz1": {
+   "goc": "90bb1c",
+   "v": "Làm mịn dần đi từ ý lớn tới chi tiết, câu lệnh cụ thể là bước cuối."
+  },
+  "quiz2": {
+   "goc": "e52fc2",
+   "v": "Chỉ có một cặp: 2 đứng trước 1 mà 2 > 1."
+  }
+ },
+ "11.26u": {
+  "quiz1": {
+   "goc": "83145f",
+   "v": "Brightness-Contrast chỉnh độ sáng và tương phản. Crop để cắt, Rotate để xoay."
+  },
+  "quiz2": {
+   "goc": "4b638c",
+   "v": "Giữ Shift để thêm, giữ Ctrl để bớt vùng chọn."
+  }
+ },
+ "11.27k": {
+  "hook": {
+   "goc": "e4ccc5",
+   "x": "Dãy 3, 1, 2 có phải hoán vị của 1 đến 3 không? Tức là có đủ các số từ 1 đến n, mỗi số đúng một lần. Cùng làm mịn dần nhé!"
+  },
+  "ref1": {
+   "goc": "9c28d2",
+   "x": "Làm mịn: sắp xếp dãy tăng dần, so sánh với dãy 1, 2, ..., n. Giống hệt thì trả lại đúng, khác thì trả lại sai."
+  },
+  "perm": {
+   "goc": "1c64f5",
+   "x": "Hàm kt_hoanvi trả lại dãy đã sắp xếp có bằng dãy 1 đến n hay không. Thử [3, 1, 2], ra True. Thử [1, 3, 3], ra False."
+  },
+  "rep": {
+   "goc": "781134",
+   "x": "Hàm lap đếm số lần x xuất hiện. Hàm tinh_lap gọi hàm lap cho mỗi phần tử. Thử với [2, 5, 2, 7], ra [2, 1, 2, 1]."
+  },
+  "quiz1": {
+   "goc": "a1dd16",
+   "v": "Dãy có đủ 1, 2, 3, mỗi số đúng một lần nên là hoán vị."
+  },
+  "quiz2": {
+   "goc": "922d37",
+   "v": "Số 4 xuất hiện 3 lần, và hàm ghi số lần cho từng phần tử."
+  }
+ },
+ "11.27u": {
+  "quiz1": {
+   "goc": "cb1b21",
+   "v": "Mỗi lớp như một tấm kính riêng, sửa lớp này không đụng tới lớp khác."
+  },
+  "quiz2": {
+   "goc": "297fc4",
+   "v": "Healing hoà màu với vùng xung quanh. Clone chép y nguyên, Eraser thì tẩy."
+  }
+ },
+ "11.28k": {
+  "quiz1": {
+   "goc": "b9ec97",
+   "v": "Mỗi hàm làm trọn một việc nên hợp để làm một mô đun."
+  },
+  "quiz2": {
+   "goc": "ed2db5",
+   "v": "Chia mô đun giúp dễ đọc, dễ sửa, dễ chia việc, chứ không làm chương trình nhanh lên."
+  }
+ },
+ "11.28u": {
+  "ms": {
+   "goc": "063c78",
+   "x": "Muốn một khung hiện lâu hơn, thêm vào tên lớp số mili giây trong ngoặc, như (200ms). Mỗi khung có thời gian riêng."
+  },
+  "quiz1": {
+   "goc": "d98843",
+   "v": "GIMP chiếu các lớp từ dưới lên, nên lớp dưới cùng là khung hình đầu."
+  },
+  "quiz2": {
+   "goc": "98e22f",
+   "v": "Loop forever là lặp mãi. Delay là thời gian giữa các khung."
+  }
+ },
+ "11.29k": {
+  "core": {
+   "goc": "c3bd7e",
+   "x": "Mô đun tính điểm lấy tổng trừ đi điểm cao nhất và thấp nhất, chia cho số giám khảo trừ 2. Thử với 5 điểm, kết quả 8.5."
+  },
+  "quiz1": {
+   "goc": "ad2741",
+   "v": "Bỏ điểm thấp nhất là 6 và cao nhất là 10, trung bình của 7, 8, 9 là 8."
+  },
+  "quiz2": {
+   "goc": "a64dbc",
+   "v": "Tên này nghĩa là nhập dữ liệu. tinh_diem để tính, ghiDL để ghi kết quả ra tệp."
+  }
+ },
+ "11.29u": {
+  "quiz1": {
+   "goc": "a9d70a",
+   "v": "Ngăn tư liệu chứa ảnh, video, âm thanh đưa vào. Ngăn xem trước chỉ để xem thử."
+  },
+  "quiz2": {
+   "goc": "5f266d",
+   "v": "Timeline hiện đủ các lớp hình và tiếng theo thời gian. Story board chỉ hiện chuỗi cảnh."
+  }
+ },
+ "11.30k": {
+  "math": {
+   "goc": "e7ddce",
+   "x": "Dùng import để nạp thư viện math. math.sqrt(16) là căn bậc hai của 16, ra 4.0. math.gcd(12, 18) là ước chung lớn nhất, ra 6."
+  },
+  "lib": {
+   "goc": "9105d3",
+   "x": "Tự tạo thư viện: viết các hàm chu vi, diện tích hình tròn vào một tệp riêng tên hinhtron.py."
+  },
+  "use": {
+   "goc": "55934b",
+   "x": "Ở chương trình khác, nạp thư viện hinhtron, rồi gọi hàm diện tích với bán kính 2, làm tròn ra 12.57.",
+   "doc": "Ở chương trình khác, nạp thư viện hình tròn, rồi gọi hàm diện tích với bán kính hai, làm tròn ra mười hai phẩy năm bảy.",
+   "a": [
+    0,
+    6.1,
+    "11.30k-use"
+   ],
+   "tm": [
+    1.02,
+    2.84
+   ]
+  },
+  "quiz1": {
+   "goc": "dc078a",
+   "v": "Lệnh import nạp thư viện. def định nghĩa hàm, return trả lại giá trị."
+  },
+  "quiz2": {
+   "goc": "885966",
+   "v": "Sau nút cuối không còn nút nào nên con trỏ next là None."
+  }
+ },
+ "11.30u": {
+  "quiz1": {
+   "goc": "c657fc",
+   "v": "Fade Out làm tiếng nhỏ dần rồi tắt. Crop để cắt hình, Zoom để phóng to."
+  },
+  "quiz2": {
+   "goc": "4789cf",
+   "v": "Phụ đề phải hiện đúng lúc nhân vật nói thì người xem mới theo kịp."
+  }
+ },
+ "11.31k": {
+  "lib": {
+   "goc": "33c55d",
+   "x": "Thư viện dientro có hàm noi_tiep trả lại tổng, và hàm song_song trả lại 1 chia tổng các nghịch đảo."
+  },
+  "check": {
+   "goc": "7fe5c9",
+   "x": "Điện trở không thể âm hay bằng 0. Thêm hàm hop_le kiểm tra mọi điện trở đều lớn hơn 0."
+  },
+  "use": {
+   "goc": "4b1658",
+   "x": "Nạp thư viện, cho ba điện trở 2, 3, 6 ôm. Nếu hợp lệ thì in kết quả: nối tiếp là 11 ôm, song song là 1 ôm."
+  },
+  "quiz1": {
+   "goc": "128cd1",
+   "v": "1/R = 1/4 + 1/4 = 1/2 nên R = 2 ôm."
+  },
+  "quiz2": {
+   "goc": "4094ab",
+   "v": "Điện trở bằng 0 hay âm làm phép tính vô nghĩa hoặc báo lỗi, nên phải chặn trước."
+  }
+ },
+ "11.31u": {
+  "quiz1": {
+   "goc": "165cf5",
+   "v": "Có kịch bản thì mới biết cần cảnh nào, lời nào, nhạc nào."
+  },
+  "quiz2": {
+   "goc": "c32b5e",
+   "v": "Record Narration là ghi lời thuyết minh. Fade Out làm nhỏ dần âm thanh."
+  }
+ },
+ "12.01": {
+  "quiz1": {
+   "goc": "de2d08",
+   "v": "Trợ lí ảo hiểu tiếng nói và trả lời nên có dùng AI. Ấm điện, đèn cảm ứng chỉ chạy theo cơ chế cố định."
+  },
+  "quiz2": {
+   "goc": "1b42e0",
+   "v": "AI hẹp chỉ giỏi một nhiệm vụ. AI tổng quát làm được mọi việc trí tuệ, hiện còn đang nghiên cứu."
+  }
+ },
+ "12.02": {
+  "quiz1": {
+   "goc": "af5fbf",
+   "v": "AI nhận ra giao dịch bất thường trong hàng triệu giao dịch."
+  },
+  "quiz2": {
+   "goc": "31c19d",
+   "v": "AI cần thu thập nhiều dữ liệu cá nhân nên dễ xâm phạm riêng tư."
+  }
+ },
+ "12.03": {
+  "quiz1": {
+   "goc": "d71a1d",
+   "v": "Router dẫn đường giữa các mạng. Hub nối máy trong một mạng, modem đổi tín hiệu."
+  },
+  "quiz2": {
+   "goc": "e05bdd",
+   "v": "WAP phát Wi-Fi để thiết bị không dây vào LAN. Hub và cáp mạng đều cần dây."
+  }
+ },
+ "12.04": {
+  "quiz1": {
+   "goc": "946a08",
+   "v": "IP lo địa chỉ và dẫn đường gói tin. TCP lo dữ liệu đủ và đúng thứ tự, HDMI chỉ là cổng kết nối."
+  },
+  "quiz2": {
+   "goc": "df030c",
+   "v": "TCP đánh số các gói, thiếu gói nào thì gửi lại gói đó."
+  }
+ },
+ "12.05": {
+  "quiz1": {
+   "goc": "23831d",
+   "v": "Read là chỉ đọc. Read/Write và Full đều cho sửa."
+  },
+  "quiz2": {
+   "goc": "bafff1",
+   "v": "Chế độ Private cho các máy trong lớp nhìn thấy nhau. Public ẩn máy để an toàn ở nơi công cộng."
+  }
+ },
+ "12.06": {
+  "quiz1": {
+   "goc": "d2c9fd",
+   "v": "Chỉ có chữ, thiếu nét mặt và giọng nói nên người đọc dễ hiểu sai ý."
+  },
+  "quiz2": {
+   "goc": "108d93",
+   "v": "Hỏi thăm để bạn không thấy một mình, báo cáo để nội dung xấu bị gỡ."
+  }
+ },
+ "12.07": {
+  "def": {
+   "goc": "9a9cb7",
+   "x": "HTML là ngôn ngữ đánh dấu siêu văn bản, bộ quy tắc để tạo cấu trúc và hiển thị nội dung trang web. Tệp HTML có phần mở rộng .html."
+  },
+  "tags": {
+   "goc": "9c6705",
+   "x": "Thẻ HTML đặt trong cặp ngoặc nhọn. Thẻ đôi có thẻ mở và thẻ đóng bao quanh nội dung, như <p> cho đoạn văn. Thẻ đơn chỉ có một thẻ, như <br/> để xuống dòng."
+  },
+  "myth": {
+   "goc": "74e125",
+   "x": "Dòng DOCTYPE là một phần tử HTML thông thường? Không! Nó chỉ là khai báo cho trình duyệt biết đây là tài liệu HTML5."
+  },
+  "quiz1": {
+   "goc": "83a73f",
+   "v": "Phần tử body chứa mọi thứ hiện trên trang. head chứa thông tin chung, title là tên trang trên thẻ trình duyệt."
+  },
+  "quiz2": {
+   "goc": "ac78fd",
+   "v": "Thẻ <br/> chỉ có một thẻ, không bao quanh nội dung nào."
+  }
+ },
+ "12.08": {
+  "myth": {
+   "goc": "f27e5d",
+   "x": "Gõ Enter hay nhiều dấu cách trong tệp là trang web xuống dòng? Không! HTML bỏ qua dấu cách thừa và Enter. Muốn xuống dòng, dùng thẻ <br> hoặc thẻ <p>."
+  },
+  "quiz1": {
+   "goc": "859abe",
+   "v": "Có sáu mức từ h1 đến h6, số càng nhỏ chữ càng lớn."
+  },
+  "quiz2": {
+   "goc": "9f29f4",
+   "v": "Đặc tính color là màu chữ, font-size là cỡ chữ, font-family là phông chữ."
+  }
+ },
+ "12.09": {
+  "quiz1": {
+   "goc": "dff842",
+   "v": "Thẻ ol đánh số thứ tự. Thẻ ul dùng dấu chấm tròn, li là từng mục."
+  },
+  "quiz2": {
+   "goc": "f40ba0",
+   "v": "Thẻ tr là một hàng. th là ô tiêu đề, td là ô dữ liệu."
+  },
+  "ol": {
+   "goc": "a709a5",
+   "x": "Mở thẻ <ol>, rồi mỗi mục nằm trong một cặp thẻ <li>. Trình duyệt tự đánh số 1, 2, 3."
+  }
+ },
+ "12.10": {
+  "more": {
+   "goc": "a3b348",
+   "x": "Muốn nhảy tới một vị trí trong cùng trang, đặt id cho phần tử đích, rồi tạo liên kết với href bắt đầu bằng dấu #. Muốn nháy vào ảnh để mở liên kết, đặt thẻ ảnh <img> vào trong thẻ <a>."
+  },
+  "quiz1": {
+   "goc": "f22812",
+   "v": "Thuộc tính href chứa địa chỉ trang sẽ mở. src dùng cho ảnh, video."
+  },
+  "quiz2": {
+   "goc": "dc3ece",
+   "v": "Dấu # báo rằng đích là phần tử có id đó, ngay trong trang này."
+  }
+ },
+ "12.11": {
+  "quiz1": {
+   "goc": "426504",
+   "v": "Không có src thì trình duyệt không biết lấy ảnh ở đâu."
+  },
+  "quiz2": {
+   "goc": "5f9df7",
+   "v": "Thuộc tính controls hiện các nút phát, dừng, âm lượng. autoplay là tự phát, loop là lặp lại."
+  }
+ },
+ "12.12": {
+  "quiz1": {
+   "goc": "abfa4b",
+   "v": "Kiểu password thay kí tự bằng dấu chấm để người khác không đọc được."
+  },
+  "quiz2": {
+   "goc": "f3f811",
+   "v": "Kiểu checkbox cho đánh dấu nhiều ô. radio chỉ chọn được một."
+  }
+ },
+ "12.13": {
+  "ways": {
+   "goc": "dca621",
+   "x": "Có ba cách viết CSS. CSS trong đặt ở thẻ <style> phần head. CSS ngoài viết trong tệp .css riêng rồi liên kết bằng thẻ <link>. CSS trực tiếp viết ngay trong thuộc tính style của thẻ."
+  },
+  "quiz1": {
+   "goc": "36d7b6",
+   "v": "Mọi trang cùng liên kết tới một tệp CSS, sửa tệp đó là cả trăm trang đổi theo."
+  },
+  "quiz2": {
+   "goc": "93cdc7",
+   "v": "Phần đứng trước ngoặc nhọn là bộ chọn. color là thuộc tính, red là giá trị."
+  }
+ },
+ "12.14": {
+  "quiz1": {
+   "goc": "2cf47b",
+   "v": "Thuộc tính text-align căn lề chữ. line-height đặt chiều cao dòng."
+  },
+  "quiz2": {
+   "goc": "b1fe32",
+   "v": "Hai mẫu cùng bộ chọn thì mẫu viết sau ghi đè mẫu viết trước."
+  }
+ },
+ "12.15": {
+  "hook": {
+   "goc": "254c6b",
+   "x": "Màn hình hiển thị được hơn 16 triệu màu. Muốn đặt màu chữ, màu nền cho trang web, ta gọi tên màu thế nào?"
+  },
+  "rgb": {
+   "goc": "aa77ba",
+   "x": "Hệ màu RGB trộn ba màu đỏ, lục, lam, mỗi màu có giá trị từ 0 đến 255. Có thể viết dạng rgb(255, 0, 0) hoặc mã hexa #FF0000. Tổng cộng khoảng 16,7 triệu màu."
+  },
+  "hsl": {
+   "goc": "b5a262",
+   "x": "Hệ màu HSL gồm Hue là vị trí trên vòng màu từ 0° đến 360°, Saturation là độ bão hoà, và Lightness là độ sáng."
+  },
+  "color": {
+   "goc": "f74c4d",
+   "x": "Với tiêu đề: color đặt màu chữ trắng, background-color đặt màu nền xanh đậm, border đặt viền vàng dày 2 pixel."
+  },
+  "combo": {
+   "goc": "7ed08d",
+   "x": "Bộ chọn tổ hợp chọn phần tử theo quan hệ: E F (cách nhau một dấu cách) chọn mọi con cháu F của E. E > F chỉ chọn con trực tiếp. E + F chọn anh em đứng liền sau E."
+  },
+  "myth": {
+   "goc": "b3d1d7",
+   "x": "Bộ chọn \"E F\" và \"E > F\" cho kết quả như nhau? Không! E > F chỉ chọn con trực tiếp, không chọn cháu."
+  },
+  "quiz1": {
+   "goc": "39fed3",
+   "v": "Ba số lần lượt là đỏ, lục, lam. Chỉ số thứ ba bằng 255 nên ra màu lam."
+  },
+  "quiz2": {
+   "goc": "83f5c9",
+   "v": "Thuộc tính background-color là màu nền. color là màu chữ, border là đường viền."
+  }
+ },
+ "12.16": {
+  "cls": {
+   "goc": "5767b6",
+   "x": "Bộ chọn class viết dấu chấm trước tên, áp dụng cho mọi phần tử có class đó, ở đây viền nét đứt và vùng đệm 12 pixel. Bộ chọn id viết dấu #, áp dụng cho đúng một phần tử."
+  },
+  "quiz1": {
+   "goc": "d46c9b",
+   "v": "Từ trong ra ngoài: nội dung, padding, border, margin."
+  },
+  "quiz2": {
+   "goc": "953419",
+   "v": "Dấu chấm chỉ class. Dấu # mới chỉ id."
+  }
+ },
+ "12.17": {
+  "pseudo": {
+   "goc": "2ffbb0",
+   "x": "Lớp giả, viết sau dấu hai chấm (:), mô tả trạng thái, như a:hover khi di chuột lên liên kết thì đổi màu cam. Phần tử giả, viết sau hai dấu hai chấm (::), chọn một phần, như ::first-letter phóng chữ cái đầu to gấp đôi."
+  },
+  "order": {
+   "goc": "aeb891",
+   "x": "Thứ tự ưu tiên từ cao xuống thấp: mẫu có !important, CSS trực tiếp trong thẻ, rồi đến trọng số của bộ chọn, cuối cùng mới xét mẫu viết sau cùng."
+  },
+  "weight": {
+   "goc": "04864f",
+   "x": "Trọng số bộ chọn tính bằng tổng: mỗi id được 100, mỗi class hay lớp giả được 10, mỗi thẻ hay phần tử giả được 1 điểm. Trọng số lớn hơn thì thắng."
+  },
+  "quiz1": {
+   "goc": "c5964e",
+   "v": "Trọng số của id là 100, của class là 10, của thẻ là 1, nên id thắng."
+  },
+  "quiz2": {
+   "goc": "b610ad",
+   "v": "Lớp giả :hover áp dụng khi con trỏ nằm trên liên kết. ::first-line chọn dòng đầu tiên."
+  }
+ },
+ "12.18": {
+  "quiz1": {
+   "goc": "f02c5a",
+   "v": "Người xem quen tìm thông tin liên hệ ở cuối trang."
+  },
+  "quiz2": {
+   "goc": "f79db9",
+   "v": "Mặc định các div xếp dọc. Đặt display: flex thì các khối con nằm cùng một hàng."
+  }
+ },
+ "12.19": {
+  "quiz1": {
+   "goc": "3f2309",
+   "v": "Khôi phục dữ liệu làm bằng phần mềm chuyên dụng, cùng nhóm với cài đặt và diệt virus."
+  },
+  "quiz2": {
+   "goc": "437f34",
+   "v": "Phải hỏi và nghe rõ khách mô tả lỗi thì mới sửa đúng chỗ hỏng."
+  }
+ },
+ "12.20": {
+  "quiz1": {
+   "goc": "20d9e5",
+   "v": "Bảo mật hệ thống lo chống tấn công. Quản trị mạng lo mạng chạy thông, bảo trì lo máy chủ ổn định."
+  },
+  "quiz2": {
+   "goc": "7cbbaf",
+   "v": "Càng nhiều thiết bị và dịch vụ lên mạng thì càng cần người vận hành, bảo vệ."
+  }
+ },
+ "12.21": {
+  "quiz1": {
+   "goc": "c843fc",
+   "v": "Bệnh án là hồ sơ của người bệnh nên thuộc ngành y tế."
+  },
+  "quiz2": {
+   "goc": "bb8de2",
+   "v": "Phải có chủ đề, người nói, thời gian thì mới trình bày và thảo luận được."
+  }
+ },
+ "12.22k": {
+  "spec": {
+   "goc": "74f591",
+   "x": "Khi chọn thiết bị, xem số cổng, tốc độ mỗi cổng như 100 Mbps hay 1 Gbps, và với Wi-Fi thì xem chuẩn và vùng phủ sóng."
+  },
+  "quiz1": {
+   "goc": "7fe156",
+   "v": "Repeater nhận tín hiệu yếu rồi khuếch đại để truyền xa hơn."
+  },
+  "quiz2": {
+   "goc": "e06da9",
+   "v": "Switch nhớ địa chỉ MAC của máy ở từng cổng, nên gửi đúng cổng cần nhận."
+  }
+ },
+ "12.22u": {
+  "modes": {
+   "goc": "3acfcf",
+   "x": "Nhấn phím Windows + P để chọn chế độ: chỉ màn hình máy tính, nhân bản hai màn hình giống nhau, mở rộng thành màn hình lớn hơn, hoặc chỉ màn hình thứ hai."
+  },
+  "quiz1": {
+   "goc": "83b60c",
+   "v": "HDMI truyền cả hình và tiếng. VGA chỉ truyền hình."
+  },
+  "quiz2": {
+   "goc": "d3ef34",
+   "v": "Nhân bản cho hai màn hình giống nhau. Mở rộng biến màn chiếu thành phần nối thêm."
+  }
+ },
+ "12.23k": {
+  "cables": {
+   "goc": "9b24b0",
+   "x": "Cáp xoắn gồm các cặp dây đồng xoắn vào nhau để giảm nhiễu, có loại UTP không vỏ chống nhiễu và STP có vỏ, rẻ, dùng trong phạm vi khoảng 100 m. Cáp quang truyền bằng ánh sáng, băng thông lớn, đi xa hàng chục km."
+  },
+  "quiz1": {
+   "goc": "c32272",
+   "v": "Cáp xoắn chỉ dùng tốt trong khoảng 100 m, Bluetooth khoảng 10 m. Cáp quang đi xa hàng chục km."
+  },
+  "quiz2": {
+   "goc": "c88e38",
+   "v": "Giữa biển không có cáp và trạm phát sóng, chỉ có vệ tinh phủ tới."
+  }
+ },
+ "12.23u": {
+  "quiz1": {
+   "goc": "17895f",
+   "v": "Đặt ở đầu trang để người xem vào là thấy và chuyển trang được ngay."
+  },
+  "quiz2": {
+   "goc": "fefd0f",
+   "v": "Biết web làm gì, cho ai xem thì mới chọn được bố cục và màu sắc."
+  }
+ },
+ "12.24k": {
+  "hook": {
+   "goc": "89969b",
+   "x": "Thư viện mới xây cần nối 30 máy tính, một máy in và Wi-Fi cho bạn đọc. Thiết kế mạng bắt đầu từ đâu?"
+  },
+  "ip": {
+   "goc": "599619",
+   "x": "Dùng dải địa chỉ IP riêng như 192.168.x.x. Router, máy in, máy chủ đặt địa chỉ tĩnh cố định. Các máy trạm nhận địa chỉ tự động."
+  },
+  "quiz1": {
+   "goc": "8566d3",
+   "v": "Chưa biết cần bao nhiêu máy, dùng vào việc gì thì không thể chọn thiết bị hay đi dây."
+  },
+  "quiz2": {
+   "goc": "2ea6dd",
+   "v": "Địa chỉ máy in cố định thì các máy khác luôn tìm thấy nó."
+  }
+ },
+ "12.24u": {
+  "quiz1": {
+   "goc": "9649e6",
+   "v": "Favicon là hình nhỏ trên thẻ trình duyệt. Logo nằm trong trang, banner là ảnh lớn đầu trang."
+  },
+  "quiz2": {
+   "goc": "6055a3",
+   "v": "Điện thoại và máy tính hiển thị khác nhau, nên phải xem trước trên từng loại."
+  }
+ },
+ "12.25k": {
+  "quiz1": {
+   "goc": "0098d8",
+   "v": "Thư đã gắn nhãn rác hay không rác, máy học từ nhãn có sẵn nên là học có giám sát."
+  },
+  "quiz2": {
+   "goc": "ddb2bf",
+   "v": "Dữ liệu thô có lỗi, thiếu, trùng, phải làm sạch rồi mới huấn luyện."
+  }
+ },
+ "12.25u": {
+  "quiz1": {
+   "goc": "d3ab96",
+   "v": "Mục Bản đồ nhúng ứng dụng Google Maps. Google Forms dùng cho biểu mẫu."
+  },
+  "quiz2": {
+   "goc": "620969",
+   "v": "Chân trang xuất hiện ở cuối mọi trang, hợp để ghi bản quyền và liên hệ."
+  }
+ },
+ "12.26k": {
+  "quiz1": {
+   "goc": "199b5e",
+   "v": "Hệ khuyến nghị dựa vào những gì em đã xem để gợi ý tiếp."
+  },
+  "quiz2": {
+   "goc": "ec74af",
+   "v": "Tốc độ nói về dữ liệu sinh ra nhanh. Khối lượng nói về dung lượng lớn."
+  }
+ },
+ "12.26u": {
+  "quiz1": {
+   "goc": "58fc77",
+   "v": "Trang chủ chỉ tóm tắt, chi tiết để ở trang con cho gọn."
+  },
+  "quiz2": {
+   "goc": "d7090e",
+   "v": "Nháy dấu ba chấm cạnh trang cha sẽ thấy mục Thêm trang con."
+  }
+ },
+ "12.27k": {
+  "hook": {
+   "goc": "c4fdb0",
+   "x": "Bộ gene người dài khoảng 3 tỉ kí tự A, C, G, T. Nếu đọc bằng tay thì mất cả nghìn năm. Vậy con người đã làm thế nào?"
+  },
+  "algo": {
+   "goc": "f9ad77",
+   "x": "Cùng một máy tính, tìm một giá trị trong 1 tỉ phần tử đã sắp xếp: tìm tuần tự cần tới 1 tỉ bước, tìm nhị phân chỉ cần khoảng 30 bước. Thuật toán tốt quan trọng không kém phần cứng."
+  },
+  "quiz1": {
+   "goc": "cfb602",
+   "v": "Mỗi bước bỏ đi một nửa nên chỉ cần khoảng 30 bước. Tìm tuần tự có thể tới 1 tỉ bước."
+  },
+  "quiz2": {
+   "goc": "aba880",
+   "v": "Dữ liệu quá lớn thì phải chia cho nhiều máy cùng xử lí."
+  }
+ },
+ "12.27u": {
+  "quiz1": {
+   "goc": "64e0ed",
+   "v": "Google Forms tạo biểu mẫu rồi nhúng vào trang. Google Drive để lưu tệp."
+  },
+  "quiz2": {
+   "goc": "9f65f6",
+   "v": "Bản tóm tắt nằm trong tab Câu trả lời của Google Forms, có sẵn biểu đồ."
+  }
+ },
+ "12.28k": {
+  "result": {
+   "goc": "b0df24",
+   "x": "Biểu đồ cho thấy: nhóm thu nhập cao có tỉ lệ tín dụng tốt cao nhất, khoảng 29%. Nhóm thu nhập thấp có tỉ lệ kém cao nhất, khoảng 38%. Còn mức tín dụng trung bình ổn định nhất, chiếm trên 50% ở mọi nhóm."
+  },
+  "quiz1": {
+   "goc": "70b033",
+   "v": "Power Query thêm được cột điều kiện, đổi số tuổi thành nhóm tuổi."
+  },
+  "quiz2": {
+   "goc": "3aa732",
+   "v": "Nhóm đông luôn có số lượng lớn hơn, nên phải so theo phần trăm mới công bằng."
+  }
+ },
+ "12.28u": {
+  "quiz1": {
+   "goc": "7e8e50",
+   "v": "Trang con đổ dọc theo trang cha. Các trang cùng cấp mới nằm ngang trên thanh điều hướng."
+  },
+  "quiz2": {
+   "goc": "d70a10",
+   "v": "Mẫu giao diện quy định màu và phông chung, đổi một lần là cả website đổi theo."
+  }
+ },
+ "12.29k": {
+  "quiz1": {
+   "goc": "260670",
+   "v": "Bay trong buồng lái ảo thì sai cũng không ai bị thương, lại đỡ tốn nhiên liệu."
+  },
+  "quiz2": {
+   "goc": "0efb27",
+   "v": "Máy tính dựng mô hình khí quyển rồi chạy thử để đoán thời tiết những ngày tới."
+  }
+ },
+ "12.30k": {
+  "quiz1": {
+   "goc": "1fb54a",
+   "v": "GeoGebra vẽ hình và đồ thị toán học. Avogadro dựng phân tử, PhET mạnh về vật lí, hoá học."
+  },
+  "quiz2": {
+   "goc": "c425bd",
+   "v": "Đổi thông số rồi quan sát mới thấy quy luật, đó là mục đích của mô phỏng."
+  }
+ }
+}

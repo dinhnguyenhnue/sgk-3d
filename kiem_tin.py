@@ -1,5 +1,5 @@
 """Đi hết từng bài Tin học: đủ bốn chặng, mọi cảnh, mọi bước, trả lời sai rồi đúng; chụp mọi cảnh thành tờ ảnh nhỏ.
-Dùng: python -X utf8 kiem_tin.py [lớp...] [lab] [keo] [mau] [giong] [--soi] [--anh]
+Dùng: python -X utf8 kiem_tin.py [lớp...] [lab] [keo] [phim] [diem] [chu] [mau] [giong] [--soi] [--anh]
 Không ghi gì thì thử tất cả. Thêm --soi để tìm biển bị che, chữ nhỏ (ghi ở _anh/soi_*.txt). Thêm --anh để chụp mọi cảnh thành tờ ảnh _anh/tin_<lớp>_<phần>_<tờ>.jpg (chậm gấp đôi)."""
 import json
 import os
@@ -101,7 +101,7 @@ def lop(viec):
                         if pg.evaluate(f"gd.spreads[{i}].thu.st.b") != k:
                             errs.append(f"{ma} cảnh {c + 1}: bước {k + 1} không chạy")
                     t = pg.inner_text("#bai")
-                    if any(x in t for x in ("undefined", "NaN", "null", "[object")):
+                    if any(x in t for x in ("undefined", "NaN", "null", "[object")) or pg.evaluate("()=>{let x=0;gd.scene.traverseVisible(o=>{if(/#LỖI/.test(o.chu))x=1});return x}"):
                         errs.append(f"{ma} cảnh {c + 1}: chữ hỏng")
                     if pg.locator("#chayct").count():
                         bam("#chayct")
@@ -117,20 +117,26 @@ def lop(viec):
                     errs.append(ma + ": không tới chặng Chốt")
                 chup(ma + " chot")
                 bam("#sang")
-                for q in range(2):
-                    d = pg.evaluate(f"gd.spreads[{i}].thu.b.q[{q}][2]")
-                    sai = 0 if d else 1
-                    bam(".chon button", sai)
-                    if pg.locator(".chon .no").count() != 1:
-                        errs.append(f"{ma}: câu {q + 1} không báo sai")
-                    bam(".chon button", d)
-                    if pg.locator(".chon .ok").count() != 1:
-                        errs.append(f"{ma}: câu {q + 1} không báo đúng")
-                    if q == 0:
-                        bam("#cau")
-                chup(ma + " kiem")
-                if ma not in json.loads(pg.evaluate("localStorage.gd||'{}'")).get("tin-hoc", []):
-                    errs.append(ma + ": không đánh dấu xong bài")
+                xong = lambda: ma in json.loads(pg.evaluate("localStorage.gd||'{}'")).get("tin-hoc", [])
+                for luot in ("sai trước", "đúng ngay"):
+                    for q in range(2):
+                        d = pg.evaluate(f"gd.spreads[{i}].thu.st.Q[{q}][2]")
+                        if luot == "sai trước":
+                            bam(".chon button", 0 if d else 1)
+                            if pg.locator(".chon .no").count() != 1:
+                                errs.append(f"{ma}: câu {q + 1} không báo sai")
+                        bam(".chon button", d)
+                        if pg.locator(".chon .ok").count() != 1:
+                            errs.append(f"{ma}: câu {q + 1} không báo đúng")
+                        if q == 0:
+                            bam("#cau")
+                    if luot == "sai trước":
+                        chup(ma + " kiem")
+                        if xong():
+                            errs.append(ma + ": chọn sai cả hai câu mà vẫn tính xong bài")
+                        bam("#lamlaikt")
+                if not xong():
+                    errs.append(ma + ": đúng cả hai câu mà không đánh dấu xong bài")
             except Exception as e:
                 errs.append(f"{ma}: {str(e)[:260]}")
         b.close()
@@ -143,6 +149,26 @@ def lop(viec):
         s.save(shots / f"tin_{g}_{phan}_{t // MOI}.jpg", quality=84)
     (shots / f"soi_{g}_{phan}.txt").write_text("\n".join(soi), encoding="utf8")
     return f"lớp {g} phần {phan + 1}/{tong}: {len(ds)} bài, {len(soi)} biển cần xem lại", errs
+
+
+def cau_le(pg):
+    """Câu hỏi đơn ở trang thí nghiệm và các môn khác: sai trước rồi đúng thì không tính, mở lại trang và đúng ngay thì tính."""
+    errs, luu = [], lambda: pg.evaluate("(gd.spreads[gd.active].ma||gd.spreads[gd.active].tab)+'|'+JSON.stringify(JSON.parse(localStorage.gd||'{}')[gd.book]||[])")
+    dung = "()=>{const q=gd.spreads[gd.active].quiz;return[...document.querySelectorAll('.quiz button')].findIndex(b=>b.innerHTML===(()=>{const x=document.createElement('p');x.innerHTML=q.opts[q.right];return x.innerHTML})())}"
+    for luot in ("sai trước", "đúng ngay"):
+        k = pg.evaluate(dung)
+        if luot == "sai trước":
+            pg.locator(".quiz button").nth(0 if k else 1).click()
+        pg.locator(".quiz button").nth(k).click()
+        if not pg.locator(".quiz .ok").count():
+            errs.append("câu hỏi không báo đúng")
+        ten, ds = luu().split("|", 1)
+        if (ten in json.loads(ds)) != (luot == "đúng ngay"):
+            errs.append(f"{luot}: đánh dấu không đúng")
+        if luot == "sai trước":  # mở rồi đóng mục lục là vẽ lại trang, câu hỏi về lúc đầu
+            pg.click("#pos")
+            pg.click("#pos")
+    return errs
 
 
 def thi_nghiem(viec):
@@ -197,9 +223,7 @@ def thi_nghiem(viec):
                         ra.add(pg.inner_html("#out"))
                 if any(w in x for x in ra for w in ("NaN", "undefined", "Infinity")):
                     errs.append(f"{t}: kết quả hỏng")
-                pg.locator(".quiz button").nth(pg.evaluate("gd.spreads[gd.active].quiz.right")).click()
-                if not pg.locator(".quiz .ok").count():
-                    errs.append(t + ": câu hỏi không báo đúng")
+                errs += [f"{t}: {x}" for x in cau_le(pg)]
             except Exception as e:
                 errs.append(f"{t}: {str(e)[:260]}")
         b.close()
@@ -254,7 +278,7 @@ def keo_tha(_):
 
 
 def ban_phim(_):
-    """Học trọn một đoạn chỉ bằng bàn phím: Tab tới đáp án, Enter để chọn và đi tiếp, mũi tên lật trang, Esc về thư viện."""
+    """Học trọn một đoạn chỉ bằng bàn phím: Tab tới đáp án, Enter để chọn và đi tiếp, Esc mở mục lục rồi mới về thư viện."""
     errs = []
     with sync_playwright() as p:
         b = p.chromium.launch(args=ARGS)
@@ -280,8 +304,10 @@ def ban_phim(_):
             pg.wait_for_timeout(120)
             if st()[:2] != mong:
                 errs.append(f"Enter: chờ {mong}, nhận {st()[:2]}")
-        pg.keyboard.press("ArrowRight")
-        pg.wait_for_function("()=>!gd.turning&&gd.spreads[gd.active]?.ma==='6.02'", timeout=20000)
+        pg.keyboard.press("Escape")
+        pg.wait_for_timeout(300)
+        if not pg.evaluate("!!gd.book&&!!document.querySelector('.ml')"):
+            errs.append("Esc lần đầu phải mở mục lục, không được rời sách")
         pg.keyboard.press("Escape")
         pg.wait_for_function("()=>!gd.book&&!gd.turning", timeout=20000)
         ten = pg.evaluate("[...document.querySelectorAll('button')].filter(e=>e.offsetParent&&!(e.innerText.trim()||e.getAttribute('aria-label')||e.title)).length")
@@ -289,6 +315,178 @@ def ban_phim(_):
             errs.append(f"{ten} nút không có tên cho trình đọc màn hình")
         b.close()
     return "học bằng bàn phím, viền báo, tên nút", errs
+
+
+def trang(p, ma):
+    b = p.chromium.launch(args=ARGS)
+    pg = b.new_page(viewport={"width": 1366, "height": 768}, reduced_motion="reduce")
+    pg.set_default_timeout(8000)
+    pg.add_init_script("localStorage.gdAm='{\"giong\":0,\"hieu\":0,\"nhac\":0}'")
+    pg.goto(f"{URL}#tin-hoc/{ma}", timeout=60000)
+    pg.wait_for_function("()=>window.gd?.active>=0&&!gd.turning", timeout=40000)
+    return b, pg
+
+
+def dieu_huong(_):
+    """Phím và bút trình chiếu đi từng bước trong bài; chưa học xong thì không nhảy sang bài khác; mỗi lúc chỉ có một nút đỏ."""
+    errs = []
+    with sync_playwright() as p:
+        b, pg = trang(p, "6.06")
+        pg.on("pageerror", lambda e: errs.append(str(e)[:220]))
+        st = lambda: pg.evaluate("(()=>{const s=gd.spreads[gd.active],t=s.thu?.st;return[s.ma,t?.c,t?.i,t?.b,t?.q]})()")
+
+        def bam(k):
+            pg.keyboard.press(k)
+            pg.wait_for_timeout(40)
+            pg.wait_for_function("()=>!gd.turning", timeout=20000)
+            return st()
+
+        def mot_nut_do(luc):
+            L = pg.evaluate("[...document.querySelectorAll('.panel button')].filter(e=>e.offsetParent&&getComputedStyle(e).backgroundColor==='rgb(210, 65, 30)').map(e=>e.innerText)")
+            if len(L) > 1:
+                errs.append(f"{luc}: {len(L)} nút đỏ {L}")
+
+        mot_nut_do("chặng Đoán")
+        n = pg.evaluate("gd.spreads[gd.active].thu.b.b.map(c=>'ftnc'.includes(c.k)?c.i.length:c.k==='s'?2:c.k==='k'?1:-1)")
+        mong = [["6.06", 1, i, j, 0] for i, k in enumerate(n) for j in range(-1, k)] + [["6.06", 2, len(n) - 1, None, 0], ["6.06", 3, len(n) - 1, None, 0]]
+        for t, m in enumerate(mong):
+            r = bam(("ArrowRight", "PageDown", " ")[t % 3])
+            mot_nut_do(f"bước {t + 1}")
+            if r[:3] != m[:3] or (m[3] is not None and r[3] != m[3]):
+                errs.append(f"lần bấm {t + 1}: chờ {m}, nhận {r}")
+                break
+        if bam("ArrowRight")[:2] != ["6.06", 3]:
+            errs.append("chưa trả lời mà phím mũi tên đã rời bài")
+        for q in range(2):
+            d = pg.evaluate(f"gd.spreads[gd.active].thu.st.Q[{q}]?.[2]")
+            bam(str((d or 0) + 1) if q else "abcd"[d or 0])
+            if not pg.locator(".chon .ok").count():
+                errs.append(f"câu {q + 1}: phím số hoặc chữ cái không chọn được đáp án")
+            mot_nut_do(f"trả lời câu {q + 1}")
+            r = bam("PageDown")
+        if r[:2] != ["6.07", 0]:
+            errs.append(f"học xong bấm tiếp phải sang 6.07, nhận {r}")
+        # lùi từng bước, không rời bài
+        di_toi = [st()] + [bam("ArrowRight") for _ in range(7)]
+        lui = [bam(("ArrowLeft", "PageUp")[k % 2]) for k in range(7)]
+        if [x[:4] for x in lui[:-1]] != [x[:4] for x in di_toi[-2:0:-1]] or lui[-1][:2] != ["6.07", 0] or bam("ArrowLeft")[:2] != ["6.07", 0]:
+            errs.append(f"lùi không đúng đường đã đi: tới {di_toi}, lùi {lui}")
+        # lỡ bấm Bài sau thì Bài trước đưa về đúng cảnh đang học
+        pg.evaluate("()=>{const t=gd.spreads[gd.active].thu;t.chang(1);while(t.st.i<2)t.tiep()}")
+        pg.click("#next")
+        pg.wait_for_function("()=>!gd.turning&&gd.spreads[gd.active].ma==='6.08'", timeout=20000)
+        pg.click("#prev")
+        pg.wait_for_function("()=>!gd.turning&&gd.spreads[gd.active].ma==='6.07'", timeout=20000)
+        if st()[:3] != ["6.07", 1, 2]:
+            errs.append(f"quay lại bài thì mất chỗ đang học: {st()}")
+        # mục lục đang mở thì phím mũi tên không chạy bài ở dưới
+        bam("Escape")
+        if not pg.locator(".ml").count() or bam("ArrowRight")[:3] != ["6.07", 1, 2]:
+            errs.append("Esc phải mở mục lục và khoá phím đi bước")
+        # bài có thí nghiệm: nút nói đúng nơi sẽ tới
+        nhan = lambda: [pg.inner_text("#prev"), pg.inner_text("#next")]
+        di = lambda ma: (pg.evaluate("m=>gd.go(gd.spreads.findIndex(s=>s.ma===m))", ma), pg.wait_for_function("m=>!gd.turning&&gd.spreads[gd.active].ma===m", arg=ma, timeout=20000))
+        for ma, m in (("3.05", ["Bài trước", "Thí nghiệm"]), ("3.05-tn1", ["Về bài học", "Bài sau"]), ("10.06-tn1", ["Về bài học", "Thí nghiệm"]), ("3.01", ["Về thư viện", "Bài sau"])):
+            di(ma)
+            if nhan() != m:
+                errs.append(f"{ma}: nút ghi {nhan()}, chờ {m}")
+            mot_nut_do(ma)
+        di("3.06")
+        pg.click("#prev")
+        pg.wait_for_function("()=>!gd.turning", timeout=20000)
+        if st()[0] != "3.05":
+            errs.append(f"Bài trước ở 3.06 dẫn tới {st()[0]}")
+        b.close()
+    return "phím và bút trình chiếu đi từng bước, một nút đỏ, nút ghi đúng nơi tới", errs
+
+
+def cham_diem(_):
+    """Đáp án đúng nằm đều ở các ô; chỉ lần chọn đầu tiên mới tính; mục lục ghi điểm."""
+    errs = []
+    with sync_playwright() as p:
+        b, pg = trang(p, "3.04")
+        pg.on("pageerror", lambda e: errs.append(str(e)[:220]))
+        r = pg.evaluate("""()=>{const v=[0,0,0,0];let hong=0;for(const s of gd.spreads)if(s.thu)(s.thu.st.Q||s.thu.b.q).forEach((q,i)=>{const g=s.thu.b.q[i];if(g[1].length===3)v[q[2]]++;if(q[1][q[2]]!==g[1][g[2]]||[...q[1]].sort().join()!==[...g[1]].sort().join()||q[1].slice(0,-1).some(x=>/^(cả hai|cả ba|tất cả)$/i.test(x)))hong++});return[v,hong]}""")
+        tong = sum(r[0])
+        if any(not .24 < x / tong < .43 for x in r[0][:3]):
+            errs.append(f"đáp án đúng nằm lệch: A, B, C = {r[0][:3]}")
+        if r[1]:
+            errs.append(f"{r[1]} câu xáo xong bị sai đáp án")
+        nho = lambda: json.loads(pg.evaluate("localStorage.gd||'{}'"))
+        pg.evaluate("gd.spreads[gd.active].thu.chang(3)")
+
+        def tra_loi(sai):
+            for q in range(2):
+                d = pg.evaluate(f"(t=>(t.st.Q||t.b.q)[{q}][2])(gd.spreads[gd.active].thu)")
+                if q in sai:
+                    pg.locator(".chon button").nth(0 if d else 1).click()
+                pg.locator(".chon button").nth(d).click()
+                if q == 0:
+                    pg.click("#cau")
+        muc = lambda: (pg.click("#pos"), pg.locator(".ml[aria-current]").inner_text(), pg.click("#pos"))[1]
+        tra_loi([0])
+        if "1 trên 2" not in pg.inner_text("#bai") or "3.04" in nho().get("tin-hoc", []):
+            errs.append("sai câu đầu: phải ghi đúng ngay 1 trên 2 câu và chưa tính xong bài")
+        if "1/2" not in muc():
+            errs.append("mục lục không ghi điểm 1/2")
+        if pg.locator("#lamlaikt").count():
+            pg.click("#lamlaikt")
+            tra_loi([])
+            if "3.04" not in nho().get("tin-hoc", []) or "Xong" not in muc():
+                errs.append("đúng cả hai câu ngay lần đầu mà chưa tính xong bài")
+        else:
+            errs.append("không có nút làm lại phần kiểm tra")
+        b.close()
+    return f"vị trí đáp án đúng {r[0][:3]}, điểm tính lần chọn đầu", errs
+
+
+DOC = "không|một|hai|ba|bốn|năm|sáu|bảy|tám|chín|mười|trăm|nghìn|lăm|mốt"
+CHU_DOC = [  # dấu hiệu lời viết để đọc thành tiếng còn sót trên màn hình
+    r"đê đê|đê một|pi đi ép|ô lớn|lô ga|âm (một|năm)\b|HS không|a còng bắt|hexa thăng|Shift Tab|(?<!!)important,",
+    r"\bchấm (py|html|css|wav|png|jpe?g|pdf|sql)\b|hai chấm pdf|gạch (dưới|ngang) (hai|b)\b",
+    rf"\b(cộng|trừ|nhân|chia|mũ|phẩy|chỉ số|dư|đến|range|gán) ({DOC})\b(?! (số|phần|loại|hàm|tệp|bước|nhóm|kiểu|mảng|vào|xâu|cách|mức|trường|vật|đối|câu|hàng|lần|dòng|biến|ô|máy|thập|bit|khối|bài|trang|phông|màu))",
+    rf"({DOC}) phẩy ({DOC})|bằng ({DOC})(?= *[,.;!?]| và | thì )",
+]
+
+
+def soat_chu(_):
+    """Chữ trên màn hình: không còn lời viết theo tiếng đọc, dấu sao không bị nuốt, lời giải thích phải nói vì sao, chặng Đoán có lời mở riêng, bảng tính còn đủ ô."""
+    import re
+    errs = []
+    with sync_playwright() as p:
+        b, pg = trang(p, "3.01")
+        TIN = pg.evaluate("TIN")
+        if pg.evaluate("TINH({A1:5,B1:'=A1*C1'})('B1')") != 0:
+            errs.append("ô trống trong phép tính phải coi là 0 như bảng tính thật")
+        b.close()
+    sach = lambda s: re.sub(r"[*.,:;!?\"“”()]", "", s.lower()).strip()
+    for ma, bai in TIN.items():
+        if not bai["d"]["x"].strip():
+            errs.append(f"{ma}: chặng Đoán không có lời mở")
+        doan = [("Đoán", bai["d"]["x"])] + [(f"cảnh {i + 1}", c["x"]) for i, c in enumerate(bai["b"])] + [(f"câu {i + 1}", " | ".join([q[0], *q[1], q[3]])) for i, q in enumerate(bai["q"])]
+        for cho, x in doan:
+            for r in CHU_DOC:
+                m = re.search(r, x, re.I)
+                if m:
+                    errs.append(f"{ma} {cho}: «{x[max(0, m.start() - 25):m.end() + 15]}»")
+        for i, c in enumerate(bai["b"]):
+            if c["x"] == bai["d"]["x"]:
+                errs.append(f"{ma} cảnh {i + 1}: lặp lại lời mở đầu")
+            if c["k"] == "b" and not (isinstance(c["i"], dict) and all(re.fullmatch(r"[A-Z]+[0-9]+", o) for o in c["i"])):
+                errs.append(f"{ma} cảnh {i + 1}: bảng tính không có ô nào")
+        thua = {"doc", "at", "goc"} & {k for c in (bai["d"], *bai["b"]) for k in c}
+        if thua:
+            errs.append(f"{ma}: khoá chỉ dùng lúc thu tiếng lọt vào dữ liệu {sorted(thua)}")
+        ngan = [bai["d"]["h"], *bai["r"], *(c["h"] for c in bai["b"]), *(str(x) for c in bai["b"] if c["k"] in "ftncsk" for i in c["i"] for x in i[1:]), *(x for q in bai["q"] for x in (q[0], *q[1], q[3]))]
+        for x in ngan:
+            y = x.replace("\\*", "")
+            if "***" in y or y.count("*") > 1 and re.search(r"[A-Z0-9)]\*[$A-Z0-9(]", y) or y.count("*") % 2 and " * " not in y and not re.search(r"[\w)]\*[$\w(]", y):
+                errs.append(f"{ma}: dấu sao sẽ hiện sai «{x}»")
+        for i, q in enumerate(bai["q"]):
+            a, v = sach(q[1][q[2]]), sach(q[3])
+            if len(v.replace(a, "").split()) <= 3:
+                errs.append(f"{ma} câu {i + 1}: lời giải thích chỉ nhắc lại đáp án «{q[3]}»")
+    return f"soát chữ {len(TIN)} bài", errs
 
 
 def doi_chieu(_):
@@ -402,13 +600,14 @@ def theo_giong(ma):
 if __name__ == "__main__":
     A = sys.argv[1:]
     lops = [int(x) for x in A if x.isdigit()]
-    muc = [x for x in A if x in ("lab", "giong", "keo", "mau")]
+    muc = [x for x in A if x in ("lab", "giong", "keo", "mau", "phim", "diem", "chu")]
     tat = not lops and not muc
     viec = [(lop, (g, k, n)) for g in (lops or (range(12, 2, -1) if tat else [])) for n in [{10: 3, 11: 4, 12: 4, 9: 2}.get(g, 2)] for k in range(n)]
     if tat or "lab" in muc:
         viec += [(thi_nghiem, (k, 5)) for k in range(5)]
     if tat or "keo" in muc:
         viec += [(keo_tha, 0), (ban_phim, 0)]
+    viec += [(f, 0) for f, m in ((dieu_huong, "phim"), (cham_diem, "diem"), (soat_chu, "chu")) if tat or m in muc]
     if tat or "mau" in muc:
         viec += [(doi_chieu, 0)]
     if tat or "giong" in muc:

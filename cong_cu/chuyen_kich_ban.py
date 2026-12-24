@@ -1,10 +1,15 @@
 """Chuyển kịch bản video (lesson.json + timing.json) thành sach/tin-du-lieu.js.
-Chạy lại khi kịch bản thay đổi: python -X utf8 cong_cu/chuyen_kich_ban.py"""
-import glob, json, re
+Chạy lại khi kịch bản hoặc cong_cu/chu_man_hinh.json thay đổi: python -X utf8 cong_cu/chuyen_kich_ban.py
+
+Kịch bản viết để ĐỌC thành tiếng ("ô lớn của n bình phương"), màn hình cần chữ để NHÌN ("O(n²)").
+Phần để nhìn nằm ở chu_man_hinh.json: mã bài -> mã cảnh -> {x: lời giảng, h: tiêu đề, i: các mục, r: ghi nhớ, g: ghi chú cập nhật,
+q: câu hỏi, op: phương án, v: vì sao đáp án đúng, a: [bắt đầu, dài, tệp tiếng thu bổ sung], tm: mốc từng ý, goc: dấu kiểm của lời gốc}."""
+import glob, hashlib, json, re
 from pathlib import Path
 
 G = Path(__file__).parent.parent
 NGUON = "D:/AI/Make-AI-video/Tin_hoc"
+CHU = json.loads((G / "cong_cu/chu_man_hinh.json").read_text(encoding="utf8"))
 LOAI = {"flow": "f", "compare": "s", "cards": "c", "term": "k", "code": "m", "sheet": "b", "blocks": "l", "timeline": "t", "netmap": "n"}
 
 
@@ -72,29 +77,42 @@ def canh(s, tg, sc):
     return c
 
 
-ra = {}
-for p in sorted(glob.glob(NGUON + "/Lop_*/Bai_*")):
-    m = re.search(r"Lop_(\d+)[\\/]Bai_(\d+[ab]?)(_KHMT|_UD)?", p)
-    ma = f"{m[1]}.{m[2]}{ {'_KHMT': 'k', '_UD': 'u'}.get(m[3], '') }"
-    j = json.load(open(p + "/lesson.json", encoding="utf8"))
-    t = {s["id"]: s for s in json.load(open(p + "/timing.json", encoding="utf8"))["scenes"]}
-    tg = {k: [round(s["start"], 2), round(s["duration"], 2)] for k, s in t.items()}
-    b = {"t": j["title"], "o": j["objectives"], "b": [], "q": [], "am": 1}
-    for s in j["scenes"]:
-        k = s["kind"]
-        if k == "hook":
-            b["d"] = {"h": s["title"], "x": s["text"], "i": [[i.get("icon", "star"), nhan(i)] for i in s["items"]], "a": tg[s["id"]]}
-        elif k == "quiz":
-            b["q"].append([s["question"], s["options"], s["answer"], re.sub(r"^Đáp án [A-D]\s*[:,.]\s*", "", s["answer_text"])])
-        elif k == "recap":
-            b["r"] = [nhan(i) for i in s["items"]]
-            w = [x["k"] for x in t[s["id"]]["words"]]
-            cat = next((t[s["id"]]["words"][n]["t"] for n in range(len(w) - 1) if w[n] == "theo" and w[n + 1].startswith("dõi")), None)
-            a = tg[s["id"]]
-            b["ra"] = [a[0], round(min(a[1], cat - (0 if cat < a[0] else a[0])) - 0.1, 2)] if cat else a
-        elif k in LOAI and s["id"] != "goals":
-            b["b"].append(canh(s, tg, t))
-    b.setdefault("d", {"h": j["title"], "x": "", "i": b["b"][0].get("i", [])[:3] if isinstance(b["b"][0].get("i"), list) and b["b"][0]["k"] in "fcts" else [["question", "Em nghĩ sao?"]], "a": None})
-    ra[ma] = b
-(G / "sach/tin-du-lieu.js").write_text("/* Sinh tự động từ kịch bản video bằng cong_cu/chuyen_kich_ban.py, đừng sửa tay */\nwindow.TIN=" + json.dumps(ra, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf8")
-print(len(ra), "bài", sum(len(b["b"]) for b in ra.values()), "cảnh; thời gian chốt mẫu:", ra["6.01"]["ra"], [k for k, b in ra.items() if b["ra"][1] < 2])
+def kich_ban():
+    """Lần lượt (mã bài, thư mục, kịch bản)."""
+    for p in sorted(glob.glob(NGUON + "/Lop_*/Bai_*")):
+        m = re.search(r"Lop_(\d+)[\\/]Bai_(\d+[ab]?)(_KHMT|_UD)?", p)
+        yield f"{m[1]}.{m[2]}{ {'_KHMT': 'k', '_UD': 'u'}.get(m[3], '') }", p, json.load(open(p + "/lesson.json", encoding="utf8"))
+
+
+nhin = lambda c: {k: v for k, v in c.items() if k not in ("goc", "doc", "at")}  # phần để hiện; ba khoá kia chỉ để soát lời gốc và thu tiếng
+
+
+if __name__ == "__main__":
+    ra = {}
+    for ma, p, j in kich_ban():
+        t = {s["id"]: s for s in json.load(open(p + "/timing.json", encoding="utf8"))["scenes"]}
+        tg = {k: [round(s["start"], 2), round(s["duration"], 2)] for k, s in t.items()}
+        b = {"t": j["title"], "o": j["objectives"], "b": [], "q": [], "am": 1}
+        chu = CHU.get(ma, {})
+        for s in j["scenes"]:
+            k = s["kind"]
+            c = chu.get(s["id"], {})
+            if "goc" in c and c["goc"] != hashlib.md5(s["text"].encode()).hexdigest()[:6]:
+                print(f"lời gốc đã đổi, xem lại chu_man_hinh.json: {ma} {s['id']}")
+            if k == "hook":
+                b["d"] = {"h": s["title"], "x": s["text"], "i": [[i.get("icon", "star"), nhan(i)] for i in s["items"]], "a": tg[s["id"]]}
+                b["d"].update(nhin(c))
+            elif k == "quiz":
+                b["q"].append([c.get("q", s["question"]), c.get("op", s["options"]), s["answer"], c.get("v") or re.sub(r"^Đáp án [A-D]\s*[:,.]\s*", "", s["answer_text"])])
+            elif k == "recap":
+                b["r"] = c.get("r") or [nhan(i) for i in s["items"]]
+                w = [x["k"] for x in t[s["id"]]["words"]]
+                cat = next((t[s["id"]]["words"][n]["t"] for n in range(len(w) - 1) if w[n] == "theo" and w[n + 1].startswith("dõi")), None)
+                a = tg[s["id"]]
+                b["ra"] = [a[0], round(min(a[1], cat - (0 if cat < a[0] else a[0])) - 0.1, 2)] if cat else a
+            elif k in LOAI and s["id"] != "goals":
+                b["b"].append({**canh(s, tg, t), **nhin(c)})
+        b.setdefault("d", {"h": j["title"], "x": "", "i": b["b"][0].get("i", [])[:3] if isinstance(b["b"][0].get("i"), list) and b["b"][0]["k"] in "fcts" else [["question", "Em nghĩ sao?"]], "a": None, **nhin(chu.get("mo_dau", {}))})  # bài không có cảnh mở đầu; "mo_dau" không trùng mã cảnh nào
+        ra[ma] = b
+    (G / "sach/tin-du-lieu.js").write_text("/* Sinh tự động từ kịch bản video bằng cong_cu/chuyen_kich_ban.py, đừng sửa tay */\nwindow.TIN=" + json.dumps(ra, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf8")
+    print(len(ra), "bài", sum(len(b["b"]) for b in ra.values()), "cảnh; thời gian chốt mẫu:", ra["6.01"]["ra"], [k for k, b in ra.items() if b["ra"][1] < 2])

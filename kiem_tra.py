@@ -9,6 +9,8 @@ from pathlib import Path
 from PIL import Image
 from playwright.sync_api import sync_playwright
 
+from kiem_tin import cau_le
+
 here = Path(__file__).parent
 shots = here / "_anh"
 IDS = "toan vat-li hoa-hoc sinh-hoc ngu-van lich-su dia-li kinh-te-phap-luat tieng-anh tin-hoc cong-nghe tin-hoc-6".split()
@@ -95,11 +97,10 @@ def cuon(viec):
                     pg.screenshot(path=f)
                     imgs.append(f)
                 if pg.locator(".quiz").count():
-                    pg.locator(".quiz button").nth(pg.evaluate("gd.spreads[gd.active].quiz.right")).click()
-                    if not pg.locator(".quiz .ok").count():
-                        errs.append(f"trang {i}: câu hỏi")
+                    errs += [f"trang {i + 1}: {x}" for x in cau_le(pg)]
                 if i < n - 1:
                     pg.click("#next")
+            pg.keyboard.press("Escape")  # lần đầu mở mục lục, lần hai mới về thư viện
             pg.keyboard.press("Escape")
             pg.wait_for_function("()=>!gd.book&&!gd.turning", timeout=20000)
         except Exception as e:
