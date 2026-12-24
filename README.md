@@ -24,10 +24,11 @@ Sách 3D chạy ngay trên trình duyệt: lật trang, mô hình mọc lên, ch
 | Tệp | Việc |
 |---|---|
 | `index.html` | Máy sách: thư viện, lật trang, âm thanh, kéo thả, mục lục |
-| `sach/` | Nội dung và mô hình từng cuốn |
+| `sach/` | Nội dung và mô hình từng cuốn; `thiet-bi.js` là kho thiết bị dựng theo vật thật |
 | `tieng/` | Giọng đọc, mỗi bài một tệp |
 | `thu_vien/` | Three.js 0.170 đóng gói sẵn và phông Inter |
 | `cong_cu/chay_that.py` | Chạy thật các đoạn Python trong bài, đối chiếu kết quả |
+| `cong_cu/xem_do_vat.py`, `cong_cu/xem_canh.py` | Chụp cận cảnh đồ vật, chụp nhiều cảnh thành một tờ ảnh |
 
 Thử toàn bộ (cần Python và Playwright):
 

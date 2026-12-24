@@ -125,6 +125,7 @@ const banChu=()=>{const $=i=>document.getElementById(i),T=window.TIN||{},h=x=>St
 <script src="sach/dia-li.js"></script>
 <script src="sach/kinh-te-phap-luat.js"></script>
 <script src="sach/tieng-anh.js"></script>
+<script src="sach/thiet-bi.js"></script>
 <script src="sach/do-vat.js"></script>
 <script src="sach/tin-du-lieu.js"></script>
 <script src="sach/tin-tu-soan.js"></script>
@@ -157,7 +158,7 @@ scene.environment=new T.PMREMGenerator(renderer).fromScene(new RoomEnvironment()
 scene.environmentIntensity=.3;
 scene.add(new T.HemisphereLight('#fff','#cfe3da',.85));
 const key=new T.DirectionalLight('#fff4e2',1.4);key.position.set(-5,9,5);key.castShadow=true;
-key.shadow.mapSize.set(2048,2048);key.shadow.radius=6;key.shadow.bias=-.0006;key.shadow.normalBias=.02;
+key.shadow.mapSize.set(2048,2048);key.shadow.radius=3.5;key.shadow.bias=-.0006;key.shadow.normalBias=.02;
 Object.assign(key.shadow.camera,{left:-7,right:7,top:7,bottom:-7});scene.add(key);
 const fill=new T.DirectionalLight('#fff',.6);fill.position.set(1,2.5,9);scene.add(fill);
 let lech=0;
@@ -314,7 +315,7 @@ function tungBuoc(s,dau,buoc,nghi=420){let g,ban=0,ban2=0,het=0,id=0;
   const lai=()=>{id++;if(ban){ban2=1;return}ban2=het=0;dau();g=buoc()},di=async()=>{if(ban||het)return;ban=1;const r=await g.next();ban=0;if(ban2)return s.refresh();if(r.done)het=1;else{s.say(r.value[0]);if(r.value[1]!=null)s.dong?.(r.value[1])}};
   s.buoc=()=>{id++;return di()};s.lai=()=>s.refresh();s.chay=async()=>{if(het)s.refresh();const me=++id;while(me===id&&!het&&spreads[active]===s){await di();if(!het)await tween(nghi,()=>{})}};return lai}
 const BUOC=[{act:'buoc',label:'Một bước',chinh:1},{act:'chay',label:'Chạy hết'},{act:'lai',label:'Làm lại'}];
-const K={T,C,W,H,Y,px,cut,rect,disc,poly,on,label,mat,gm,stand,lay,tween,ease,back,lerp,newSpread,pageTex,bandTitle,quiz,tree,cloud,spreads,M,at,grp,ball,cyl,box,cone,ring,glass,tube,rod,dots,screen,words,solid,em,cao,f,bai,chuong,khoi,gach,tungBuoc,BUOC,get active(){return active},get cur(){return cur},giay,voi:(s,f)=>{cur=s;return f()},hieu:k=>am.hieu(k),doc:(m,a,t,f)=>am.doc(m,a,t,f),im:()=>am.im(),xong:k=>mark(book.id,k),daXong:k=>saved[book?.id]?.includes(k),ui:()=>ui(),go:i=>go(i),calm};
+const K={get moiTruong(){return scene.environment},T,C,W,H,Y,px,cut,rect,disc,poly,on,label,mat,gm,stand,lay,tween,ease,back,lerp,newSpread,pageTex,bandTitle,quiz,tree,cloud,spreads,M,at,grp,ball,cyl,box,cone,ring,glass,tube,rod,dots,screen,words,solid,em,cao,f,bai,chuong,khoi,gach,tungBuoc,BUOC,get active(){return active},get cur(){return cur},giay,voi:(s,f)=>{cur=s;return f()},hieu:k=>am.hieu(k),doc:(m,a,t,f)=>am.doc(m,a,t,f),im:()=>am.im(),xong:k=>mark(book.id,k),daXong:k=>saved[book?.id]?.includes(k),ui:()=>ui(),go:i=>go(i),calm};
 
 /* ---------- bìa và cuốn sách ---------- */
 const coverTex=(b,q=1)=>tex(W*px*q,Math.round(H*px*q),g=>{const w=W*px,h=Math.round(H*px);g.scale(q,q);g.fillStyle=b.mau;g.fillRect(0,0,w,h);g.save();b.bia(g,w,h);g.restore();

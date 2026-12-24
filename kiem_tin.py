@@ -35,6 +35,11 @@ for(const b of B){if(!b.parent.chu.trim())continue;const{width:w,height:h}=b.geo
 return ra}"""
 
 
+# Hai nhân vật đứng gần hơn một thân người thì xuyên vào nhau.
+GAN = """()=>{const N=[],r=[];gd.scene.traverseVisible(o=>{if(o.kd!==undefined)N.push(o.getWorldPosition(new gd.T.Vector3()))});
+ N.forEach((a,i)=>N.slice(i+1).forEach(b=>{const d=Math.hypot(a.x-b.x,a.z-b.z);if(d<.75)r.push(+d.toFixed(2))}));return r}"""
+
+
 # Bấm như người dùng nhưng gọn trong một lượt gọi: nút phải có thật, nằm trong khung nhìn và không bị thứ khác đè lên.
 BAM = """([q,n])=>{const e=document.querySelectorAll(q)[n];if(!e)return'không có nút '+q;e.scrollIntoView({block:'nearest'});const r=e.getBoundingClientRect(),h=document.elementFromPoint(r.x+r.width/2,r.y+r.height/2);
 if(!r.width||e.disabled)return'nút '+q+' không bấm được';if(!e.contains(h))return'nút '+q+' bị đè bởi '+(h?.id||h?.className||h?.tagName);e.click();return''}"""
@@ -65,10 +70,12 @@ def lop(viec):
                 raise RuntimeError(loi)
 
         def chup(nhan):
+            # bảng tính và bàn chạy mã xếp dòng sát nhau: dòng dưới luôn đè mép dòng trên, chưa chạm tới chữ
             for chu, che, co, x0, x1, y, ai in pg.evaluate(SOI) if XEM else []:
-                vi = ([f"bị che {che}% bởi {ai}"] if che > 40 else []) + ([f"chữ cao {co}px"] if co < 8 else []) + (["ra ngoài khung"] if x0 < 384 or x1 > 1372 or not 10 < y < 880 else [])
+                vi = ([f"bị che {che}% bởi {ai}"] if che > (34 if nhan[-1] in "bm" else 9) else []) + ([f"chữ cao {co}px"] if co < 8 else []) + (["ra ngoài khung"] if x0 < 384 or x1 > 1372 or not 10 < y < 880 else [])
                 if vi:
                     soi.append(f"{nhan} «{chu}» {', '.join(vi)}")
+            soi.extend(f"{nhan}: hai nhân vật chồng nhau, cách {d}" for d in (pg.evaluate(GAN) if XEM else []))
             if not ANH:
                 return
             pg.wait_for_timeout(45)
