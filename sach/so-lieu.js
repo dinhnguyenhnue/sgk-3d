@@ -32,17 +32,17 @@ window.SO_LIEU={
 'cong-nghe/Mạch điện':{do:v=>{const[I,a,b]=dien(v);return[['Dòng chính',I,'A',9,2],['Điện áp',v.U,'V',12],['Bóng 1',a,'W',36,1],['Bóng 2',b,'W',72,1]]}},
 'cong-nghe/Bánh răng':{do:v=>[['Bánh dẫn',60,'vòng/phút',120],['Bánh bị dẫn',60*v.a/v.b,'vòng/phút',120,1]]},
 /* Tin học */
-'tin-hoc/Số hóa âm thanh':{do:(v,d)=>[['Dung lượng',v.n*v.b,'bit',240],['Sai lệch trung bình',d.sai||0,'%',30,1]]},
-'tin-hoc/Vòng lặp while':{do:(v,d)=>[['a',d.a?.at(-1)[1]??v.a,'',24],['b',d.b?.at(-1)[1]??v.b,'',24]],bieu:(v,d)=>{const n=Math.max(4,lich(d.a||[],0));return{x:[0,n,'Lượt lặp'],y:[0,Math.max(v.a,v.b),'Giá trị'],vx:[0,n/2,n],duong:[{ten:'a',lich:d.a||[],m:1},{ten:'b',lich:d.b||[],m:0}],diem:[{p:d.a?.at(-1)||[0,v.a],m:1},{p:d.b?.at(-1)||[0,v.b],m:0}]}}},
-'tin-hoc/Tìm kiếm':{do:(v,d)=>[['Số lần so sánh',d.n||0,'lần',15],['Còn phải xét',d.con??15,'ô',15]]},
-'tin-hoc/Sắp xếp nổi bọt':{do:(v,d)=>[['So sánh',d.cmp||0,'lần',28],['Đổi chỗ',d.sw||0,'lần',28]],bieu:(v,d)=>({x:[0,28,'Số lần so sánh'],y:[0,28,'Số cặp còn sai thứ tự'],duong:[{lich:d.lich||[]}],diem:[{p:d.lich?.at(-1)||[0,0],m:1}]})},
-'tin-hoc/Độ phức tạp':{bieu:v=>({x:[2,64,'Kích thước dữ liệu n'],y:[0,4096,'Số phép tính'],vx:[2,16,32,48,64],moc:[{x:v.n}],duong:[{ten:'O(log n)',f:Math.log2,m:2},{ten:'O(n)',f:n=>n,m:0},{ten:'O(n log n)',f:n=>n*Math.log2(n),m:3},{ten:'O(n²)',f:n=>n*n,m:1}],diem:[{p:[v.n,v.n**2],m:1},{p:[v.n,v.n*Math.log2(v.n)],m:3}]})},
-'tin-hoc/Mô hình hộp CSS':{do:v=>[['Rộng nhìn thấy',200+2*(v.p+v.b),'px',400],['Rộng kể cả lề',200+2*(v.p+v.b+v.m),'px',400]]},
-'tin-hoc/Học có giám sát':{do:(v,d)=>[['Độ chính xác',(d.ok||0)*5,'%',100],['Đoán nhầm',20-(d.ok||0),'quả',20]]},
-'tin-hoc/Học không giám sát':{do:(v,d)=>[['Cách tâm trung bình',d.lich?.at(-1)?.[1]||0,'',2,2]],bieu:(v,d)=>{const n=Math.max(4,lich(d.lich||[],0));return{x:[1,n,'Lượt'],y:[0,2,'Khoảng cách tới tâm'],vx:[1,n],duong:[{lich:d.lich||[]}],diem:d.lich?.length?[{p:d.lich.at(-1),m:1}]:[]}}},
-'tin-hoc/Tự động hóa và AI':{do:(v,d)=>[['Nhận đúng cây lạ',(d.dg||0)/8*100,'%',100]],bieu:v=>{const D=n=>window.DUNG_CAY?window.DUNG_CAY(n)/8*100:0,L=Array.from({length:17},(_,n)=>[n,D(n)]);return{x:[0,16,'Số cây mẫu đã dạy'],y:[0,100,'Nhận đúng (%)'],vx:[0,4,8,12,16],duong:[{lich:L,bac:1}],diem:[{p:[v.n,D(v.n)],m:1}]}}},
-'tin-hoc/Bảng tính sống':{do:(v,d)=>[['Kết quả',d.r||0,'',50,2],['Điểm đang sửa',v.d,'điểm',10,1]]},
-'tin-hoc/Mô phỏng lan truyền':{do:(v,d)=>[['Đang bệnh',d.benh?.at(-1)[1]||0,'người',128],['Đã khỏi',d.khoi?.at(-1)[1]||0,'người',128]],bieu:(v,d)=>{const n=Math.max(10,lich(d.benh||[],0));return{x:[0,n,'Ngày'],y:[0,128,'Số người'],vx:[0,n/2,n],duong:[{ten:'Đang bệnh',lich:d.benh||[],m:1},{ten:'Đã khỏi',lich:d.khoi||[],m:0}],diem:[{p:d.benh?.at(-1)||[0,1],m:1},{p:d.khoi?.at(-1)||[0,0],m:0}]}}},
+'tong-hop/Số hóa âm thanh':{do:(v,d)=>[['Dung lượng',v.n*v.b,'bit',240],['Sai lệch trung bình',d.sai||0,'%',30,1]]},
+'tong-hop/Vòng lặp while':{do:(v,d)=>[['a',d.a?.at(-1)[1]??v.a,'',24],['b',d.b?.at(-1)[1]??v.b,'',24]],bieu:(v,d)=>{const n=Math.max(4,lich(d.a||[],0));return{x:[0,n,'Lượt lặp'],y:[0,Math.max(v.a,v.b),'Giá trị'],vx:[0,n/2,n],duong:[{ten:'a',lich:d.a||[],m:1},{ten:'b',lich:d.b||[],m:0}],diem:[{p:d.a?.at(-1)||[0,v.a],m:1},{p:d.b?.at(-1)||[0,v.b],m:0}]}}},
+'tong-hop/Tìm kiếm':{do:(v,d)=>[['Số lần so sánh',d.n||0,'lần',15],['Còn phải xét',d.con??15,'ô',15]]},
+'tong-hop/Sắp xếp nổi bọt':{do:(v,d)=>[['So sánh',d.cmp||0,'lần',28],['Đổi chỗ',d.sw||0,'lần',28]],bieu:(v,d)=>({x:[0,28,'Số lần so sánh'],y:[0,28,'Số cặp còn sai thứ tự'],duong:[{lich:d.lich||[]}],diem:[{p:d.lich?.at(-1)||[0,0],m:1}]})},
+'tong-hop/Độ phức tạp':{bieu:v=>({x:[2,64,'Kích thước dữ liệu n'],y:[0,4096,'Số phép tính'],vx:[2,16,32,48,64],moc:[{x:v.n}],duong:[{ten:'O(log n)',f:Math.log2,m:2},{ten:'O(n)',f:n=>n,m:0},{ten:'O(n log n)',f:n=>n*Math.log2(n),m:3},{ten:'O(n²)',f:n=>n*n,m:1}],diem:[{p:[v.n,v.n**2],m:1},{p:[v.n,v.n*Math.log2(v.n)],m:3}]})},
+'tong-hop/Mô hình hộp CSS':{do:v=>[['Rộng nhìn thấy',200+2*(v.p+v.b),'px',400],['Rộng kể cả lề',200+2*(v.p+v.b+v.m),'px',400]]},
+'tong-hop/Học có giám sát':{do:(v,d)=>[['Độ chính xác',(d.ok||0)*5,'%',100],['Đoán nhầm',20-(d.ok||0),'quả',20]]},
+'tong-hop/Học không giám sát':{do:(v,d)=>[['Cách tâm trung bình',d.lich?.at(-1)?.[1]||0,'',2,2]],bieu:(v,d)=>{const n=Math.max(4,lich(d.lich||[],0));return{x:[1,n,'Lượt'],y:[0,2,'Khoảng cách tới tâm'],vx:[1,n],duong:[{lich:d.lich||[]}],diem:d.lich?.length?[{p:d.lich.at(-1),m:1}]:[]}}},
+'tong-hop/Tự động hóa và AI':{do:(v,d)=>[['Nhận đúng cây lạ',(d.dg||0)/8*100,'%',100]],bieu:v=>{const D=n=>window.DUNG_CAY?window.DUNG_CAY(n)/8*100:0,L=Array.from({length:17},(_,n)=>[n,D(n)]);return{x:[0,16,'Số cây mẫu đã dạy'],y:[0,100,'Nhận đúng (%)'],vx:[0,4,8,12,16],duong:[{lich:L,bac:1}],diem:[{p:[v.n,D(v.n)],m:1}]}}},
+'tong-hop/Bảng tính sống':{do:(v,d)=>[['Kết quả',d.r||0,'',50,2],['Điểm đang sửa',v.d,'điểm',10,1]]},
+'tong-hop/Mô phỏng lan truyền':{do:(v,d)=>[['Đang bệnh',d.benh?.at(-1)[1]||0,'người',128],['Đã khỏi',d.khoi?.at(-1)[1]||0,'người',128]],bieu:(v,d)=>{const n=Math.max(10,lich(d.benh||[],0));return{x:[0,n,'Ngày'],y:[0,128,'Số người'],vx:[0,n/2,n],duong:[{ten:'Đang bệnh',lich:d.benh||[],m:1},{ten:'Đã khỏi',lich:d.khoi||[],m:0}],diem:[{p:d.benh?.at(-1)||[0,1],m:1},{p:d.khoi?.at(-1)||[0,0],m:0}]}}},
 };
 })();
 

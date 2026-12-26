@@ -19,7 +19,7 @@ const bang=(chu,w,h,{bg='#ffffff',muc=D,font='600 Inter',co=.3,can='center',day=
     g.clearRect(0,0,c.width,c.height);g.fillStyle=m;g.textBaseline='middle';g.textAlign=can;const x=can==='left'?c.width*.04:c.width/2;L.forEach((l,i)=>g.fillText(l,x,c.height/2+(i-(L.length-1)/2)*z*1.18+z*.05));t.needsUpdate=true;o.chu=chu;o.co=z/s;return o};
   o.mau=x=>{b.material=gm(x);return o};return o.set(chu)};
 const kh=(chu,bg=C.blue,muc='#fff')=>lac(TB.khoiChu(chu,bg,muc),.05,2.3);
-const TB=THIET_BI(K,song);
+const TB=THIET_BI(K,song),MH=window.MAN_HINH(K,TB);
 const V={...TB.V,question:()=>kh('?',TIM),info:()=>kh('i'),text:()=>kh('Aa'),copyright:()=>kh('©',D),number:()=>{const g=grp(at(kh('1',C.coral),-.5,0,0),at(kh('2','#e9a72c',D),.5,0,.12));g.scale.setScalar(.64);return g},people:()=>nhomNguoi(),users:()=>nhomNguoi()};
 const nhomNguoi=()=>{const L=[[1,-.36,-.12],[2,.36,-.12],[3,0,.2]].map(([k,x,z])=>{const n=nguoi(k);n.scale.setScalar(.72);return at(n,x,0,z)});return song(grp(...L),t=>L.forEach((n,i)=>{n.cham(t+i,i===Math.floor(t*.6)%3?'vay':'dung');n.position.y=.08*nhun(t,i*1.3,3.2)}))};
 /* nhãn gọi đích danh vật nào thì hiện đúng vật đó: [nhãn, đồ vật, chỉ thay khi bài đang chọn một trong các đồ vật này] */
@@ -33,8 +33,8 @@ const DUNG=[
 [/^nháy đúp/i,'nhayDup','mouse touch'],[/^nháy (nút )?phải/i,'nhayPhai','mouse hand'],[/^nháy/i,'nhayTrai','mouse'],[/^lăn nút cuộn/i,'cuonChuot'],[/^cuộn xuống/i,'cuonChuot','arrow'],[/^kéo (thả$|chuột|chọn)/i,'keoChuot','mouse folder hand'],[/^di chuyển chuột/i,'diChuot']
 ];
 const vat=(ten,nhan)=>{const d=nhan&&DUNG.find(([r,,cu])=>(!cu||cu.split(' ').includes(ten))&&r.test(String(nhan).replace(/\*/g,'')));if(d)ten=d[1];let o=mon(ten);const S=[];if(o.scale.x!==1)o=grp(o); // đồ vật tự mang tỉ lệ thì bọc lại, để cảnh gán tỉ lệ mới không xoá mất
-  o.traverse(x=>x.song&&S.push(x.song));o.songs=S;return o};
-const mon=ten=>{if(ten?.startsWith?.('op:'))return kh(ten.slice(3),ten.length>7?C.sun:C.blue,ten.length>7?D:'#fff');return(V[ten]||V.star)()};
+  const phang=o.phang||o.children[0]?.phang;o.traverse(x=>x.song&&S.push(x.song));o.songs=S;o.phang=phang;return o};
+const mon=ten=>{if(ten?.startsWith?.('op+:'))return kh(ten.slice(4),'#38854f','#fff');if(ten?.startsWith?.('op:'))return kh(ten.slice(3),ten.length>7?C.sun:C.blue,ten.length>7?D:'#fff');if(/^(\w+!)?\w+:/.test(ten||''))return MH(ten);const [a,b]=(ten||'').split(/=(.*)/s);V2??=window.DO_VAT_2(K,{TB,bang,nguoi,meo,song,kh});if(!V[a]&&!V2[a])console.warn('Không có đồ vật: '+ten);return(V[a]||V2[a]||V.star)(b)};let V2=null;
 
 /* ---------- nhân vật ---------- */
 const DA=['#f1c9a5','#e3b088','#c98f66'],AO=[C.blue,C.coral,'#2f9e6b',TIM,C.sun];
@@ -53,5 +53,5 @@ const meo=()=>{const dg=new T.OctahedronGeometry(.34,0);dg.scale(1.12,.82,.8);co
   const tn=new T.ConeGeometry(.31,.62,5),than=mm(tn,G2);than.position.y=.34;const khan=at(q(ring(.17,.05,C.sun),Math.PI/2),0,.56,0),duoiKhan=q(at(box(.1,.2,.04,C.sun),.12,.46,.17),0,0,.2),duoi=grp(...R(3).map(i=>{const m=mm(new T.OctahedronGeometry(.11-i*.018,0),i%2?G2:G3);m.position.set(0,i*.15,-i*.06);return m}));duoi.position.set(0,.16,-.3);duoi.rotation.x=-.5;
   const chan=[-1,1].map(s=>{const m=mm(new T.OctahedronGeometry(.1,0),G3);m.position.set(s*.15,.07,.14);return m});dau.position.y=.84;const g=grp(than,dau,khan,duoiKhan,duoi,...chan);
   g.cham=(t,k='dung')=>{dau.rotation.z=Math.sin(t*1.7)*.07;dau.rotation.y=Math.sin(t*.9)*.18;duoi.rotation.z=Math.sin(t*3)*.4;than.scale.y=1+Math.sin(t*2.6)*.02;chan.forEach((c,i)=>c.position.y=.07+(k==='di'?Math.max(0,Math.sin(t*10+i*Math.PI))*.1:0));if(k==='mung')dau.rotation.z=Math.sin(t*9)*.16;if(k==='buon'){dau.rotation.x=.35}else dau.rotation.x=0};return g};
-return{vat,nguoi,meo,bang,kh,chia,TB};
+return{vat,nguoi,meo,bang,kh,chia,TB,MH};
 };

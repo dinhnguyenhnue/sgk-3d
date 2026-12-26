@@ -456,7 +456,29 @@
  "5.15": {
   "ops": {
    "goc": "ed5e34",
-   "x": "Nhóm Các phép toán màu xanh lá có phép cộng (+), trừ (−), nhân (*), chia (/) và các phép so sánh lớn hơn (>), bằng (=), nhỏ hơn (<)."
+   "x": "Nhóm Các phép toán màu xanh lá có phép cộng (+), trừ (−), nhân (*), chia (/) và các phép so sánh lớn hơn (>), bằng (=), nhỏ hơn (<).",
+   "i": [
+    [
+     "op+:+",
+     "Cộng"
+    ],
+    [
+     "op+:-",
+     "Trừ"
+    ],
+    [
+     "op+:*",
+     "Nhân"
+    ],
+    [
+     "op+:/",
+     "Chia"
+    ],
+    [
+     "op+:>",
+     "So sánh"
+    ]
+   ]
   },
   "prog": {
    "goc": "8a23f2",
@@ -465,7 +487,20 @@
   },
   "area": {
    "goc": "f0f2bf",
-   "x": "Ví dụ, tính diện tích tam giác vuông: khối bên trong Dài * Rộng được tính trước, rồi khối bên ngoài chia 2 được tính sau."
+   "x": "Ví dụ, tính diện tích tam giác vuông: khối bên trong Dài * Rộng được tính trước, rồi khối bên ngoài chia 2 được tính sau.",
+   "h": "Diện tích *tam giác vuông*",
+   "i": [
+    [
+     "op+:*",
+     "Bên trong: Dài * Rộng",
+     "Tính *trước*"
+    ],
+    [
+     "op+:/",
+     "Bên ngoài: chia 2",
+     "Tính *sau*"
+    ]
+   ]
   },
   "recap": {
    "r": [
@@ -534,6 +569,21 @@
   "quiz2": {
    "goc": "73877d",
    "v": "Con số 39 độ là dữ liệu. Hiểu ra rằng mình đang sốt mới là thông tin."
+  },
+  "weather": {
+   "goc": "23919f",
+   "i": [
+    [
+     "rain",
+     "Dữ liệu",
+     "Khả năng mưa *90%*"
+    ],
+    [
+     "umbrella",
+     "Thông tin",
+     "Rất có thể mưa: *mang áo mưa*"
+    ]
+   ]
   }
  },
  "6.02": {
@@ -652,6 +702,10 @@
   "quiz2": {
    "goc": "ea3dce",
    "v": "Từ khoá ngắn giúp nhìn là nhớ. Viết cả đoạn văn thì sơ đồ rối."
+  },
+  "parts": {
+   "goc": "51575e",
+   "x": "Chủ đề chính đặt ở giữa, ví dụ Máy tính. Từ đó toả ra các nhánh cấp 1: Phần cứng, Phần mềm. Mỗi nhánh lại toả ra nhánh cấp 2: Phần cứng có chuột, bàn phím, còn Phần mềm có Word."
   }
  },
  "6.11": {
@@ -682,6 +736,21 @@
   "quiz2": {
    "goc": "1b8b99",
    "v": "Replace All đổi hết một lượt. Replace chỉ đổi chỗ đang chọn, Find Next chỉ tìm tiếp."
+  },
+  "careful": {
+   "goc": "c92f71",
+   "i": [
+    [
+     "warning",
+     "Thay \"An\" thành \"Bình\"",
+     "\"Anh\", \"Lan\" cũng *bị đổi nhầm*"
+    ],
+    [
+     "check",
+     "Xem từng chỗ",
+     "Dùng *Find Next* rồi Replace"
+    ]
+   ]
   }
  },
  "6.14": {
@@ -737,7 +806,12 @@
  "7.05": {
   "quiz1": {
    "goc": "3feb0e",
-   "v": "Vào tài khoản của người khác khi chưa được phép là truy cập không hợp lệ."
+   "v": "Vào tài khoản của người khác khi chưa được phép là truy cập không hợp lệ.",
+   "op": [
+    "Đọc báo điện tử",
+    "Dùng mật khẩu của bạn khác để vào tài khoản",
+    "Xem video bài giảng"
+   ]
   },
   "quiz2": {
    "goc": "f2db72",
@@ -1168,6 +1242,17 @@
   "quiz2": {
    "goc": "ea8a6d",
    "v": "Có ý tưởng và kịch bản thì mới biết cần quay gì, ghép thế nào."
+  },
+  "myth": {
+   "goc": "74128e",
+   "x": "Đưa video vào phần mềm rồi cắt ghép, tệp gốc trên máy có bị sửa không? Không! Dự án chỉ nhớ đường dẫn tới tệp và những chỗ em cắt, tệp gốc vẫn giữ nguyên.",
+   "i": [
+    [
+     "shield",
+     "Tệp gốc có bị sửa?",
+     "Không! Dự án chỉ *nhớ đường dẫn* và chỗ cắt"
+    ]
+   ]
   }
  },
  "9.10a": {
@@ -1300,6 +1385,14 @@
   "quiz2": {
    "goc": "3e919d",
    "v": "Mang ô hay không tuỳ vào điều kiện trời mưa, nên là rẽ nhánh."
+  },
+  "example": {
+   "goc": "8df04b",
+   "tm": [
+    2.59,
+    3.88,
+    4.17
+   ]
   }
  },
  "9.16": {
@@ -1318,6 +1411,14 @@
   "quiz2": {
    "goc": "974f94",
    "v": "40 giờ đầu: 40 × 25 = 1000. 5 giờ thêm: 5 × 37,5 = 187,5. Cộng lại là 1187,5 nghìn đồng."
+  },
+  "code": {
+   "goc": "671b8a",
+   "tm": [
+    2.02,
+    4.15,
+    5.94
+   ]
   }
  },
  "9.17": {
@@ -1356,6 +1457,33 @@
   "quiz2": {
    "goc": "fadf08",
    "v": "Lần thứ tư dựa trên công nghệ số và AI. Máy hơi nước là lần thứ nhất, điện năng là lần thứ hai."
+  },
+  "ach": {
+   "goc": "1ef03c",
+   "i": [
+    [
+     "code",
+     "Ngôn ngữ FORTRAN",
+     "1957"
+    ],
+    [
+     "computer",
+     "Hệ điều hành OS/360",
+     "1964"
+    ],
+    [
+     "wifi",
+     "Giao thức TCP/IP",
+     "1983"
+    ],
+    [
+     "globe",
+     "World Wide Web",
+     "1991"
+    ]
+   ],
+   "x": "Vài cột mốc của tin học: ngôn ngữ bậc cao FORTRAN năm 1957, hệ điều hành hiện đại đầu tiên năm 1964, giao thức TCP/IP năm 1983, và World Wide Web năm 1991.",
+   "g": "Giọng đọc nói năm 1992. Trang web đầu tiên mở cho công chúng năm *1991*, sau đề xuất của Tim Berners-Lee năm 1989."
   }
  },
  "10.03": {
@@ -1368,8 +1496,8 @@
    "x": "ASCII 8 bit chỉ có 256 vị trí, không đủ cho mọi ngôn ngữ. Unicode mã hoá được hàng trăm nghìn kí tự, dùng chung cho mọi quốc gia."
   },
   "utf": {
-   "goc": "183611",
-   "x": "Việt Nam dùng UTF-8: chữ không dấu chiếm 1 byte. Chữ “đ” và một số nguyên âm có dấu như “é”, “â” chiếm 2 byte. Nhiều nguyên âm có dấu khác chiếm 3 byte, như “ấ” trong từ ấm.",
+   "goc": "912fd9",
+   "x": "Việt Nam dùng UTF-8: chữ không dấu chiếm 1 byte. Chữ “đ” và một số nguyên âm có dấu như “é”, “â” chiếm 2 byte. Nhiều nguyên âm có dấu khác chiếm 3 byte, như “ấ” trong từ ấm. Sách giáo khoa ghi chung nguyên âm có dấu là 2 byte, thực tế tuỳ từng chữ.",
    "i": [
     [
      "op:a",
@@ -1383,26 +1511,10 @@
      "op:ấ",
      "3 byte"
     ]
-   ],
-   "doc": "Việt Nam dùng UTF-8: chữ không dấu chiếm một byte. Chữ đê và một số nguyên âm có dấu chiếm hai byte. Nhiều nguyên âm có dấu khác chiếm ba byte.",
-   "at": [
-    "không dấu",
-    "chữ đê",
-    "nhiều nguyên"
-   ],
-   "a": [
-    0,
-    8.18,
-    "10.03-utf"
-   ],
-   "tm": [
-    1.74,
-    3.12,
-    6.04
    ]
   },
   "quiz2": {
-   "goc": "a8736a",
+   "goc": "121557",
    "q": "Trong UTF-8, chữ \"đ\" chiếm mấy byte?",
    "v": "Chữ “đ” được ghi bằng hai byte c4 91. Chữ không dấu chỉ cần 1 byte, còn “ấ”, “ạ” cần 3 byte."
   },
@@ -1421,47 +1533,8 @@
    "x": "Hệ nhị phân là hệ đếm cơ số 2, chỉ dùng hai chữ số 0 và 1. Mỗi hàng có giá trị gấp đôi hàng liền kề bên phải."
   },
   "d2b": {
-   "goc": "941b25",
-   "x": "Đổi 13 sang nhị phân: chia liên tiếp cho 2 tới khi thương bằng 0. 13 : 2 = 6 dư 1; 6 : 2 = 3 dư 0; 3 : 2 = 1 dư 1; 1 : 2 = 0 dư 1. Đọc ngược các số dư từ dưới lên: 1101.",
-   "i": [
-    [
-     "op:÷",
-     "13 : 2 = 6 dư 1"
-    ],
-    [
-     "op:÷",
-     "6 : 2 = 3 dư 0"
-    ],
-    [
-     "op:÷",
-     "3 : 2 = 1 dư 1, 1 : 2 = 0 dư 1"
-    ],
-    [
-     "op:↑",
-     "Đọc ngược: 1101"
-    ]
-   ],
-   "doc": "Đổi mười ba: chia liên tiếp cho hai. Mười ba chia hai được sáu, dư một. Sáu chia hai được ba, dư không. Ba chia hai được một, dư một. Một chia hai được không, dư một. Đọc ngược các số dư từ dưới lên: một, một, không, một.",
-   "at": [
-    [
-     "mười ba",
-     2
-    ],
-    "sáu chia",
-    "ba chia hai được một",
-    "đọc ngược"
-   ],
-   "a": [
-    0,
-    12.54,
-    "10.04-d2b"
-   ],
-   "tm": [
-    1.9,
-    3.9,
-    5.5,
-    9.2
-   ]
+   "goc": "8bde37",
+   "x": "Đổi 13 sang nhị phân: chia liên tiếp cho 2 tới khi thương bằng 0. 13 : 2 = 6 dư 1; 6 : 2 = 3 dư 0; 3 : 2 = 1 dư 1; 1 : 2 = 0 dư 1. Đọc ngược các số dư từ dưới lên: 1101."
   },
   "b2d": {
    "goc": "a5db89",
@@ -1509,7 +1582,19 @@
  "10.06": {
   "fmt": {
    "goc": "757ca6",
-   "x": "Định dạng .wav lưu dữ liệu PCM gốc nên tệp lớn. Định dạng .mp3 nén có mất mát một phần chất lượng để tệp nhỏ hơn nhiều."
+   "x": "Định dạng .wav lưu dữ liệu PCM gốc nên tệp lớn. Định dạng .mp3 nén có mất mát một phần chất lượng để tệp nhỏ hơn nhiều.",
+   "i": [
+    [
+     "file",
+     ".wav",
+     "Dữ liệu PCM gốc, tệp lớn"
+    ],
+    [
+     "music",
+     ".mp3",
+     "Nén mất mát một phần, tệp nhỏ"
+    ]
+   ]
   },
   "rgb": {
    "goc": "dc4f1e",
@@ -1870,6 +1955,15 @@
   "quiz2": {
    "goc": "8cb1ef",
    "v": "Gọi f(3) thì x là 3, trả về 3 + 2 = 5."
+  },
+  "builtin": {
+   "goc": "9804de",
+   "tm": [
+    2.1,
+    2.4,
+    3.32,
+    3.68
+   ]
   }
  },
  "10.27": {
@@ -1892,6 +1986,17 @@
   "quiz2": {
    "goc": "eb16ec",
    "v": "Hàm cần hai đối số mà chỉ nhận một nên Python báo TypeError."
+  },
+  "rule": {
+   "goc": "97547d",
+   "x": "Số đối số khi gọi phải khớp số tham số đã khai báo. Gọi thừa thì báo lỗi. Gọi thiếu cũng báo lỗi, trừ tham số có giá trị mặc định.",
+   "i": [
+    [
+     "check",
+     "Số đối số khớp số tham số",
+     "Gọi thừa hoặc thiếu sẽ *báo lỗi*, trừ tham số có *giá trị mặc định*"
+    ]
+   ]
   }
  },
  "10.28": {
@@ -2068,6 +2173,10 @@
   "quiz2": {
    "goc": "74d273",
    "v": "Google Docs mở ngay trong trình duyệt, không cần cài đặt."
+  },
+  "types": {
+   "goc": "908cf4",
+   "x": "Phần mềm thương mại phải mua và thường giữ kín mã. Phần mềm tự do cho em quyền dùng, sửa và chia sẻ, không chỉ là khỏi trả tiền. Phần mềm nguồn mở cung cấp mã nguồn để ai cũng xem và sửa được."
   }
  },
  "11.04": {
@@ -2333,7 +2442,8 @@
   },
   "quiz2": {
    "goc": "f769ac",
-   "v": "UNIQUE cấm trùng. PRIMARY KEY là khoá chính, FOREIGN KEY là khoá ngoài."
+   "v": "UNIQUE cấm trùng. PRIMARY KEY là khoá chính, FOREIGN KEY là khoá ngoài.",
+   "q": "Khoá nào cấm trùng mà không phải khoá chính?"
   }
  },
  "11.20k": {
@@ -2391,7 +2501,14 @@
  "11.22k": {
   "tip": {
    "goc": "1d85dc",
-   "x": "Mẹo nhỏ: trong phép so sánh, chỉ cần đổi dấu > thành < là chuyển sắp xếp tăng dần thành giảm dần."
+   "x": "Mẹo nhỏ: đoạn mã trên so sánh bằng dấu > nên xếp giảm dần. Đổi thành dấu < thì xếp tăng dần.",
+   "i": [
+    [
+     "check",
+     "Đổi > thành <",
+     "Đang xếp *giảm dần*, đổi là thành *tăng dần*"
+    ]
+   ]
   },
   "quiz1": {
    "goc": "4618f0",
@@ -2446,6 +2563,38 @@
   "quiz2": {
    "goc": "d434ab",
    "v": "AS đặt tên tạm cho cột, giúp phân biệt hai cột cùng tên."
+  },
+  "three": {
+   "goc": "dc8241",
+   "x": "Muốn lấy cả tên ca sĩ, nối thêm: từ bảng thu âm banthuam tới bản nhạc, tới nhạc sĩ, rồi tới ca sĩ.",
+   "i": [
+    [
+     "music",
+     "banthuam"
+    ],
+    [
+     "users",
+     "bannhac, nhacsi"
+    ],
+    [
+     "mic",
+     "casi"
+    ]
+   ],
+   "tm": [
+    3.38,
+    3.88,
+    4.17
+   ]
+  },
+  "as": {
+   "goc": "657c35",
+   "h": "Đặt *bí danh*: AS",
+   "x": "Muốn cột trong kết quả có tên dễ hiểu thì dùng AS đặt bí danh: tên nhạc sĩ gọi là NhacSi, tên ca sĩ gọi là CaSi.",
+   "i": [
+    "SELECT nhacsi.tenNhacsi AS NhacSi,",
+    "       casi.tenCasi AS CaSi"
+   ]
   }
  },
  "11.24k": {
@@ -2499,7 +2648,23 @@
   },
   "sel": {
    "goc": "ebe9d6",
-   "x": "Sắp xếp chọn có vòng ngoài và vòng bên trong lồng nhau. Phép so sánh chạy khoảng n²/2 lần. Bỏ hằng số, ta có O(n²)."
+   "x": "Sắp xếp chọn có vòng ngoài và vòng bên trong lồng nhau. Phép so sánh chạy khoảng n²/2 lần. Bỏ hằng số, ta có O(n²).",
+   "i": [
+    "for i in range(n - 1):",
+    "    iMin = i",
+    "    for j in range(i + 1, n):",
+    "        if A[j] < A[iMin]:",
+    "            iMin = j",
+    "    A[i], A[iMin] = A[iMin], A[i]"
+   ],
+   "tm": [
+    0.88,
+    1.18,
+    1.58,
+    3.08,
+    3.38,
+    3.98
+   ]
   },
   "tbl": {
    "goc": "1896f1",
@@ -2646,18 +2811,8 @@
    "x": "Tự tạo thư viện: viết các hàm chu vi, diện tích hình tròn vào một tệp riêng tên hinhtron.py."
   },
   "use": {
-   "goc": "55934b",
-   "x": "Ở chương trình khác, nạp thư viện hinhtron, rồi gọi hàm diện tích với bán kính 2, làm tròn ra 12.57.",
-   "doc": "Ở chương trình khác, nạp thư viện hình tròn, rồi gọi hàm diện tích với bán kính hai, làm tròn ra mười hai phẩy năm bảy.",
-   "a": [
-    0,
-    6.1,
-    "11.30k-use"
-   ],
-   "tm": [
-    1.02,
-    2.84
-   ]
+   "goc": "519051",
+   "x": "Ở chương trình khác, nạp thư viện hinhtron, rồi gọi hàm diện tích với bán kính 2, làm tròn ra 12.57."
   },
   "quiz1": {
    "goc": "dc078a",
@@ -2804,6 +2959,24 @@
   "quiz2": {
    "goc": "9f29f4",
    "v": "Đặc tính color là màu chữ, font-size là cỡ chữ, font-family là phông chữ."
+  },
+  "blocks": {
+   "goc": "6d68cf",
+   "i": [
+    [
+     "text",
+     "h1 đến h6: tiêu đề"
+    ],
+    [
+     "file",
+     "p: đoạn văn"
+    ],
+    [
+     "table",
+     "div, span: gom nội dung"
+    ]
+   ],
+   "g": "*div* là khối, chiếm trọn một dòng. *span* nằm ngay trong dòng chữ."
   }
  },
  "12.09": {
@@ -3086,6 +3259,14 @@
   "quiz2": {
    "goc": "620969",
    "v": "Chân trang xuất hiện ở cuối mọi trang, hợp để ghi bản quyền và liên hệ."
+  },
+  "footer": {
+   "goc": "aa4987",
+   "tm": [
+    1.32,
+    1.62,
+    4.16
+   ]
   }
  },
  "12.26k": {
@@ -3111,7 +3292,7 @@
  "12.27k": {
   "hook": {
    "goc": "c4fdb0",
-   "x": "Bộ gene người dài khoảng 3 tỉ kí tự A, C, G, T. Nếu đọc bằng tay thì mất cả nghìn năm. Vậy con người đã làm thế nào?"
+   "x": "Bộ gene người dài khoảng 3 tỉ kí tự A, C, G, T. Mỗi giây đọc hai kí tự, không nghỉ, thì mất gần 50 năm. Vậy con người đã làm thế nào?"
   },
   "algo": {
    "goc": "f9ad77",

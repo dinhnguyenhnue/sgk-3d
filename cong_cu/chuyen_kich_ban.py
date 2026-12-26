@@ -10,7 +10,19 @@ from pathlib import Path
 G = Path(__file__).parent.parent
 NGUON = "D:/AI/Make-AI-video/Tin_hoc"
 CHU = json.loads((G / "cong_cu/chu_man_hinh.json").read_text(encoding="utf8"))
-LOAI = {"flow": "f", "compare": "s", "cards": "c", "term": "k", "code": "m", "sheet": "b", "blocks": "l", "timeline": "t", "netmap": "n"}
+LOAI = {"flow": "f", "compare": "s", "cards": "c", "term": "k", "code": "m", "sheet": "b", "blocks": "l", "timeline": "t", "netmap": "n", "keymap": "p"}
+
+
+HANG = ["1234567890", "QWERTYUIOP", "ASDFGHJKL;", "ZXCVBNM,./"]
+NGON = ["út trái", "áp út trái", "giữa trái", "trỏ trái", "trỏ trái", "trỏ phải", "trỏ phải", "giữa phải", "áp út phải", "út phải"]
+
+
+def phim(i, dat):
+    """Mục của cảnh bàn phím: [nhãn, {r: các hàng sáng, k: phím, n: về hàng cơ sở, x: cách làm sai}]"""
+    k = i.get("key")
+    ng = "" if not k else "cái" if k == "Phím cách" else next(NGON[h.index(k)] for h in HANG if k in h)
+    ten = i.get("label") or (f"Hai ngón {ng}: phím cách" if ng == "cái" else f"Ngón {ng}: phím {k}")
+    return ["keyboard", ten, {x: y for x, y in {"r": i.get("rows") or ([i["row"]] if "row" in i else None), "k": k, "n": i.get("home"), "x": i.get("bad"), "mot": i.get("one")}.items() if y}]
 
 
 def nhan(i):
@@ -57,6 +69,11 @@ def canh(s, tg, sc):
         c["tm"] = moc(ds, sc[s["id"]], a)
     if k in "fc":
         c["i"] = [[i.get("icon", "star"), nhan(i)] for i in s["items"]]
+    elif k == "p":
+        c["i"] = [phim(i, s.get("place")) for i in s["items"]]
+        c["lay"] = "dat" if s.get("place") else s["layout"]
+        if s.get("demo"):
+            c["mau"] = s["demo"]
     elif k == "t":
         c["i"] = [[i.get("icon", "star"), nhan(i), str(i.get("year", ""))] for i in s["items"]]
     elif k == "n":
@@ -99,8 +116,8 @@ if __name__ == "__main__":
             c = chu.get(s["id"], {})
             if "goc" in c and c["goc"] != hashlib.md5(s["text"].encode()).hexdigest()[:6]:
                 print(f"lời gốc đã đổi, xem lại chu_man_hinh.json: {ma} {s['id']}")
-            if k == "hook":
-                b["d"] = {"h": s["title"], "x": s["text"], "i": [[i.get("icon", "star"), nhan(i)] for i in s["items"]], "a": tg[s["id"]]}
+            if k == "hook" or s["id"] == "hook" and k == "keymap":
+                b["d"] = {"h": s["title"], "x": s["text"], "i": [[i.get("icon", "star" if k == "hook" else "keyboard"), nhan(i)] for i in s["items"]][:3], "a": tg[s["id"]]}
                 b["d"].update(nhin(c))
             elif k == "quiz":
                 b["q"].append([c.get("q", s["question"]), c.get("op", s["options"]), s["answer"], c.get("v") or re.sub(r"^Đáp án [A-D]\s*[:,.]\s*", "", s["answer_text"])])

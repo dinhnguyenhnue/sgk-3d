@@ -2,6 +2,7 @@
 Ra: sach/tin-chay-that.js. Đồng thời đối chiếu kết quả thật với kết quả ghi trong bài: lệch là báo lỗi.
 Dùng: python -X utf8 cong_cu/chay_that.py"""
 import base64
+import dis
 import builtins
 import io
 import json
@@ -84,9 +85,17 @@ def anh(bien):
     return r
 
 
+def khung(fr):
+    """Biến của một khung; biến ngoài mà hàm gán qua global thì ghi khoá "^tên"."""
+    if fr.f_code.co_name == "<module>":
+        return anh(fr.f_globals)
+    g = {i.argval for i in dis.get_instructions(fr.f_code) if i.opname == "STORE_GLOBAL"}
+    return anh(fr.f_locals) | {"^" + k: v for k, v in anh({k: fr.f_globals[k] for k in g if k in fr.f_globals}).items()}
+
+
 def chay(ma, dong, mong):
     truoc, goi, ghi = TRUOC.get(ma, ("", "", ""))
-    ra, ev, loi = io.StringIO(), [], None
+    ra, ev, loi, cat = io.StringIO(), [], None, None
     cho = list(mong)
 
     def nhap(nhac=""):
@@ -100,28 +109,36 @@ def chay(ma, dong, mong):
     class Dung(Exception):
         pass
 
+    def sau(fr):
+        """Đang ở sâu mấy lớp hàm của đoạn mã (không tính khung của biểu thức gộp)."""
+        n = 0
+        while fr and fr.f_code.co_filename == "<bai>":
+            n += not fr.f_code.co_name.startswith("<")
+            fr = fr.f_back
+        return n
+
     def theo(fr, e, arg):
         if fr.f_code.co_filename != "<bai>":
             return None
         ten = fr.f_code.co_name
         if ten != "<module>" and ten.startswith("<"):
             return theo
-        bien = lambda: anh(fr.f_globals if ten == "<module>" else fr.f_locals)
+        bien = lambda: khung(fr)
         if e == "line":
             if len(ev) >= (15 if ma in KHONG_SO else TOI_DA):
                 raise Dung
             if fr.f_lineno <= len(dong):
-                ev.append([fr.f_lineno - 1, ten, bien(), ra.getvalue(), None])
+                ev.append([fr.f_lineno - 1, ten, bien(), ra.getvalue(), None, sau(fr)])
         elif e == "return" and ev:
             if ten == "<module>":
-                ev.append([None, ten, bien(), ra.getvalue(), None])
+                ev.append([None, ten, bien(), ra.getvalue(), None, 0])
             else:
                 # chụp biến lúc sắp rời hàm, rồi thêm bước quay lại dòng đã gọi
                 ev[-1][4] = chu(arg) if arg is not None else None
                 ev[-1].append(bien())
                 g_ = fr.f_back
                 if g_.f_code.co_filename == "<bai>" and not (g_.f_code.co_name[0] == "<" and g_.f_code.co_name != "<module>") and g_.f_lineno <= len(dong):
-                    ev.append([g_.f_lineno - 1, g_.f_code.co_name, anh(g_.f_globals if g_.f_code.co_name == "<module>" else g_.f_locals), ra.getvalue(), None])
+                    ev.append([g_.f_lineno - 1, g_.f_code.co_name, khung(g_), ra.getvalue(), None, sau(g_)])
         return theo
 
     g = {"__name__": "__main__", "input": nhap, "print": lambda *a, **k: builtins.print(*a, **{**k, "file": k.get("file", ra)})}
@@ -134,28 +151,30 @@ def chay(ma, dong, mong):
         finally:
             sys.settrace(None)
     except Dung:
+        cat = [ev[-1][0], ev[-1][5]]
         ev[-1][0] = None
     except Exception as x:
         loi = f"{type(x).__name__}: {x.msg if isinstance(x, SyntaxError) else x}"
         if isinstance(x, SyntaxError):
-            ev = [[x.lineno - 1, "<module>", {}, "", None]]
+            ev = [[x.lineno - 1, "<module>", {}, "", None, 0]]
         if not ev or ev[-1][0] is not None:
-            ev.append([None, "<module>", ev[-1][2] if ev else {}, ra.getvalue(), None])
+            ev.append([None, "<module>", ev[-1][2] if ev else {}, ra.getvalue(), None, 0])
         ev[-1][3] = ra.getvalue() + loi
     # trạng thái SAU mỗi dòng là ảnh chụp ở biến cố kế tiếp
     if ev[-1][0] is not None:
-        ev.append([None, ev[-1][1], ev[-1][2], ra.getvalue(), None])
+        ev.append([None, ev[-1][1], ev[-1][2], ra.getvalue(), None, ev[-1][5]])
     b, v0, o0 = [], None, None
     for a, s in zip(ev, ev[1:]):
-        v, o, h = a[5] if len(a) > 5 else s[2], s[3].rstrip("\n"), a[1] if a[1] != "<module>" else ""
-        b.append([a[0], v if v != v0 else 0, o if o != o0 else 0, h, a[4] or 0])
+        # dòng gọi hàm: biến là của nơi gọi, không lấy ảnh chụp bên trong hàm
+        v, o, h = a[6] if len(a) > 6 else a[2] if s[5] > a[5] else s[2], s[3].rstrip("\n"), a[1] if a[1] != "<module>" else ""
+        b.append([a[0], v if v != v0 else 0, o if o != o0 else 0, h, a[4] or 0, a[5]])
         v0, o0 = v, o
     for x in b:
         while len(x) > 1 and x[-1] in (0, ""):
             x.pop()
     that = (o0 or "").strip()
     khop = ma in KHONG_SO or not mong or that.split() == "\n".join(mong).split() or (loi and mong[-1].split(":")[0] == loi.split(":")[0])
-    return {"b": b, **({"g": ghi} if ghi else {}), **({"l": 1} if loi else {})}, khop, that
+    return {"b": b, **({"g": ghi} if ghi else {}), **({"l": 1} if loi else {}), **({"c": cat} if cat else {})}, khop, that
 
 
 def repl(ma, dong, mong):
@@ -229,7 +248,9 @@ if __name__ == "__main__":
     hinh = chup(web)
     (SACH / "tin-chay-that.js").write_text(
         "/* Sinh bởi cong_cu/chay_that.py, đừng sửa tay. Mỗi bước: [dòng, biến sau dòng đó (0 = như cũ), chữ đã in (0 = như cũ), đang ở hàm nào, giá trị trả về] */\n"
-        f"window.TIN_CHAY={json.dumps(ra, ensure_ascii=False, separators=(',', ':'))};\nwindow.TIN_WEB={json.dumps(hinh, separators=(',', ':'))};\n", encoding="utf8", newline="\n")
+        f"window.TIN_CHAY={json.dumps(ra, ensure_ascii=False, separators=(',', ':'))};\nwindow.TIN_WEB={json.dumps(hinh, separators=(',', ':'))};\n"
+        "/* phần mã chuẩn bị và lời gọi thử đi kèm từng đoạn, trang mẫu cho các đoạn CSS: dùng khi học sinh sửa mã rồi chạy lại */\n"
+        f"window.TIN_TRUOC={json.dumps({k: v[:2] for k, v in TRUOC.items() if v[0] or v[1]}, ensure_ascii=False, separators=(',', ':'))};\nwindow.TIN_CSS={json.dumps(CSS, ensure_ascii=False, separators=(',', ':'))};\n", encoding="utf8", newline="\n")
     print(f"{dem} đoạn Python chạy thật, {len(hinh)} trang web chụp thật ({sum(len(x['h']) for x in hinh.values())} ảnh), dài nhất {max(len(x['b']) for x in ra.values())} bước")
     print("\n".join(loi) or "Mọi kết quả ghi trong bài đều khớp kết quả chạy thật")
     sys.exit(bool(loi))

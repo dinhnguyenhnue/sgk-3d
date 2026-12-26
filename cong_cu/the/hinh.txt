@@ -1,0 +1,1092 @@
+# Vật hiện trong từng bước của bài: mã/cảnh=vật ; vật ; vật. Cảnh 0 là mở đầu. Bỏ trống thì giữ vật cũ.
+# ---------- lớp 3 ----------
+3.01/0= ; ; ngDay
+3.01/1=alarm
+3.01/2=bongDa ; aoTheThao
+3.01/4=giay:tkb:1 ; ; aoTheThao
+3.01/5=giay:tho ; ; 
+3.02/1= ; ; ngLop
+3.02/3=ngHang ; rain
+3.02/4=dieuHoa ; tiVi
+3.02/5=people ; dieuHoa
+3.03/5= ; ; ngHoi=Dây hở!
+3.04/0=ngMay ; ; giay:hoi
+3.04/1=ngMay ; ngMay ; ngMay
+3.04/2=mouse
+3.04/3=diChuot ; ; nhayDup ; nhayPhai ; keoChuot
+3.04/4= ; may:cho ; may:bieutuong:3
+3.04/5=may:dong ; may:start ; may:tat
+3.04/6=plug ; may:tat
+3.05/5=tro:toc:từ mỗi phút ; tro:dung
+3.06/0=web:thoitiet ; ; web:video
+3.06/1=web:thoitiet ; web:the:Tin thể thao ; web:trang:truongem.edu.vn
+3.06/2=web:video ; ; 
+3.06/3=tep:lon ; web:anh:chim cánh cụt
+3.06/4=may:bieutuong:1 ; web:url:thieunien.vn ; web:trangchu
+3.06/5=web:canhbao ; ngHoi
+3.07/0=cuaHang ; keHang ; ngBan
+3.07/1=lonXon ; nganNap
+3.07/2=giaSach ; ; hopBut
+3.07/3=dan
+3.07/4=giay:ds:An|Bình|Chi|Dũng ; ; giay:tkb
+3.07/5=giay:ds:An|Hoa|Lan|Minh ; giay:chu:M|Mai, Mạnh, Minh ; giay:chu:Minh
+3.08/0= ; cayTao ; 
+3.08/1=giay:sd:Đồ dùng|Sách|Vở|Bút ; ; hopBut
+3.08/2=tep:loai:Bai_van.docx|Tranh.jpg|Hat.mp3 ; tep:mo:Lop_3A|Tin_hoc|Bai_van.docx
+3.08/3=ssd
+3.08/4=ssd ; tep:mo:Lop_3A|Tin_hoc|Toan ; tep:mo:Tin_hoc|Bai_tap_1.docx
+3.08/5=tep:mo:Hoc_tap|Toan|Tieng_Viet|Tin_hoc ; tep:tim:Bai_tap ; 
+3.09/0=giay:sd:Ảnh|Biển|Núi|Nhà ; tep:tao ; tep:loai:Bien.jpg|Nui.jpg
+3.09/1=may:bieutuong:0 ; tep:trai ; tep:phai
+3.09/2=tep:mo:Anh_gia_dinh|Du_lich|Sinh_nhat ; tep:tao:New folder@>New folder ; tep:ten:New folder|Du_lich
+3.09/3=tep:ten:New folder|Du_lich@>Rename ; tep:xoa@>Delete
+3.09/4=tep:mo:Du_lich|Bien_Sam_Son.jpg ; tep:xoa
+3.09/5=tep:mo:Anh_gia_dinh|Du_lich|Sinh_nhat ; tep:mo:Du_lich|Bien_Sam_Son.jpg ; web:anh:Biển Sầm Sơn
+3.10/0= ; ; ngLa
+3.10/1=giay:chu:Minh Khoa|sinh 12/5 ; ; ; mk=••••••|riêng
+3.10/2=dt!chat:la ; ngLa
+3.10/3=mk=••••••|riêng ; ngHoi ; web:trung
+3.10/4=tep:xoa ; noi2=Cho tớ xem nhé?|Được
+3.11/0= ; ; ngTrinhBay
+3.11/1=may:bieutuong:2 ; slide:mau ; slide:tieude
+3.11/2=slide:them@Home>New Slide ; slide:nd ; slide:anh@Insert>Pictures
+3.11/3=doc:dai ; slide:it
+3.11/4=doc:luu:Gia_dinh_em.pptx ; slide:chieu ; slide:thoat
+3.12/0= ; ; giay:hoi
+3.12/1=hanhTinh ; ; kien ; hoaNo
+3.12/2=trung ; sau ; nhong ; buom
+3.12/3= ; noi=Vì sao thế? ; giay:ds:Trứng nở|Sâu ăn lá|Bướm bay ; noi2=Sâu hoá bướm!|Hay quá
+3.12/4=web:khoahoc ; cayTao
+3.13/0=cross ; cross ; mouse
+3.13/2=diChuot ; ; nhayDup ; nhayPhai ; keoChuot ; cuonChuot
+3.13/3=diChuot ; nhayTrai ; keoChuot
+3.13/4=tro:nhay ; tro:diem ; tro:dung:nháy đúng
+3.13/5=cross ; diChuot
+3.14/0= ; chauRua ; 
+3.14/1=nuoc1 ; nuoc2 ; nuoc3 ; nuoc4
+3.14/2=ngNgu ; ngDay
+3.14/3=lauBan
+3.14/4=giaSach ; hopBut ; lauBan
+3.15/1=luu:renhanh:Trời mưa?|Mang áo mưa
+3.15/2= ; ngBan
+3.15/3=trong ; ngHang
+3.15/4=ngBong ; ngNgu ; ngHoi=Dây hở!
+3.15/5=umbrella ; rain
+3.16/0=ngGiaDinh ; giay:chu:Gia đình em ; slide:tieude
+3.16/1=ngGiaDinh ; slide:tieude
+3.16/2=giay:ds:Bố|Mẹ|Em ; ; slide:nd ; ngTrinhBay
+3.16/3=noi=Kể về bố mẹ nhé ; slide:anh@Insert>Pictures
+3.16/4=robot ; ngMay
+# ---------- lớp 4 ----------
+4.01/0=dt!web:dich ; dt!may:trong ; giay:hoi
+4.01/2=tro:nhay ; slide:tieude ; web:dich
+4.01/4=ssd ; doc:in ; computer
+4.01/5=ngMay=sai ; ; web:tai:game-la.exe
+4.02/0=tro:toc:từ mỗi phút ; ngMay=sai ; giay:hoi
+4.02/1=tro:toc:từ mỗi phút ; tro:dung
+4.02/4= ; ; ngMay
+4.02/5=ngMay ; ngMay ; keyboard
+4.03/0= ; web:anh:Đèn lồng ; web:the:Bài giới thiệu
+4.03/1=web:the:Lễ hội trăng rằm ; web:anh:Đèn lồng ; ; web:video:Rước đèn
+4.03/2=web:lienket
+4.03/3=web:lienket ; nhayTrai ; web:trang:baotang.vn
+4.03/4=web:canhbao ; dt!chat:la ; 
+4.03/5=web:canhbao ; ngHoi
+4.04/0= ; web:tim:các đời vua Hùng ; giay:hoi
+4.04/1=web:tim:các đời vua Hùng
+4.04/2=web:tim:các đời vua Hùng
+4.04/3=may:bieutuong:1 ; web:tim: ; web:tim:các đời vua Hùng ; web:kq
+4.04/4=web:phan:tieude ; web:phan:diachi ; web:phan:mota
+4.04/5=web:nhieu ; web:kq
+4.05/0=tep:mo:Nhom_1|Thu_An|Minh ; tep:mo:Thu_An|Bai1.docx|Anh ; tep:mo:Nhom_2|Lan|Binh
+4.05/1=tep:mo:Nhom_1|Minh|Lan ; tep:tao:New folder@>New folder ; tep:ten:New folder|Thu_An
+4.05/2=tep:ten:New folder|Thu_An@>Rename ; tep:chep ; tep:di ; tep:xoa@>Delete
+4.05/3=tep:mo:Nhom_1|Thu_An|Minh ; tep:di ; tep:mo:Nhom_2|Thu_An|Lan
+4.05/4=tep:chep ; tep:di
+4.05/5=tep:xoa ; tep:lon ; ngBuon=Mất bài rồi!
+4.06/0=tro:nhay ; web:tai:game-be-khoa.exe ; giay:hoi
+4.06/1=web:tai:luyen-go.exe ; dongTien
+4.06/2=tro:go ; ve:to ; slide:tieude
+4.06/3=may:viru
+4.06/4= ; ; giay:dau:Bản quyền
+4.06/5=ngHoi ; giay:dau:Đơn xin phép ; web:tai:phan-mem.exe
+4.07/0=slide:tieude:Canh dep que huong ; slide:tieude:Cảnh đẹp quê hương ; giay:hoi
+4.07/1=may:bieutuong:2 ; slide:mau ; slide:tieude:Cảnh đẹp quê hương
+4.07/2=doc:telex:aa|â ; doc:telex:dd|đ ; doc:telex:as|á ; doc:telex:af|à
+4.07/3=doc:telex:⇧a|A
+4.07/4=slide:them@Home>New Slide ; slide:anh@Insert>Pictures ; slide:anh
+4.07/5=doc:luu:Canh_dep.pptx ; tep:mo:Lop_4A|Thu_An|Minh ; doc:luu:Canh_dep.pptx
+4.08/0=slide:nhieu ; slide:it ; giay:hoi
+4.08/1=doc:phong@Home>Phông ; doc:co@Home>Cỡ chữ ; doc:bng@Home>B ; doc:mau@Home>Màu
+4.08/2=doc:chontd ; doc:co@Home>Cỡ chữ ; doc:mau@Home>Màu
+4.08/3=doc:dauhang@Home>Bullets
+4.08/4=slide:theme ; slide:it ; slide:nd
+4.09/0=slide:fade ; slide:push ; giay:hoi
+4.09/1=slide:push
+4.09/2=slide:fade@Transitions>Fade ; slide:push@Transitions>Push ; slide:wipe@Transitions>Wipe
+4.09/3=slide:nd ; slide:fade@Transitions>Fade ; slide:fade@Transitions>Preview
+4.09/4=slide:fade@Transitions>Fade ; slide:push@Transitions>Apply To All
+4.09/5=slide:chieu ; slide:push ; slide:thoat
+4.10/0=slide:it ; doc:dai ; giay:hoi
+4.10/1=may:bieutuong:3 ; doc:mautep ; doc:trong
+4.10/2=doc:telex:aa|â ; doc:telex:⇧a|A ; doc:go:Đoạn một.|Đoạn hai.
+4.10/4=doc:chon ; doc:xoadoan
+4.10/5=doc:luu:Bai_van.docx ; tep:mo:Lop_4A|Tieng_Viet|Toan ; doc:luu:Bai_van.docx
+4.11/0=giay:tho:Trăng ơi ; doc:doicho ; giay:hoi
+4.11/1=tep:mo:Tieng_Viet|Bai_tho.docx@>Open ; doc:luu:Bai_tho_2.docx
+4.11/2=doc:chon
+4.11/3=doc:dan ; doc:doicho
+4.11/4=doc:chon ; doc:xoadoan ; doc:doicho
+4.11/5=doc:anh:hoa@Insert>Pictures ; doc:anh:hoa ; doc:doianh
+4.12/0=tro:nhay ; tro:diem ; tro:go
+4.12/3= ; tro:go ; hand
+4.12/4=tro:dung ; tro:toc
+4.12a/0= ; trong ; 
+4.12a/1=web:video:Trống đồng Đông Sơn
+4.12a/2=web:url:baotang.vn ; web:lienket ; web:video:trong ; giay:ds:Làm bằng đồng|Có hình chim|Dùng khi lễ hội
+4.12a/3=web:anh:tất cả hiện vật ; giay:ds:Làm bằng đồng|Có hình chim|Dùng khi lễ hội
+4.13/0=noi=Tiến 2 bước ; ; ngBan
+4.13/1=khoi:ct
+4.13/2=khoi:khung:nhom ; khoi:khung:vung ; khoi:khung:san ; khoi:khung:nv
+4.13/4=may:bieutuong:1 ; khoi:chay ; khoi:dung ; may:dong
+4.14/0=khoi:khung:nhom ; khoi:keo ; khoi:chay
+4.14/1=khoi:nhom:su-kien ; khoi:nhom:chuyen-dong ; khoi:nhom:hien-thi ; khoi:nhom:dieu-khien
+4.14/2=khoi:keo ; khoi:ct:khi bấm cờ|đi 10 bước ; khoi:xoa
+4.14/4=khoi:mr ; khoi:mr ; khoi:but
+4.15/0=khoi:nv:Chó ; khoi:nen_ ; khoi:hai
+4.15/1=giay:ds:Mèo|Chó ; giay:tranh:canh ; giay:kichban
+4.15/2=khoi:nv ; khoi:nv:Chó ; thungRac
+4.15/3=khoi:nen_ ; khoi:nen_ ; khoi:hai
+4.16/0=buom ; khoi:hai ; 
+4.16/1=khoi:nv:Bướm ; khoi:ct:khi bấm cờ|liên tục|lướt tới chỗ bất kì ; khoi:ct:khi bấm cờ|liên tục|hướng về Bướm|đi 5 bước ; khoi:luu
+4.16/4=khoi:luu ; khoi:luu ; tep:loai:Cho_duoi_buom.sb3
+# ---------- lớp 5 ----------
+5.01/0= ; web:tim:cầu vồng ; slide:tieude
+5.01/1=web:khoahoc ; web:video:Chiến thắng Điện Biên Phủ ; web:dich
+5.01/2= ; web:video ; coVua
+5.01/3=web:tim:cầu vồng ; thu:soan ; chat:goi ; web:hop
+5.01/4=doc:dai ; ve:to ; slide:it ; phim:xem
+5.01/5=tro:nhay ; web:khoahoc
+5.02/0=slide:tieude:Trạng Nguyên nhỏ tuổi ; web:trangchu ; giay:hoi
+5.02/1=web:trangchu ; web:muc ; web:otim
+5.02/2=web:trangchu ; web:muc ; web:the:Trạng Nguyên nhỏ tuổi
+5.02/3=web:otim: ; web:otim ; web:the:Trạng Nguyên nhỏ tuổi
+5.02/4=web:tim:Trạng Nguyên nhỏ tuổi ; web:otim
+5.02/5=giay:ds:An: tiểu sử|Bình: ảnh|Chi: chuyện vui ; chat:nhom ; slide:nd:Tiểu sử|Ảnh|Chuyện vui
+5.03/0=doBoi ; aoAm ; mayBay
+5.03/1=doBoi ; aoAm ; aoAm
+5.03/2=vali
+5.03/3=giay:hoi:Mang gì đi? ; web:tim:thời tiết Đà Lạt tháng 7 ; web:thoitiet ; 
+5.03/4=web:nhieu:cho em hỏi thời tiết… ; web:thoitiet
+5.03/5=chat:dang:Đà Lạt nóng lắm! ; web:thoitiet
+5.04/0=tep:lon ; tep:cay ; giay:hoi
+5.04/1=tep:cay
+5.04/2=tep:mo:Tin_hoc|Bai_1.docx|Anh ; tep:loai:Bai_tap_tuan_1.docx
+5.04/3=tep:mo:Hoc_tap_lop_5|Toan|Tin_hoc ; tep:mo:Hoc_tap_lop_5|Tieng_Viet|Toan|Tin_hoc ; tep:mo:Tin_hoc|Bai_tap_tuan_1.docx
+5.04/4=tep:cay:Hoc_tap|>Toan|>Tin_hoc|>Tieng_Viet ; tep:ten:abc|Tin_hoc ; tep:cay:A|>B|>>C|>>>D|>>>>bai.docx
+5.04/5=tep:mo:Hoc_tap_lop_5|Toan|Tieng_Viet ; tep:tao:New folder@>New folder ; tep:ten:New folder|Tin_hoc
+5.04/6=may:bieutuong:0 ; tep:tim ; tep:tim
+5.05/0=doc:dai ; web:anh:hoa phượng ; giay:hoi
+5.05/2=web:tai:bai-tho.docx ; giay:dau:Bản quyền
+5.05/3=noi2=Cho em dùng nhé?|Đồng ý ; doc:go:Bài thơ: Trăng ơi|Tác giả: Trần Đăng Khoa ; cam
+5.05/4=thu:den ; tep:chep ; mk=••••••|của bạn
+5.05/5=ngBan ; ngHoi
+5.06/0=doc:dai ; doc:anhdong ; giay:hoi
+5.06/1=doc:phong@Home>Phông ; doc:co@Home>Cỡ chữ ; doc:mau@Home>Màu ; doc:bng@Home>B
+5.06/2=doc:dam@Home>B ; doc:nghieng@Home>I ; doc:gach@Home>U
+5.06/3=doc:chontd ; doc:co@Home>Cỡ chữ ; doc:mau@Home>Màu
+5.06/4=doc:anhdong ; doc:anhvuong
+5.06/5=slide:nhieu ; slide:it
+5.07/0= ; doc:go:Là lá la, la là la|Là lá la, la là la ; giay:hoi
+5.07/1=doc:trong ; doc:chon ; doc:chon
+5.07/2=doc:xoadoan ; doc:dan ; doc:doicho
+5.07/3=doc:chon ; doc:dan ; doc:dan
+5.07/4=doc:go:Là lá la, la là la|Vui bướt tới trường ; doc:dan
+5.07/5=doc:trong ; doc:anh:hoa@Insert>Pictures ; doc:doianh
+5.08/0=giay:tranh:hoa ; ; ve:but
+5.08/1=ve:to
+5.08/2=ve:but ; ve:to ; ve:hinh ; ve:chu ; ve:tay ; ve:mau
+5.08/3=ve:khung ; ve:to ; ve:chu ; ve:luu
+5.08/4=ve:tay ; ve:hoantac
+5.08b/0=web:video:Gấp con hạc ; ; giay:hoi
+5.08b/1=web:video:Gấp con hạc ; keoGiay ; ; giay:tranh:chim
+5.08b/3=dao ; keoGiay
+5.09/0=giay:tranh:hoa ; ve:but ; giay:hoi
+5.09/1= ; ve:but ; ve:xong ; ve:luu:Ap_phich.png
+5.09/2=noi=Đừng xả rác! ; giay:tranh:hoa ; ve:mau
+5.09/3=ve:hinh ; ve:but ; ve:to ; ve:chu:Yêu Trái Đất
+5.09/4=ve:luu:Ap_phich.png ; tep:mo:Tranh_ve|Ap_phich.jpg ; ngTrinhBay
+5.09b/0=chai ; hopBut ; 
+5.09b/1= ; web:tim:ống bút từ chai nhựa ; keoGiay ; ongBut ; 
+5.09b/2=ongBut ; ongBut ; ongBut
+5.09b/3=ongBut ; hopBut
+5.10/0= ; ; ngBan
+5.10/1=luu:tuantu:Thức dậy|Rửa mặt|Đi học
+5.10/2=banChai ; chaiRang ; sucMieng
+5.10/4=khoi:ct:khi bấm cờ|đi 100 bước|nói Xin chào! ; khoi:ct:khi bấm cờ|nói Xin chào!|đi 100 bước
+5.10/5=luu:khoi:|Chạy cùng lúc ; luu:tuantu:Lệnh 1|Lệnh 2|Lệnh 3
+5.11/0=ngTap ; ; o=1 2 3 4 5 6 7 8#7
+5.11/1=ngTap
+5.11/2=ngTap ; ; 
+5.11/5=khoi:ct:khi bấm cờ|lặp lại 4 lần|đi 30 bước ; khoi:ct:khi bấm cờ|liên tục|đi 10 bước
+5.12/0=khoi:chay ; khoi:ct:liên tục|đi 10 bước|nếu chạm cạnh, bật lại ; 
+5.12/2=khoi:ct:đi 10 bước ; khoi:ct:trang phục kế tiếp ; khoi:ct:đợi 0,2 giây ; khoi:ct:nếu chạm cạnh, bật lại
+5.12/4=khoi:ct:lặp lại 5 lần|đi 40 bước ; khoi:ct:lặp lại 5 lần|đi 40 bước|nếu chạm cạnh, bật lại
+5.13/0= ; ngBan ; hand
+5.13/1=luu:renhanh:Đèn xanh?|Qua đường|Dừng lại
+5.13/2=luu:renhanh:Trời mưa?|Mang áo mưa ; luu:renhanh:Trời mưa?|Mang áo mưa|Đội mũ
+5.13/4=luu:khoi:|Làm cả hai ; luu:renhanh:Đèn xanh?|Qua đường|Dừng lại
+5.14/0=noi=Tên bạn là gì? ; ; giay:hoi
+5.14/3=khoi:bien ; khoi:bien ; khoi:ct:khi bấm cờ|đặt điểm thành 0|thay đổi điểm một lượng 1
+5.14/4=o=1 1 1 1 ; o=1 2 3 4#3
+5.15/3=calculator
+5.16/0=khoi:chay ; khoi:keo ; giay:hoi
+5.16/1=khoi:nv:Mèo ; khoi:nen_ ; khoi:ct:khi bấm phím phải|thay đổi x 15 ; o=0 1 2 3#3
+5.16/2=giay:kichban ; khoi:nv:Mèo ; khoi:keo ; khoi:chay
+5.16/5=khoi:ct:liên tục|thay đổi y -5 ; khoi:ct:liên tục|thay đổi y -5|đi tới vị trí trên cùng
+# ---------- lớp 6 ----------
+6.01/0= ; ; ngBan
+6.01/2=giaSach
+6.01/3=giay:chu:Thông báo ; nhietKe ; ; 
+6.01/4=giay:chu:Mưa 90%|chiều nay ; umbrella
+6.01/5= ; giay:chu:Thông báo|Thứ Bảy trồng cây ; ; 
+6.01/6=eye ; ; umbrella
+6.02/0= ; ; ngBong
+6.02/1= ; ; giay:chu:Ghi nhớ ; ngBong
+6.02/2= ; ; ram ; 
+6.02/3=tinh:go:9 ; ; ssd ; tinh:ct:=B2+C2
+6.02/4= ; calculator ; ssd ; server
+6.02/5=brain ; ma:py
+6.03/0=giay:chu:Xin chào ; ; bit=01000001
+6.03/1=o=0 1 2 3 | 4 5 6 7#5,6,7,8 ; o=4 5 | 6 7#0,1 ; o=4 | 5#0
+6.03/2=bit=1
+6.03/3= ; giay:chu:Xin chào ; ; 
+6.03/4=bit=01000001 ; doc:dai ; image ; video ; server
+6.03/5=chu=1000 ; chu=1024
+6.03/6= ; ssd ; 
+6.04/2= ; tep:chep ; 
+6.05/0= ; web:tim:vé máy bay Hà Nội ; veMayBay
+6.05/2= ; cotSong ; 
+6.05/3= ; noi2=Hello!|Xin chào! ; ; ngGiaDinh
+6.05/4=toaNha ; globe
+6.05/5=giaSach ; web:video:Bài giảng Toán 6 ; chat:nhom ; web:tai:Thanh toán xong
+6.05/6=web:khoahoc ; web:trung
+6.06/0=web:trang ; web:lienket ; globe
+6.06/1=web:lienket
+6.06/2=cotSong ; web:trang
+6.06/3=web:trang:khoahocnhi.vn ; web:muc ; web:url:thieunien.vn
+6.06/4=may:bieutuong:1 ; may:bieutuong:1 ; may:bieutuong:1
+6.06/5=may:bieutuong:1 ; web:url:thoitiet.vn ; web:thoitiet
+6.07/0= ; web:tim:nắng vàng ươm trên lối nhỏ ; web:video:Ca nhạc thiếu nhi
+6.07/1=web:tim:cách làm diều giấy
+6.07/2=web:tim:diều giấy
+6.07/3=web:tim: ; web:tim:cách làm diều giấy ; web:kq:cách làm diều giấy ; web:the:Cách làm diều giấy
+6.07/4=web:tim:cách làm diều giấy ; web:tim:"diều giấy" ; web:anh:hoa phượng
+6.07/5=web:nhieu:cho mình hỏi cách làm diều… ; web:tim:cách làm diều giấy
+6.08/0=chimThu ; homThu ; thu:soan
+6.08/1=thu:den
+6.08/2=thu:gui ; thu:rac
+6.08/3=chu=an.nguyen ; chu=@ ; chu=gmail.com
+6.08/4=web:dangnhap ; thu:den
+6.08/5=web:dangnhap ; thu:soan ; thu:soan ; thu:gui ; web:dangnhap
+6.09/0=web:trung ; web:trung ; web:dangnhap:qua-tang.xyz
+6.09/1=web:dangnhap:gia-mao.xyz ; ; web:trung ; chat:xau
+6.09/2=mk=••••••|riêng ; ; ; 
+6.09/3=mk=123456|yếu ; mk=Meo@Xanh2026|mạnh
+6.09/4=web:trung ; thu:rac ; ngLa ; ngHoi
+6.09/5=may:viru ; noi=Lạ quá, dừng lại!
+6.10/0=giaSach ; ; giay:hoi
+6.10/1=sd:du
+6.10/2=sd:tam:Máy tính|Phần cứng>chuột>bàn phím|Phần mềm>Word ; sd:nhanh1:Máy tính|Phần cứng>chuột>bàn phím|Phần mềm>Word ; sd:nhanh2:Máy tính|Phần cứng>chuột>bàn phím|Phần mềm>Word
+6.10/3=doc:dai ; sd:du
+6.10/4=sd:du ; ; 
+6.10/5=giay:sd ; sd:nhanh2
+6.10/6=sd:tam ; sd:nhanh1 ; sd:nhanh2 ; doc:luu:So_do.png
+6.11/0= ; doc:td ; giay:hoi
+6.11/1=doc:go ; doc:td ; tep:loai:Bai_van.docx ; doc:in
+6.11/2=doc:trong ; doc:giua@Home>Center ; doc:phai@Home>Align Right ; doc:dai
+6.11/3=doc:phai ; doc:giua@Home>Center
+6.11/4=doc:thut ; doc:dong ; doc:doan
+6.11/5=doc:huong@Layout>Orientation ; doc:le@Layout>Margins ; doc:huong@Layout>Size
+6.11/6=doc:in ; doc:in ; 
+6.12/0=ngLop ; doc:dai ; giay:hoi
+6.12/1=doc:dai ; doc:bang
+6.12/3=doc:bang@Insert>Table ; doc:bang ; doc:bang
+6.12/4=doc:bang ; doc:bang ; doc:gopo ; doc:cotrong
+6.12/5=doc:bang ; doc:anh:nguoi
+6.13/0=doc:dai ; doc:tim:sữa chua ; giay:hoi
+6.13/1=keyboard ; doc:tim:sữa chua ; doc:tim:sữa chua
+6.13/2=keyboard ; doc:tim:sữa chua ; doc:thay:sữa chua|sữa tươi ; doc:thay:sữa chua|sữa tươi
+6.13/3=doc:nham ; doc:tim
+6.13/4= ; doc:tim:sữa chua ; doc:dai
+6.14/0=tep:loai:To_1.docx|To_2.docx|To_3.docx ; ; doc:bia
+6.14/1=tep:loai:To_1.docx|To_2.docx|To_3.docx ; doc:bia ; doc:td ; doc:in
+6.14/2=tep:loai:To_1.docx|To_2.docx|So_luu_niem.docx
+6.14/3=doc:bia@Insert>Cover Page ; doc:mautep:3 ; doc:bia
+6.14/4=doc:phong ; doc:td
+6.14/5=doc:thay:sữa chua|sữa tươi ; doc:chinhta ; doc:in
+6.15/0=robot ; giay:hoi ; giay:ds:Đun nước|Bỏ trà|Rót nước|Chờ 3 phút
+6.15/1=giay:ds:Đun nước|Bỏ trà|Rót nước|Chờ 3 phút
+6.15/2=o=8 6 ; hop=8, 6|7
+6.15/4=luu:khoi:o|Bắt đầu ; luu:khoi:|Tổng = a + b ; luu:khoi:dk|Tổng > 10? ; luu:tuantu:Nhập a, b|Tổng = a + b|Thông báo
+6.15/5=nuoc2 ; giay:chu:2 thìa đường
+6.16/0=luu:tuantu ; luu:renhanh ; luu:lap
+6.16/1=luu:tuantu:Đun nước|Bỏ trà|Rót nước ; luu:renhanh ; luu:lap
+6.16/2=luu:renhanh:Trời mưa?|Mang ô ; luu:renhanh:Đèn xanh?|Đi|Dừng
+6.16/3=bat ; ruaBat ; luu:lap ; bat
+6.16/4=robot ; luu:lap
+6.17/0=giay:ds:Nhập a, b|Tính tổng|Chia đôi ; ; giay:hoi
+6.17/1=khoi:ct:khi bấm cờ|đặt Tổng thành 8 + 6|nói Trung bình là 7
+6.17/2=giay:hoi:Cho gì? Cần gì? ; giay:ds:Nhập a, b|Tính tổng|Chia đôi ; khoi:keo ; khoi:chay
+6.17/4=giay:ds:Nhập a, b|Tính tổng|Chia đôi ; khoi:ct:khi bấm cờ|đặt Tổng thành 8 + 6|nói Trung bình là 7
+# ---------- lớp 7 ----------
+7.01/1= ; ; ram ; 
+7.01/2= ; ; ; webcam ; scanner
+7.01/3= ; ; ; ; projector
+7.01/4=mtb!ve:but ; ; modem
+7.01/6=usb ; usb
+7.02/0= ; may:cho ; giay:hoi
+7.02/1=may:cuaso
+7.02/2=may:trong ; lt!may:caidat:Màn ; ma:py:$ ls|Tai_lieu  Anh  Nhac ; dt!may:caidat:Màn
+7.02/3=doc:go ; tinh:ct ; slide:nd ; web:trang
+7.02/4=slide:nd ; may:cuaso ; 
+7.02/5=tep:loai:Bai.docx ; tep:loai:Diem.xlsx ; tep:loai:Slide.pptx ; tep:loai:Nhac.mp3 ; tep:loai:Bien.jpg
+7.03/0= ; doc:go:Ngày 1: Hạ Long|Ngày 2: Yên Tử ; giay:hoi
+7.03/1=tep:mo:Du_lich_2026|Anh|Ghi_chep ; tep:mo:Anh|Ha_Long.jpg|Yen_Tu.jpg ; tep:mo:Ghi_chep|Ngay_1.docx
+7.03/2=tep:loai:anh1.jpg|moi.docx ; tep:loai:Ha_Long_ngay1.jpg
+7.03/3=tep:tao@>New folder ; tep:ten:abc|Du_lich@>Rename ; tep:chep ; tep:di ; tep:xoa@>Delete
+7.03/4=tep:chep ; tep:di
+7.03/5=tep:loai:Scratch.exe|Word.exe
+7.03/6=csdl:saoluu ; ; thu:rac
+7.04/0=chimThu ; ; 
+7.04/1=thu:soan ; chat:goi ; web:the:Diễn đàn yêu Tin học ; chat:dang
+7.04/2=chat:dang
+7.04/3=chat:riengtu ; chat:dang ; chat:nhom ; chat:nhom:Tớ vào nhóm nhé|>Chào bạn mới!
+7.04/4=chat:la ; web:trung ; chat:xau ; ngNgu
+7.04/5=chat:xau:Nhìn ảnh bạn ấy kìa!|Buồn cười quá ; noi2=Tớ đăng ảnh này nhé?|Ừ
+7.04/6=mk=••••••|riêng ; ngLa ; web:sosanh
+7.05/0=chat:xau ; chat:xau:Đúng đấy|Chê quá|Haha ; giay:hoi
+7.05/1=chat:nhom:Bạn nói đúng đấy|>Cảm ơn bạn ; chat:nhom:Mai họp lúc mấy giờ?|>7 giờ nhé ; chat:xau ; chat:riengtu
+7.05/2=web:dangnhap ; dt!chat:nhom ; web:tai:phim-lau.exe
+7.05/3=web:canhbao ; chat:riengtu ; ngHoi
+7.05/4=ngMay=sai ; giay:chu:Điểm 4 ; ngGiaDinh
+7.05/5=ngBuon ; ngHoi
+7.06/0=doc:bang ; calculator ; tinh:ct
+7.06/1=tinh:o ; tinh:ct ; tinh:cot
+7.06/3=tinh:o ; tinh:ct ; tinh:trong
+7.06/4=tinh:vung
+7.07/0=tinh:o ; tinh:go:12 ; tinh:ct
+7.07/1=tinh:go:Tin học ; tinh:go:12,5 ; tinh:kieu ; tinh:ct
+7.07/6=tinh:chep
+7.08/0=tinh:vung ; tinh:ct:=B4+B5+B6+… ; giay:hoi
+7.08/1=tinh:ct:=SUM(B2:C2)
+7.08/5=tinh:kieu ; tinh:vung
+7.09/0=tinh:loi ; tinh:trong ; giay:hoi
+7.09/1=tinh:dd@Home>.0 ; tinh:dd@Home>% ; tinh:kieu
+7.09/2=tinh:dd ; tinh:ct:2,456
+7.09/3=tinh:hang@Home>Insert ; tinh:hang:xoa@Home>Delete ; tinh:loc
+7.09/4=tinh:vung ; tinh:gop@Home>Merge ; tinh:gop
+7.10/0=tinh:o ; tinh:in ; giay:hoi
+7.10/1=tinh:trangtinh ; tinh:trangtinh:Điểm ; tinh:trangtinh:Tổ 3 ; tinh:trangtinh
+7.10/2=tinh:o ; tinh:vien
+7.10/3=tinh:vung ; tinh:vien@Home>Border ; tinh:vien
+7.10/4=tinh:in ; doc:huong ; tinh:in
+7.10/5=tinh:ct:=SUM(B2:C2) ; tinh:gop ; tinh:vien
+7.11/0=tinh:ct ; slide:trong ; giay:hoi
+7.11/1=slide:trong ; slide:anh ; projector
+7.11/2=slide:tieude:Dự án Trường học xanh ; slide:nd:Kết quả khảo sát|Kế hoạch trồng cây|Phân công
+7.11/3=slide:nd:Kết quả khảo sát ; slide:lui ; slide:lui:ra
+7.11/4=slide:nhieu ; slide:it
+7.11/5=slide:tieude:Dự án Trường học xanh ; slide:them@Home>New Slide ; doc:luu:Du_an.pptx
+7.12/0=doc:dai ; slide:trong ; cayTao
+7.12/1=doc:chon ; doc:dan ; slide:nd:Kết quả khảo sát|Kế hoạch|Phân công ; slide:it
+7.12/2=slide:tieude:Trường học xanh ; slide:tieude:Trường học xanh ; slide:it
+7.12/3=slide:anh@Insert>Pictures ; doc:doianh ; slide:anh
+7.12/4=slide:lop:sau ; slide:lop
+7.12/5=slide:nhieu ; slide:anh
+7.13/0=slide:nd ; slide:bay ; giay:hoi
+7.13/1=slide:bay@Animations>Fly In ; slide:push@Transitions>Push
+7.13/2=slide:nd ; slide:bay@Animations>Fly In ; slide:hien@Animations>Appear
+7.13/3=slide:nd ; slide:fade@Transitions>Fade ; slide:fade@Transitions>Apply To All
+7.13/4=slide:nhieu ; slide:hien
+7.13/5=slide:nd ; doc:chinhta ; slide:chieu
+7.14/0= ; giay:bang:Khách|Địa chỉ#An|Số 5#Bình|Số 8#Chi|Số 12 ; giay:hoi
+7.14/1=o=An Bình Chi Dũng#0
+7.14/3=o=An Bình Chi Dũng#0 ; o=An Bình Chi Dũng#2 ; o=An Bình Chi Dũng#1 ; o=An Bình Chi Dũng
+7.14/4=o=An Bình Chi Dũng#0,1,2,3 ; o=An Bình Chi Dũng#2
+7.14/5=lonXon ; 
+7.15/0=chu=1…100 ; giay:hoi ; 
+7.15/1=o=3 5 8 12 17 20 25#3 ; o=12#0 ; o=_ _ _ _ 17 20 25#5 ; o=3 5 8 _ _ _ _#1
+7.15/3=o=8 3 20 5 17 ; o=3 5 8 17 20#2
+7.15/4=o=3 5 8 12 17 20 25#0,1,2,3 ; o=_ _ _ _ 17 _ _#4
+7.16/0=ngHang ; ngBan ; giay:hoi
+7.16/1=ngBan ; ; ngHang ; 
+7.16/2=o=5 2 9 1 ; o=2 5 1 9#3 ; o=2 1 5 9#2,3 ; o=1 2 5 9#0,1,2,3
+7.16/3=o=5 2 9 1#3 ; ; o=1 2 9 5#0 ; 
+7.16/4= ; o=5 2 9 1#3
+# ---------- lớp 8 ----------
+8.01/2= ; pascaline ; leibniz ; babbage
+8.01/3=denDienTu ; banDan ; ic ; laptop ; ai
+8.01/4=eniac ; phone
+8.01/5=canhTay ; server ; ; web:video:Bài giảng trực tuyến
+8.02/0= ; dt!web:anh:Ảnh gia đình ; thu:dinhkem:Anh_gia_dinh.jpg
+8.02/1= ; dt!web:anh:Ảnh gia đình
+8.02/2=tep:loai:Bai.docx|Nhac.mp3|Phim.mp4|Bien.jpg ; ; server ; web:tim
+8.02/3=giay:dau:Bản quyền ; web:sosanh
+8.02/4=ngBan ; ; web:sosanh ; giay:hoi:Để làm gì?
+8.02/5=chat:dang:Uống nước chanh khỏi ốm! ; web:the:Bộ Y tế khuyến cáo
+8.03/0=mach ; ; tuabin
+8.03/1=giay:hoi:Năng lượng nào? ; web:tim:năng lượng tái tạo ; web:sosanh ; slide:nd:Điện mặt trời|Điện gió|Thuỷ điện
+8.03/2=web:tim:"điện mặt trời" ; web:tim:điện gió filetype:pdf ; web:tim:điện gió site:gov.vn ; web:kq:điện mặt trời
+8.03/3=pinMT ; tuabin ; dap
+8.03/4=doc:dan ; doc:go:Điện mặt trời là…|Nguồn: Bộ Công Thương
+8.03/5=web:hop ; chat:nhom ; slide:nd:Điện mặt trời|Điện gió|Thuỷ điện
+8.04/0=camera ; ve:chu:An chụp ; giay:hoi
+8.04/1=ve:chu:An chụp ; ve:chu:Ảnh: Khoa
+8.04/3=web:tai:be-khoa.exe ; web:dangnhap ; chat:dang:Tin sốc chưa kiểm chứng!
+8.04/4=chat:xau ; chat:xau:Đúng đấy|Chê quá|Haha ; chat:dang:Ảnh lén của bạn A
+8.04/5=giay:dau:Bản quyền ; chat:nhom:Bạn nói đúng đấy|>Cảm ơn bạn ; web:sosanh
+8.05/0=tinh:o ; dongTien ; giay:hoi
+8.05/2=tinh:chep
+8.05/3=chu=$F$4
+8.05/5=chu=C4 ; chu=$F$4
+8.06/0=giay:ds:Lập trình|Đồ hoạ|Robot ; tinh:o ; giay:hoi
+8.06/2=tinh:sap@Data>Sort
+8.06/4=tinh:loc@Data>Filter
+8.06/6=tinh:sap ; tinh:loc ; tinh:cot
+8.07/0=tinh:o ; tinh:cot ; giay:hoi
+8.07/2=tinh:o ; tinh:cot
+8.07/3=tinh:cot ; tinh:duong ; tinh:tron
+8.07/4=tinh:vung ; tinh:cot@Insert>Column ; tinh:cot
+8.07/5=tinh:cot ; tinh:cot ; tinh:tron
+8.08/0=doc:dai ; doc:dauhang ; doc:anh
+8.08/1=doc:dauhang@Home>Bullets ; doc:sohang@Home>Numbering
+8.08/2=doc:dauhang ; doc:lui ; doc:lui:ra
+8.08/3=doc:sohang
+8.08/4=doc:anh:hoa@Insert>Pictures ; doc:doianh ; ve:cat
+8.08/5=doc:anhdong ; doc:anhvuong ; doc:anh:canh
+8.08b/0=ve:sang ; ; giay:hoi
+8.08b/1=ve:sang ; ve:cat ; ve:chu:Lớp 8A ; ve:loc
+8.08b/2=tep:mo:Anh|Lop_8A.jpg|Bien.jpg ; ve:sang ; ve:mauanh ; ve:luu:Lop_8A_moi.jpg
+8.08b/3=ve:sang ; ve:gop
+8.09/0=doc:dai ; lonXon ; giay:hoi
+8.09/1=doc:dautrang ; doc:chantrang
+8.09/2=doc:dautrang ; doc:chantrang:Nhóm 1, lớp 8A ; doc:chantrang:Trang 3
+8.09/3=doc:dautrang@Insert>Header ; doc:mautep:1 ; doc:dautrang
+8.09/4=doc:chantrang@Insert>Page Number ; doc:chantrang ; doc:chantrang:Trang 2
+8.09/5=doc:dautrang ; doc:dautrang ; doc:bia
+8.09b/0= ; doc:doianh ; giay:hoi
+8.09b/1=ve:cat ; ve:xoay ; doc:doianh
+8.09b/2=doc:doianh ; doc:doianh
+8.09b/3=ve:cat ; doc:doianh
+8.09b/4=tep:mo:Anh|Lop_8A.jpg ; ve:cat ; ve:cat ; ve:luu:Lop_8A_cat.jpg
+8.10/0=doc:dai ; slide:nhieu ; giay:hoi
+8.10/1=doc:dai ; slide:it
+8.10/2=slide:tieude ; slide:theme ; slide:bienthe
+8.10/3=slide:nhieu ; slide:it
+8.10/4=slide:sotrang@Insert>Header & Footer ; slide:sotrang ; slide:sotrang:Lớp 8A
+8.10/5=slide:it ; slide:theme ; slide:it
+8.10b/0= ; ve:chu:Ngày hội ; giay:hoi
+8.10b/2=ve:chu: ; ve:chu: ; ve:chu:Ngày hội ; ve:chu:Ngày hội
+8.10b/3=ve:loc:mo ; ve:loc
+8.11/0=slide:bienthe ; slide:nhieu ; giay:hoi
+8.11/1=slide:theme
+8.11/2=slide:theme ; ; slide:theme
+8.11/3=slide:theme@Design>Themes ; slide:bienthe@Design>Variants ; slide:theme
+8.11/4=slide:theme ; slide:mau:3
+8.11/5=slide:tieude:Trường em ; slide:nd ; slide:anh
+8.11b/0= ; ; ve:xong
+8.11b/1=ve:cat ; ve:sang ; ve:chu:Yêu Trái Đất ; ve:loc ; ve:luu:Ap_phich.png
+8.11b/2=ve:xong ; doc:chinhta ; giay:dau:Bản quyền ; ngBan
+8.11b/3=ve:lop ; ve:xong
+8.12/0=op:□ ; ; khoi:ct:đặt bút|lặp lại 4 lần|đi 100 bước|quay phải 90 độ
+8.12/1=giay:ds:Đặt bút|Đi 100 bước|Quay phải 90 độ|Lặp 4 lần ; khoi:ct:đặt bút|lặp lại 4 lần|đi 100 bước|quay phải 90 độ
+8.12/2=pencil ; khoi:ct:lặp lại 4 lần|đi 100 bước|quay phải 90 độ ; khoi:but
+8.12/5=khoi:chay ; ; giay:ds:Đặt bút|Đi 100 bước|Quay phải 90 độ|Lặp 4 lần
+8.13/0=cayTao ; o=0 1 2 3#3 ; giay:hoi
+8.13/1=chu=7,5 ; chu="An" ; chu=Đúng
+8.14/0=cayTao ; chu=? ; giay:hoi
+8.14/1=khoi:ct:lặp lại 10 lần|đi 10 bước ; khoi:ct:lặp lại đến khi hết táo|hái một quả ; khoi:ct:liên tục|đi 10 bước
+8.14/4=khoi:ct:lặp lại 3 lần|đi 10 bước|nói Xong! ; khoi:ct:lặp lại 3 lần|đi 10 bước|nói Xong!
+8.15/0=khoi:chay ; chu=10 ; 
+8.15/1=ma:sai ; ma:kq:print(6 + 8 / 2)#10.0
+8.15/4=ma:kq:print(6 + 8 / 2)#10.0 ; ; ma:py:print((6 + 8) / 2) ; ma:kq:print((6 + 8) / 2)#7.0
+8.16/0=bacSi ; ngLop ; nongDan
+8.16/1=bacSi ; ngLop ; nganHang ; nongDan
+8.16/2=lapTrinh ; baoVe ; tinh:cot ; hoaSi ; robot
+8.16/3=ngMay ; ; giaSach ; 
+8.16/4=lapTrinh ; ngBan
+# ---------- lớp 9 ----------
+9.01/0=tiVi ; vacuum ; giay:hoi
+9.01/1=tiVi ; ; tiVi
+9.01/3=vacuum ; nganHang ; canhTay ; bacSi
+9.01/4= ; calculator ; server ; 
+9.01/5=web:video:Bài giảng Toán 9 ; ngMay=sai
+9.02/0=chat:dang:Tuyển sinh 2019 ; chat:nhom:Nghe nói nghỉ học?|Chắc không? ; web:trang:truongem.edu.vn
+9.02/2= ; calculator ; ; ngMay
+9.02/3=chat:dang:Nghe đồn… ; web:trang:truongem.edu.vn
+9.02/4=lonXon
+9.03/0=web:kq:câu lạc bộ hè ; chat:bot:Câu lạc bộ nào hay?|Em thử câu lạc bộ Robot nhé ; giay:hoi
+9.03/1=giay:ds:Gần nhà|Học hè|Thích robot ; web:tim:câu lạc bộ robot hè 2026 ; web:kq:câu lạc bộ robot
+9.03/2=chat:bot:Câu lạc bộ nào hay?|Em thử câu lạc bộ Robot nhé ; chat:bot:Học phí bao nhiêu?|Hình như miễn phí…
+9.03/3=thungRac ; giay:ds:Mới|Chính xác|Đầy đủ|Dùng được ; giay:ds:1. Robot|2. Bơi|3. Vẽ
+9.03/4=robot ; doBoi ; hoaSi
+9.04/0=chat:xau ; chat:dang:Tin chưa kiểm chứng ; 
+9.04/1=ngMay=sai ; mk=••••••|riêng ; thungRac
+9.04/2=book ; book ; 
+9.04/3=chat:dang:Tin sốc: ngày mai động đất! ; chat:xau ; giay:dau:Bản quyền ; may:viru
+9.04/4=search
+9.05/0=ongNghiem ; hanhTinh ; lt!web:khoahoc
+9.05/1=web:khoahoc
+9.05/2=mach ; web:khoahoc ; tro:bay ; web:thoitiet
+9.05/3= ; dongTien ; ; 
+9.05/4=web:video:Phim hoạt hình ; web:khoahoc
+9.06/0=ve:vecto ; ve:vecto ; giay:hoi
+9.06/1=web:url:phet.colorado.edu ; web:khoahoc ; tinh:duong
+9.06/2=ve:vecto ; giay:bang:Góc|Số đo#A|62°#B|48°#C|70° ; ve:vecto
+9.06/3=giay:bang:Góc|Số đo#A|62°#B|48°#C|70°
+9.06/4=pencil ; giay:bang:Hình|Tổng#1|180°#2|180°#3|180°
+9.07/0=ngGiaDinh ; sd:du:Dã ngoại|Địa điểm|Đồ ăn|Trò chơi|Chi phí ; ngTrinhBay
+9.07/1=sd:tam:Dã ngoại ; sd:nhanh1:Dã ngoại|Địa điểm|Đồ ăn|Trò chơi|Chi phí ; giay:ds:An: đồ ăn|Bình: trò chơi|Chi: chi phí
+9.07/2=slide:it ; slide:cot ; slide:nd:Mở đầu|Kết quả|Kết luận
+9.07/3=sd:du:Dã ngoại|Địa điểm|Đồ ăn|Trò chơi|Chi phí ; ngTrinhBay
+9.07/4=slide:nhieu
+9.08/0=sd:du:Dã ngoại|Địa điểm|Đồ ăn|Trò chơi|Chi phí ; ; web:video
+9.08/1=sd:tam:Dã ngoại ; sd:nhanh1:Dã ngoại|Địa điểm|Đồ ăn|Trò chơi|Chi phí ; sd:nhanh2:Dã ngoại|Địa điểm|Đồ ăn|Trò chơi|Chi phí
+9.08/2= ; sd:nhanh1:Dã ngoại|Địa điểm|Đồ ăn|Trò chơi|Chi phí ; web:lienket
+9.08/3=ngTrinhBay ; noi2=Thêm ảnh nhé?|Hay đấy ; doc:luu:So_do.pdf
+9.09a/0=tinh:o ; tinh:bao:stop ; 
+9.09a/2=tinh:bao:stop
+9.09a/3=tinh:vung ; tinh:xt@Data>Data Validation ; tinh:xt
+9.09a/4=chu=12 ; chu=7,5 ; tinh:xt ; 
+9.09a/5=tinh:bao ; tinh:bao:stop ; tinh:bao:warn ; tinh:bao:info
+9.09a/6=tinh:bao:stop
+9.09b/1=phim:nhap ; phim:dong ; phim:chu ; phim:xuat
+9.09b/2=phim:nhap ; phim:xem ; phim:dong
+9.09b/3=giay:kichban ; tep:loai:Anh1.jpg|Clip1.mp4|Nhac.mp3 ; phim:dong ; phim:xuat
+9.09b/4=phim:cat
+9.10a/0=tinh:o ; ; tinh:ct:=COUNTIF(…)
+9.10a/1=tinh:ct:=COUNTIF(A2:A4,"An")
+9.10a/3=chu="Ăn uống" ; chu=">=100" ; chu=100
+9.10b/0=phim:nhap ; ; giay:kichban
+9.10b/1=chu=Cảnh 1 ; image ; ; phim:loi
+9.10b/2=tep:mo:Du_an_phim|Anh|Clip|Nhac
+9.10b/3=phim:nhap ; phim:nhap ; phim:dong
+9.10b/4=lonXon ; giay:kichban
+9.11a/0=tinh:o ; ; tinh:ct:=SUMIF(…)
+9.11a/1=tinh:ct:=SUMIF(A:A,"An",B:B)
+9.11a/3=tinh:vung ; tinh:ct:=SUMIF(…)
+9.11b/0=phim:cat2 ; ; giay:hoi
+9.11b/1=phim:dong ; phim:toc ; chu=3 giây
+9.11b/2=phim:cat2 ; phim:cat
+9.11b/3=phim:dong ; phim:cat2 ; phim:cat2
+9.12a/0=dongTien ; tinh:cot ; tinh:ct:=IF(B2>500,"Vượt","Trong")
+9.12a/1=luu:renhanh:B2 > 500?|"Vượt"|"Trong"
+9.12a/4=luu:renhanh:≥ 8?|"Giỏi"|IF tiếp
+9.12b/0=phim:dong ; ; phim:dong
+9.12b/1=phim:chu ; phim:chu
+9.12b/2=phim:xem ; phim:chuyen ; phim:hieuung
+9.12b/3=phim:toc ; ve:xoay
+9.12b/4=phim:hieuung
+9.13a/0=tinh:xt ; tinh:ct:=SUM(B2:C2) ; tinh:tron
+9.13a/1=dongTien ; tinh:o ; tinh:tron
+9.13a/3=tinh:cot ; tinh:tron
+9.13a/4=giay:ds:Tiền ăn|Tiền điện|Học phí ; giay:ds:Trà sữa|Đồ chơi ; dongTien
+9.13b/0=phim:xuat:Lưu dự án ; ; giay:hoi
+9.13b/1=phim:nhac ; phim:loi
+9.13b/2=phim:am
+9.13b/3=phim:xem ; phim:xuat ; phim:xuat:Xuất video 720p
+9.13b/4=tep:loai:Du_an.wlmp ; tep:loai:Phim.mp4
+9.14/0=meCung ; ; 
+9.14/1= ; ; giay:ds:Nhìn trước|Chọn ngã rẽ|Đi một ô ; meCung
+9.14/2=meCung ; hop=Bản đồ|Đường đi
+9.14/3=giay:sd:Mê cung|Nhìn|Rẽ|Đi|Lặp
+9.14/4= ; luu:renhanh:Có tường?|Rẽ phải|Đi thẳng ; luu:lap:Chưa ra ngoài?|Đi một ô
+9.14/5=giay:ds:Đọc đề|Tìm cách|Viết lệnh
+9.15/1=giay:bang:Tên|Điểm#An|8#Bình|9#Chi|7 ; chu=9
+9.15/2=giay:bang:Tên|Điểm#An|8#Bình|9#Chi|7 ; o=8 9 7#1 ; chu=9
+9.15/3=hop=Input|Output
+9.15/4=luu:tuantu ; luu:renhanh ; luu:lap
+9.16/0= ; dongTien ; ma:py:t = float(input())
+9.16/1=ma:py:t = float(input("Số giờ: ")) ; luu:renhanh:t ≤ 40?|t × 25|Tính thêm giờ ; ma:py:if t <= 40:|    tien = t * 25|else:|    tien = 1000 + (t - 40) * 37.5 ; ma:kq:print(tien)#1375.0
+9.16/2=ma:kq:t = input("Số giờ: ")#Số giờ: 45 ; luu:renhanh:t ≤ 40?|t × 25|Tính thêm giờ ; ma:kq:print(tien)#1187.5
+9.16/4=ma:sai ; ma:kq:print(8 + 6 / 2)#11.0
+9.17/0=bacSi ; nongDan ; lapTrinh
+9.17/1=bacSi ; nongDan ; nganHang ; ngLop
+9.17/2=brain ; lapTrinh
+9.17/3=lapTrinh ; baoVe ; hoaSi ; tinh:cot
+9.17/4=lapTrinh
+# ---------- lớp 10 ----------
+10.01/0= ; bit=10110100 ; 
+10.01/2=bit=00100101 ; nhietKe
+10.01/3=chu=37
+10.01/4=bit=01000001 ; doc:dai ; image ; video ; server
+10.01/5= ; ssd ; ; canhTay
+10.02/0= ; ; 
+10.02/2=calculator
+10.02/3=nhaMay ; plug ; computer ; ai
+10.02/4=sensor ; ; tinh:duong
+10.02/5=giay:chu:FORTRAN|1957 ; server ; ; web:lienket
+10.03/0=dt!chat:nhom:Hẹn cậu 7 giờ ; dt!chat:nhom:H?n c?u 7 gi?|>Gì cơ? ; giay:hoi
+10.03/1=doc:go ; chu=12,5 ; chu=Đúng ; 
+10.03/2=bit=01000001
+10.03/3=chu=256 ; globe
+10.03/5= ; ; tep:loai:Bai_van.txt
+10.04/0= ; congTac=0 ; congTac=1
+10.04/1=bit=1101
+10.04/6=bit=1101
+10.05/1=congTac=1
+10.05/5= ; ; ma:kq:print(bool(5))|print(bool(0))#True|False
+10.06/0= ; o=3 7 5 9 4 ; 
+10.06/1=tinh:duong ; tinh:cot ; o=3 7 5 9 4
+10.06/3=tep:loai:Bai_hat.wav ; tep:loai:Bai_hat.mp3
+10.06/5=tep:loai:Anh.jpeg ; tep:loai:Logo.png
+10.07/1= ; ; watch ; 
+10.07/2=dt!may:trong ; dt!may:caidat:Màn
+10.07/3=dt!may:wifi ; dt!may:bieutuong:1 ; dt!may:trong ; dt!may:cuaso
+10.07/4=mtb!tep:mo:Tai_ve|Bai_1.docx ; mtb!tep:mo:Tai_ve|Bai_1.docx ; mtb!tep:chep
+10.07/5=homThu
+10.08/0=web:video:Lớp học trực tuyến ; ; 
+10.08/3=chat:goi ; web:video:Lớp học trực tuyến ; giaSach
+10.08/4=slide:nd:Dùng ngay trên web|Không cần cài ; ma:py:print("Chạy trên mây") ; server
+10.08/5=sensor
+10.09/0=dt!chat:giadanh:Bạn thân (giả) ; dongTien ; giay:hoi
+10.09/1=chat:dang:Tin sốc chưa kiểm chứng! ; chat:giadanh ; web:dangnhap:gia-mao.xyz ; chat:xau
+10.09/2=hand ; camera ; ngHoi
+10.09/3=virus ; may:viru ; tep:loai:tro-choi.exe
+10.09/4=virus
+10.09/5=web:tai:la.exe ; thu:rac ; mk=••••••|riêng ; 
+10.10/0=doc:dai ; web:dich:drought|hạn hán ; 
+10.10/1=web:dich:hello|xin chào ; ; tep:loai:Bai_doc.docx
+10.10/2=web:dich:hello|xin chào ; web:dich:The sun is a star.|Mặt Trời là một ngôi sao. ; ; doc:dan
+10.10/3=web:dich:It rains cats and dogs|Mưa mèo và chó
+10.10/4=giaSach
+10.10/5=web:url:hoclieu.vn ; web:muc ; web:video:Bài giảng Vật lí 10
+10.11/0=chat:dang:Tin giật gân! ; chat:nhom:Xem này!|>Chia sẻ rồi ; web:canhbao
+10.11/1=chat:dang:Tin chưa kiểm chứng ; chat:dang:Địa chỉ nhà bạn B ; thu:rac ; giay:dau:Bản quyền
+10.11/2=globe
+10.11/3=chat:dang:Tin sai sự thật ; chat:xau ; giay:dau:Bản quyền
+10.11/4=giay:chu:Tác giả|Nguyễn Văn An ; dongTien
+10.11/5=giay:dau:Giấy phép
+10.12/0=ve:hinh ; ; ve:pixel
+10.12/1=ve:xong
+10.12/2=ve:pixel ; ve:vecto
+10.12/3=ve:vecto ; ve:sang
+10.12/4=ve:hinh ; ve:but ; ve:hinh ; ve:mau
+10.12/5=ve:lop
+10.13/2=ve:to ; ve:but
+10.13/5=ve:gop
+10.14/0=ve:vecto ; ve:chu:Tin học ; ve:chuduong
+10.14/1=ve:vecto
+10.14/4=ve:hinh
+10.14/5=ve:but ; ve:chu:Câu lạc bộ ; ve:chuduong
+10.15/0=ngLop ; ve:xong ; ve:but
+10.15/1=ve:mau ; ve:hinh ; ve:xong ; ve:chu:Ngày hội
+10.15/2=giay:tranh:hoa ; ve:hinh ; ve:lop ; ve:xong
+10.15/3=ve:chu:NGÀY HỘI ; ve:mau ; slide:it
+10.15/4=ve:luu:Ap_phich.png ; ve:cat ; chu=300 dpi ; ve:luu:Ap_phich.png
+10.16/0= ; noi=Tính tổng hộ mình ; 
+10.16/1=ma:py:print(2 + 3) ; hop=print(2+3)|0110… ; 
+10.16/2=ma:py:print("Xin chào") ; ; giaSach
+10.16/5=ma:kq:>>> 2 + 3#5
+10.17/0=khay= ; khay=diem ; chu=9
+10.17/6=ma:sai:if = 5
+10.18/3=ma:kq:a = "12"|b = "5"|print(a + b)#125
+10.18/6=ma:kq:int("12")#12 ; ma:sai:int("12+45")
+10.19/0=chu=7 ; luu:khoi:dk|Điểm ≥ 5? ; luu:renhanh:Điểm ≥ 5?|Đỗ|Trượt
+10.19/5=ma:sai:if diem >= 5
+10.20/0= ; ; luu:lap:Còn dòng?|In một dòng
+10.20/4=o=0 1 2 3 4#0,4
+10.21/0=dongTien ; giay:hoi ; luu:lap:Chưa đủ tiền?|Để dành thêm
+10.21/2=o=0 1 2 3 4#4 ; luu:lap:Chưa đủ tiền?|Để dành thêm
+10.21/4=luu:lap:Chưa đủ tiền?|Để dành thêm
+10.21/5=luu:tuantu ; luu:renhanh ; luu:lap
+10.22/0=ngLop ; lonXon ; o=An Bình Chi Dũng
+10.23/0=giay:ds:An|Bình|Chi ; o=An Bình Chi#0 ; o=An Bình Chi Mai#3
+10.23/5=o=3 7 5 9#2 ; o=3 7 5 9#0
+10.24/0=chu="an và anh" ; o=a n _ v à _ a n h#0,6 ; ma:kq:s.count("a")#2
+10.25/0=chu=Nguyễn Văn An ; o=Nguyễn Văn An ; chu=An
+10.25/4=ma:sai:ngay.join("/") ; ma:kq:"/".join(ngay)#20/11/2026
+10.26/0=ma:py:print("-----") ; ; hop=n|khung
+10.26/1=ma:kq:print("Chào")#Chào ; ma:kq:input("Tên: ")#Tên: An ; ma:kq:len("Python")#6 ; 
+10.26/4=ma:kq:def chao():|    print("Chào")|chao()#Chào
+10.27/0= ; hop=chuối|sinh tố ; 
+10.27/2=ma:kq:def tong(a, b):|    return a + b|tong(3, 5)#8
+10.27/5= ; ; ; 
+10.28/0=ngLop ; ; giay:hoi
+10.29/0=ma:py:print(tong) ; ma:kq:print(tong)#NameError: name 'tong' is not defined ; 
+10.29/1=ma:sai:print("Xin chào' ; ma:kq:print(10 / 0)#ZeroDivisionError ; ma:kq:print(8 + 6 / 2)#11.0
+10.29/6=ma:kq:print(8 + 6 / 2)#11.0
+10.30/0=ma:kq:dem([1, 2])#2 ; ma:kq:dem([])#Lỗi! ; 
+10.30/1=ma:kq:print(tong)#NameError ; giay:bang:Dữ liệu|Kết quả#[1, 2]|đúng#[]|sai ; ma:kq:print(i, S)#1 1|2 3 ; 
+10.30/3=giay:ds:Số 0|Số âm|Danh sách rỗng|Số rất lớn
+10.31/0=chu=60 = 2·2·3·5 ; ; 
+10.31/4=ma:kq:print(-b / a)#ZeroDivisionError
+10.32/0=chu=Nguyễn Văn An ; hanhTinh ; 
+10.32/4=o=1900 2000 2024#1,2
+10.33/0=ve:hinh ; ve:xong ; tro:diem
+10.33/1=ve:xong ; dt!web:trang ; tinh:duong
+10.33/2= ; ve:lop ; giaSach ; 
+10.33/3= ; toaNha ; hoaSi
+10.33/4=toaNha ; ngMay ; cuaHang
+10.34/0= ; lapTrinh ; giay:hoi
+10.34/1=giay:ds:Ai dùng?|Cần gì? ; giay:sd:Ứng dụng|Màn hình|Dữ liệu|Đăng nhập ; banVe ; lapTrinh ; giay:ds:Mở được|Lưu được|Không treo ; quaTang ; may:capnhat
+10.34/2=giay:ds:Khảo sát|Thiết kế|Lập trình|Kiểm thử
+10.34/3=lapTrinh ; banVe ; ngTrinhBay
+10.34/5=web:trang ; dt!may:trong ; ; 
+# ---------- lớp 11 ----------
+11.01/0= ; may:cho ; may:cuaso
+11.01/1=ma:py:C:/> dir ; may:cuaso ; ma:py:$ ls ; may:start ; mtb!may:trong
+11.01/2=may:start ; ma:py:$ sudo apt install
+11.01/4=slide:nd ; may:cuaso ; 
+11.01/5=calculator
+11.02/0= ; ; may:caidat:Cập
+11.02/1=tep:tao@>New folder ; tep:ten:abc|Du_lich@>Rename ; tep:di ; tep:xoa@>Delete
+11.02/2= ; o=512#0 ; o=1 2 3 4 5 6 7 8
+11.02/3=o=A _ B A _ B A#0,3,6 ; o=A A A B B _ _#0,1,2
+11.02/4=ssd
+11.02/5= ; ; dt!may:caidat:Màn
+11.02/6=ssd
+11.03/0=quaTang ; ; ma:py:# Ai cũng xem được
+11.03/1= ; heart ; ma:py:# Mã nguồn mở
+11.03/2=giay:dau:GNU GPL
+11.03/3=dongTien ; ma:py:# Mã nguồn mở
+11.03/4=web:hop ; web:url:sheets.google.com ; web:url:slides.google.com
+11.03/5=ngBan
+11.04/1= ; ; 
+11.04/2=ram ; rom
+11.04/5=ram
+11.05/0= ; giay:hoi ; 
+11.05/2= ; ve:pixel ; ve:mau ; ; 
+11.05/3= ; ; ; giay:chu:Hoá đơn|48 000 đ
+11.05/4=cable ; plug
+11.05/5=may:caidat:Wi ; may:wifi ; mk=4815|khớp mã
+11.06/0= ; ; 
+11.06/1=web:url:drive.google.com ; web:url:onedrive.com ; web:url:dropbox.com
+11.06/2=web:tai:Đang tải lên ; tep:tao@>New folder ; web:hop
+11.06/3=eye ; noi=Sửa chỗ này nhé ; web:hop
+11.06/4=giay:ds:Bài kiểm tra
+11.07/0=web:tim:đề thi tin học ; web:kq:đề thi tin học 11 ; 
+11.07/1= ; ai:noi:đề thi tin học 11 ; web:tim:đề thi tin học 11
+11.07/2=web:anh:hoa phượng ; web:the:Tin tức ; web:video
+11.07/3=web:tim:"đề thi học kì" ; tep:loai:De_thi.pdf
+11.07/4=web:kq:"đề thi tin học 11" filetype:pdf
+11.08/0=thu:den ; thu:rac ; giay:hoi
+11.08/1=thu:sao ; thu:sao
+11.08/2=tep:mo:Thu_co_giao|Thu_1|Thu_2 ; thu:nhan
+11.08/3=chat:dang ; chat:dang ; thu:lich
+11.09/0=dt!chat:giadanh:Số lạ ; web:trung ; dongTien
+11.09/1=web:trung ; dt!chat:giadanh:Công an (giả) ; dt!chat:giadanh:Kĩ thuật (giả) ; mk=OTP 4815|đừng gửi
+11.09/2= ; web:sosanh ; 
+11.09/3= ; ; mk=••••••|riêng ; 
+11.09/4=chat:xau
+11.10/0=giaSach ; ngLop ; giay:hoi
+11.10/1=csdl:nhap ; csdl:banghi ; csdl:banghi
+11.10/2=tinh:loc ; tinh:cot
+11.10/3= ; ; sensor
+11.11/1=csdl:bang
+11.11/2=lonXon ; nganNap
+11.11/3=csdl:bang ; csdl:lienket ; ; csdl:khoa ; 
+11.11/4=doc:dai
+11.12/0= ; server ; giay:hoi
+11.12/1=csdl:truong ; csdl:nhap ; csdl:quyen
+11.12/2=csdl:bang ; server ; lt!web:trang
+11.12/3=server ; globe
+11.12/4=server
+11.13/0=csdl:bang ; csdl:banghi ; csdl:lienket
+11.13/2=csdl:khoa
+11.13/4=csdl:lienket
+11.13/5=csdl:lienket
+11.14/0=noi=Cho xem học sinh 11A1 ; server ; csdl:truyvan
+11.14/1=csdl:truong ; csdl:nhap ; csdl:quyen
+11.15/0=csdl:bang ; csdl:banghi ; 
+11.15/1= ; csdl:nhap ; csdl:quyen
+11.15/3= ; csdl:saoluu ; 
+11.15/4=csdl:quyen
+11.16/0=nganHang ; baoVe ; 
+11.16/1=may:capnhat ; csdl:truong ; server ; 
+11.16/2=csdl:truyvan ; csdl:lienket ; 
+11.16/4= ; lapTrinh ; tinh:duong
+11.17k/0=o=d1 d2 d3 d4 ; lonXon ; o=7 8 9 6
+11.17k/2=o=0 1 2 3#0
+11.17u/0=ngLop ; ; server
+11.17u/1=giaSach ; csdl:bang
+11.17u/3=csdl:bang ; ; server
+11.17u/4=csdl:lienket
+11.18k/0=o=8 5 9 7 ; ; o=8 5 9 7#1,2
+11.18k/4=o=8 5 9 7
+11.18u/0= ; mic ; csdl:lienket
+11.18u/2=csdl:bang ; csdl:bang ; csdl:bang
+11.18u/3=csdl:khoa ; csdl:lienket ; csdl:khoa
+11.18u/4=o=1 2 3 4#3 ; chu=Văn Cao
+11.19k/4=o=3 5 8 12 17 20 25#0,1,2,3 ; o=_ _ _ _ 17 _ _#4
+11.19u/0=may:bieutuong:3 ; csdl:truong ; csdl:truong
+11.19u/1=nhayPhai ; csdl:truong ; csdl:truong
+11.19u/2=csdl:truong ; csdl:truong ; csdl:khoa
+11.19u/4=nhayPhai ; csdl:khoa ; csdl:khoa
+11.20k/0=tep:loai:diem.txt ; ; ma:kq:tim("Bình")#Bình 9
+11.20u/0=csdl:bang ; csdl:lienket ; csdl:bang
+11.20u/1=csdl:lienket
+11.20u/2=csdl:truong ; csdl:lienket ; csdl:khoa
+11.21k/0=ngHang ; ; ngHang
+11.21k/1=o=1 2 5 9#1 ; o=5 2 9 1#3 ; o=2 5 9 1#0,1
+11.21k/2=o=5 2 9 1 ; o=1 2 9 5#0 ; o=1 2 9 5#0,1 ; o=1 2 5 9#0,1,2,3
+11.21u/0=csdl:truong ; csdl:nhap ; csdl:truyvan
+11.21u/1=csdl:nhap ; csdl:banghi ; csdl:banghi
+11.21u/4=tinh:sap ; tinh:loc
+11.22k/0=o=7 9 5 8 ; tinh:sap ; cup
+11.22k/3=o=9 8 7 5#0
+11.22u/0=csdl:nhap ; chu=99 ; csdl:lienket
+11.22u/1=csdl:lienket
+11.22u/3=csdl:bang ; csdl:lienket
+11.22u/4=csdl:banghi
+11.23k/0=giay:ds:Thử 5 2 9|Thử 1 1 1|Thử rỗng ; giay:hoi ; 
+11.23k/1=giay:bang:Dữ liệu|Kết quả#5 2 9|đúng#rỗng|sai
+11.23k/2=o=5 2 9 1 ; o=5 ; o=2 2 -3#2
+11.23k/4=giay:ds:Đúng mọi bộ thử ; ; ram
+11.23u/0=csdl:bang ; chu=mã 3 ; csdl:lienket
+11.23u/2=csdl:lienket
+11.23u/3=csdl:bang ; csdl:bang ; csdl:bang
+11.24k/1=luu:lap:i < n?|S = S + i
+11.24k/5=chu=1 bước ; o=_ _ _ _ 17 _ _#4 ; o=3 5 8 12 17#0,1,2,3 ; lonXon
+11.24u/0=csdl:bang ; ssd ; csdl:saoluu
+11.24u/1=csdl:bang ; tep:loai:mymusic.sql ; csdl:saoluu
+11.24u/3=tep:loai:mymusic.sql ; csdl:truyvan:INSERT INTO nhacsi VALUES (1, 'Văn Cao') ; csdl:bang
+11.24u/4=csdl:saoluu
+11.25k/0=ma:py:for i in range(n):|    for j in range(n):|        S = S + 1 ; ; chu=O(n²)
+11.25k/4=tinh:duong
+11.25u/0= ; ve:xoay ; ve:sang
+11.25u/1=ve:pixel
+11.25u/2=chu=300 dpi
+11.25u/3=ve:pixel ; ve:xoay ; ve:cat
+11.25u/4=ve:pixel
+11.26k/0=ve:but ; ve:to ; ve:xong
+11.26k/1= ; giay:sd:Bài toán|Nhập|Xử lí|Ghi ; ma:py:for i in range(n):|    if A[i] > A[i+1]:|        dem += 1
+11.26k/2=o=3 1 2#0,1
+11.26k/3=o=3 1 2#0,1 ; luu:khoi:dk|A[i] > A[j]? ; 
+11.26u/0=ve:sang ; ve:sang ; ve:mauanh
+11.26u/1=ve:sang ; ve:mauanh ; ve:mauanh
+11.26u/2=ve:vung
+11.27k/0=o=3 1 2 ; ; giay:sd:Hoán vị|Nhập|Đếm|So|Trả lời
+11.27k/1=o=1 2 3#0,1,2 ; o=1 2 3 ; ma:kq:hoan_vi([3, 1, 2])#True
+11.27k/3=o=3 1 3#0,2 ; ; o=1 0 2
+11.27u/0=ve:loc ; ve:loc ; ve:xong:nguoi
+11.27u/1=ve:lop
+11.27u/2=ve:but ; ve:tay ; ve:vung
+11.27u/3=ve:vung ; ve:loc:mo
+11.27u/4=ve:but ; ve:to ; ve:lop
+11.27u/5=ve:vung
+11.28k/0=nhaMay ; ; xeTuLai
+11.28k/1=tep:loai:diem.txt ; o=9 8 7 5 ; 
+11.28k/3= ; ngGiaDinh ; ; 
+11.28k/4=doc:dai ; dan
+11.28u/0=ve:lop ; ; web:video
+11.28u/1=ve:xong:hoa ; ve:xong:canh ; ve:xong:bien
+11.28u/2=chu=200 ms
+11.28u/3=ve:luu:Hoa_no.gif ; ; 
+11.28u/4=ve:loc:mo
+11.29k/0=ngLop ; o=6 7 8 8 9#0,4 ; 
+11.29k/1=tep:loai:diem.txt ; ; 
+11.29k/4=dan
+11.29u/0= ; ; phim:xem
+11.29u/1=phim:nhap ; phim:xem ; phim:dong ; phim:nhac
+11.29u/2=giay:kichban ; phim:nhac
+11.29u/3=phim:nhap ; phim:nhap ; phim:nhac ; phim:xuat
+11.30k/0=ma:py:def tim_max(A): ; giaSach ; 
+11.30k/4=chu=key ; op:→ ; chu=None
+11.30k/5=o=7 3 9 5#2 ; 
+11.30u/0=phim:nhap ; phim:cat ; clap
+11.30u/1=phim:xem ; phim:nhac ; phim:chuyen ; phim:toc ; phim:chu
+11.30u/2=phim:am
+11.30u/3=phim:dong ; phim:chu:Xin chào các bạn ; phim:chu
+11.30u/4=phim:chuyen
+11.31k/0=mach ; calculator ; giaSach
+11.31k/1=mach ; mach
+11.31u/0= ; ; phim:chu
+11.31u/2=phim:nhap ; phim:dong ; phim:loi ; phim:chu:Chào cậu!
+11.31u/3=phim:loi
+11.31u/4=giay:kichban
+# ---------- lớp 12 ----------
+12.01/0=ai:noi ; ai:nhan:mat ; web:dich:hello|xin chào
+12.01/2=ai:hoc ; coVua ; ai:nhan ; ai:noi
+12.01/3=coVua ; brain
+12.01/4=noi2=Bạn là người?|Đoán xem ; ngLop ; coVua ; dt!chat:bot
+12.01/5=ai:noi ; ai:nhan:mat ; web:dich:hello|xin chào ; xeTuLai
+12.01/6=sensor
+12.02/0=bacSi ; xeTuLai ; hoaSi
+12.02/1=bacSi ; xeTuLai ; nganHang ; canhTay
+12.02/2=chat:bot:Vẽ cho mình con mèo|Đây là tranh con mèo của bạn
+12.02/3=giaSach ; ; chat:bot
+12.02/4= ; camera ; hop=ảnh|? ; 
+12.02/5=chat:bot:1 kg sắt hay 1 kg bông nặng hơn?|Sắt nặng hơn!
+12.03/0=switch ; router ; giay:hoi
+12.03/1=hub ; switch
+12.03/2=ap ; router ; modem
+12.03/3=may:caidat:Wi ; may:wifi ; may:wifi:mk
+12.03/4=hub
+12.04/1=giay:ds:Chia gói|Đánh số|Báo nhận
+12.04/2=chu=192.168.1.5 ; router
+12.04/3=dan ; o=1 2 3 4 ; o=1 2 3 4#0,1,2,3
+12.04/4=chu=IP ; chu=TCP
+12.04/5=chu=192.168.1.5
+12.05/0= ; tep:mo:Dung_chung|Bai_1.docx|Anh ; 
+12.05/1=may:wifi ; may:caidat:Wi ; may:caidat:Wi
+12.05/2=tep:mo:Dung_chung|Bai_1.docx ; tep:ten:Bai_1|Bai_1_sua
+12.05/4=csdl:quyen
+12.06/0=chat:nhom:Áo gì kì thế|Haha ; ngBuon ; giay:hoi
+12.06/1=chat:goi ; chat:nhom:Ừ.|>Bạn giận à?
+12.06/2=ngBan ; noi=Mình nghĩ thế này nhé ; ; 
+12.06/3=chat:xau ; chat:nhom:Bạn ổn không?|>Cảm ơn cậu ; ngHoi
+12.06/4=noi2=Tớ đăng ảnh này nhé?|Ừ
+12.07/0=web:trang ; ma:html ; giay:hoi
+12.07/1=ma:html
+12.07/2=ma:html:<p>Xin chào</p>#Xin chào ; ma:html:Dòng một|<br/>|Dòng hai#Dòng một||Dòng hai
+12.07/4=ma:py:<h1>Lớp 12A</h1> ; ma:html ; web:url:jsfiddle.net
+12.07/5=ma:py:<!DOCTYPE html>
+12.08/0=doc:go ; doc:co ; doc:mau
+12.08/1=ma:html:<h1>Tiêu đề</h1>#Tiêu đề ; ma:html:<p>Một đoạn văn</p>#Một đoạn văn ; ma:css
+12.08/4=ma:html:<p>Dòng một|Dòng hai</p>#Dòng một Dòng hai
+12.09/0=giay:tkb ; giay:ds:Toán|Văn|Tin học ; giay:hoi
+12.09/1=doc:sohang ; doc:dauhang
+12.09/4=doc:bang ; doc:gopo
+12.09/5=doc:gopo
+12.10/0=web:lienket ; web:trang:baotang.vn ; giay:hoi
+12.10/1=web:lienket
+12.10/3=web:url:https://vi.wikipedia.org ; tep:mo:Trang_web|baihoc|index.html
+12.10/4=ma:py:<h2 id="lienhe"> ; ma:py:<a href="#lienhe">|  Liên hệ|</a> ; web:lienket
+12.10/5=web:url:https://vi.wikipedia.org
+12.11/3=web:bando
+12.11/4=tep:loai:Anh.png|Logo.gif ; tep:loai:Phim.mp4|Clip.webm ; tep:loai:Nhac.mp3|Loi.ogg
+12.11/5=speaker
+12.12/0=web:dangnhap ; giay:ds:Bóng đá|Tin học|Vẽ ; thu:gui
+12.12/1=web:dangnhap:Đăng kí câu lạc bộ
+12.12/3=tinh:xt ; doc:go:Lời nhắn của em ; giay:bang:Thông tin|Trả lời#Họ tên|An#Lớp|12A
+12.12/4=giay:ds:Nam ; giay:ds:Bóng đá|Tin học|Vẽ
+12.12/5=web:dangnhap:Đăng kí câu lạc bộ
+12.13/0=tep:loai:1.html|2.html|3.html|4.html ; ma:css ; 
+12.13/1=ma:css
+12.13/3=ma:css ; tep:loai:kieu.css ; ma:py:<h1 style="color:red">
+12.13/4=ma:html ; ma:css ; ma:css
+12.13/5=ma:css
+12.14/0=doc:phong ; doc:co ; doc:giua
+12.14/3=giay:sd:div|h1|p|ul|span
+12.14/4=ma:css ; ma:css
+12.14/5=ma:css
+12.15/0=doc:mau ; slide:theme ; giay:hoi
+12.15/1=chu=255 0 0##e2553a ; chu=#FF0000##e2553a ; ve:mau
+12.15/2=ve:mau ; ve:mauanh ; ve:sang
+12.15/4=giay:sd:ul|li|li|li|a ; giay:sd:ul|li|li|li ; o=h2 p p p#1
+12.15/5=giay:sd:ul|li|li|li|a
+12.16/0=quaTang ; quaTang ; giay:hoi
+12.16/1=ma:html:<h1>Lớp 12A</h1>|<p>Xin chào</p>#Lớp 12A|Xin chào ; ma:html:<span>Một</span>|<span>Hai</span>#Một Hai
+12.16/2=quaTang ; quaTang ; quaTang ; dan
+12.16/4=ma:css
+12.17/0=ma:css ; ma:css ; ma:css
+12.17/2=chu=!important##c5372a ; ma:py:<p style="color:blue"> ; o=100 10 1#0 ; ma:css
+12.17/3=chu=100 ; chu=10 ; chu=1
+12.17/4=o=100 10 1#0
+12.18/0=web:trang ; ; ma:html
+12.18/1=web:trang ; web:muc ; web:lienket
+12.18/4=ma:css
+12.19/0=may:cho ; ; kiSu
+12.19/1= ; may:capnhat ; 
+12.19/2=giaSach ; ; noi2=Máy cháu bị sao?|Để chú xem ; 
+12.19/3=toaNha ; ; 
+12.19/4=kiSu
+12.20/0=globe ; ; baoVe
+12.20/1=tuMang ; baoVe ; kiSu
+12.20/3= ; ngMay ; ; 
+12.20/4=baoVe
+12.21/0=benhVien ; nhaMay ; 
+12.21/1=bacSi ; canhTay ; nganHang ; ngLop
+12.21/2=giay:ds:Khách mời|Phòng họp|Câu hỏi ; slide:nd:Nghề gì?|Học gì?|Ở đâu? ; ngTrinhBay
+12.21/3=globe ; kiSu ; giaSach ; toaNha ; tinh:duong
+12.21/4=bacSi
+12.22k/0=tuMang ; switch ; giay:hoi
+12.22k/1=server
+12.22k/2=hub ; switch
+12.22k/3=router ; cotSong ; ap
+12.22k/4=switch ; tinh:cot ; 
+12.22k/5=hub
+12.22u/0= ; ; giay:hoi
+12.22u/1=cable ; plug
+12.22u/2=lt!slide:nd ; projector ; monitor ; projector
+12.22u/3=may:caidat:Wi ; mk=4815|khớp mã ; dt!web:tai:Anh_lop.jpg
+12.22u/4=dt!may:trong ; dt!may:wifi ; congTac=1
+12.22u/5=plug
+12.23k/0=cable ; fiber ; 
+12.23k/1=cable ; fiber
+12.23k/2=veTinh ; cotSong ; ap
+12.23k/3=tinh:duong ; ; 
+12.23k/4=fiber
+12.23u/0=ngLop ; web:trang ; giay:hoi
+12.23u/1=web:trang ; web:muc ; web:lienket
+12.23u/2=web:trang
+12.23u/3=giay:sd:Trang web|Ai xem?|Nội dung|Ảnh|Liên hệ ; giay:kichban ; tep:loai:Anh.jpg|Logo.png|Bai.docx
+12.23u/4=doc:go ; doc:phong
+12.23u/5=giay:hoi:Trang này cho ai?
+12.24k/0=toaNha ; ; giay:hoi
+12.24k/1=giay:ds:Bao nhiêu máy?|Dùng vào việc gì? ; sodo ; banVe ; server
+12.24k/2=switch
+12.24k/3=router ; ; 
+12.24k/4=chu=192.168.1.9
+12.24u/0=keoChuot ; ; web:trang
+12.24u/1=web:trang:sites.google.com
+12.24u/2=doc:luu:CLB_Tin_hoc ; web:trang ; web:trang ; web:muc
+12.24u/3=dt!web:trang ; lt!web:trang ; web:trang
+12.24u/4=web:url:clb-tinhoc-truong-thpt-unigo-lop-12…
+12.25k/0=thu:den ; thu:rac ; giay:hoi
+12.25k/1=ai:hoc
+12.25k/2=tep:loai:1.jpg|2.jpg|3.jpg|4.jpg ; tinh:loc ; ai:hoc ; giay:bang:Ảnh|Đoán#mèo|mèo#chó|mèo ; ai:nhan
+12.25k/3=ai:nhan ; ai:hoc
+12.25k/4=thu:rac ; bacSi ; tinh:cot ; web:dich:hello|xin chào
+12.25k/5=ai:hoc
+12.25u/0=web:the:Giới thiệu câu lạc bộ ; ; web:bando
+12.25u/1=web:the:Giới thiệu ; web:muc ; web:bando
+12.25u/2=web:bando ; web:bando ; web:bando
+12.25u/3=cuonChuot ; ; giay:chu:© CLB Tin học|liên hệ
+12.25u/4=doc:doianh
+12.26k/0=ai:goiy ; ; giay:hoi
+12.26k/1=tinh:cot
+12.26k/2=csdl:bang ; ; tinh:cot ; 
+12.26k/3=server ; ; tep:lon ; ; dongTien
+12.26k/4=ai:goiy ; bacSi ; 
+12.26k/5=tinh:duong
+12.26u/0=web:the:Trang rất dài ; web:muc ; web:lienket
+12.26u/1=web:trangchu ; web:the:Trang con ; web:lienket
+12.26u/2=web:muc ; ; doc:go:Hoạt động hè
+12.26u/3=doc:chon ; web:lienket ; web:the:Trang con
+12.26u/4=dt!web:muc
+12.27k/0=giaSach ; ; server
+12.27k/1=server ; ; tinh:loc ; tinh:cot
+12.27k/2= ; calculator ; 
+12.27k/3=o=3 5 8 12 17 20 25#0,1,2,3 ; o=_ _ _ _ 17 _ _#4
+12.27k/4=ngLop ; cup ; 
+12.27k/5=laptop
+12.27u/0=chat:nhom:Trang đẹp quá!|Thêm ảnh nhé ; tinh:tron ; giay:hoi
+12.27u/1=doc:go:Góp ý trang web|Em hãy cho biết ý kiến ; giay:hoi:Em thích mục nào? ; giay:ds:Ảnh|Tin tức|Lịch
+12.27u/2= ; web:dangnhap:Biểu mẫu ; web:dangnhap:Biểu mẫu
+12.27u/3=tinh:tron ; tinh:cot ; tinh:o
+12.27u/4=web:dangnhap:forms.google.com
+12.28k/0=tinh:o ; ; 
+12.28k/1=tinh:loc ; tinh:o ; tinh:cot ; 
+12.28k/2=tinh:cot ; ngGiaDinh ; tinh:ct:=IF(B2>100,"cao","thấp")
+12.28k/3=tinh:o ; tinh:o ; tinh:ct:=COUNT(B2:B9)
+12.28k/4=tinh:tron
+12.28k/5=tinh:cot ; tinh:cot ; tinh:tron
+12.28u/0=web:trang ; ngGiaDinh ; ngTrinhBay
+12.28u/1=web:the:Hoạt động hè ; ; web:muc ; web:dangnhap:Góp ý
+12.28u/2=web:muc ; web:muc ; web:muc
+12.28u/3=ve:mau ; doc:phong ; slide:theme
+12.28u/4=giay:kichban ; web:trang ; web:muc ; web:lienket ; 
+12.28u/5=doc:dai
+12.29k/0=tro:bay ; tro:bay:Bay trong bão ; 
+12.29k/1=tro:bay
+12.29k/2=dongTien ; ; tinh:go:25 ; ; kinhHV
+12.29k/3=tro:bay ; bacSi ; web:thoitiet ; toaNha
+12.29k/4=tro:bay
+12.30k/0=mach ; ongNghiem ; tinh:duong
+12.30k/1=mach ; tinh:duong ; phanTu ; ongNghiem
+12.30k/2=web:khoahoc:PhET
+12.30k/3=web:url:phet.colorado.edu ; tinh:go:25 ; web:khoahoc ; 
+12.30k/4=conLac

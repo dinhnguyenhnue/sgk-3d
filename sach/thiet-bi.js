@@ -250,7 +250,10 @@ const vongMay=(w=4.8,d=2.9)=>tinh('vongmay',()=>{const v=son('#39434c',.45),t=so
 
 /* ---------- màn hình viết lại được ---------- */
 const manViet=(a=640,b=360)=>{const c=document.createElement('canvas');c.width=a;c.height=b;const g=c.getContext('2d'),t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;const m=new T.MeshBasicMaterial({map:t});return{m,ve:f=>{g.save();f(g,a,b);g.restore();t.needsUpdate=true}}};
-const veTen=(ten,tt,mau)=>(g,w,h)=>{nenMay(g,w,h,'#1b4f73','#3b3f8a');viet(g,ten,w*.07,h*.25,h*.24,'#fff','left','800');o_(g,w*.05,h*.46,w*.9,h*.31,h*.05,mau);let c=h*.2;g.font=`700 ${c}px Inter`;c*=Math.min(1,w*.83/g.measureText(tt).width);viet(g,tt,w*.5,h*.62,c,'#fff','center','700');thanh(g,w,h)};
+/* màn hình máy trạm: đổi trạng thái thì đổi màu cả màn hình, chữ to tối đa hai dòng, nhìn từ xa vẫn biết máy đang làm gì */
+const veTen=(ten,tt,mau)=>(g,w,h)=>{const bao=mau.length<=7;nenMay(g,w,h,'#1b4f73','#3b3f8a');if(bao){g.fillStyle=mau;g.fillRect(0,0,w,h)}viet(g,ten,w*.06,h*.19,h*.2,'#fff','left','800');
+ const T_=tt.split(' '),rong=(s,z)=>(g.font=`800 ${z}px Inter`,g.measureText(s).width);let L=[tt],c=h*.27;if(rong(tt,c)>w*.9&&T_.length>1){let k=1,m=1e9;for(let i=1;i<T_.length;i++){const d=max(rong(T_.slice(0,i).join(' '),c),rong(T_.slice(i).join(' '),c));if(d<m){m=d;k=i}}L=[T_.slice(0,k).join(' '),T_.slice(k).join(' ')]}
+ c*=min(1,w*.9/max(...L.map(l=>rong(l,c))));L.forEach((l,i)=>viet(g,l,w*.5,h*(L.length>1?.45+i*.27:.58),c,'#fff','center','800'));if(!bao)thanh(g,w,h)};
 /* một chỗ ngồi: màn hình, thùng máy, bàn phím, chuột; .ghi(chữ, màu) đổi màn hình */
 const tramMay=(ten,dao=1)=>{const s=manViet(),b=banPhim({u:.03,chu_:0}),c=chuot(),g=grp(at(manHinh(s.m,.92),0,0,-.12),at(thungMay(.82),dao*.74,0,-.1),b,c);b.position.set(-.06*dao,0,.36);c.scale.setScalar(.55);c.position.set(.42*dao,0,.37);g.ghi=(tt='Sẵn sàng',mau='#ffffff30')=>s.ve(veTen(ten,tt,mau));g.ghi();return g};
 const xachTayTen=ten=>{const s=manViet(),g=xachTay(s.m);g.ghi=(tt='Sẵn sàng',mau='#ffffff30')=>s.ve(veTen(ten,tt,mau));g.ghi();return g};

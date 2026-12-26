@@ -1,0 +1,336 @@
+print("Xin chào", 3, 2.0, True, None)
+print("a", "b", sep="-", end="!\n")
+#---
+print(7/2, 7//2, 7%2, -7//2, -7%3, 2**10, 2**-1, 7.0//2, -7.5%2)
+print(10/5, 1e16, 1e-5, 0.1+0.2, 1/3, 123456789.123, 5e-324, 1e22, 100000000000000000000)
+#---
+print(2**200, 10**30//7, 3.0*2, 5 - 7.5, 1_000_000)
+#---
+a, b = 5, 8
+a, b = b, a
+print(a, b)
+x = y = 3
+x += 2; y *= 4
+print(x, y)
+#---
+s = "Tin học lớp 10"
+print(len(s), s[0], s[-1], s[0:3], s[4:], s[::-1], s.upper(), s.lower(), s.split(), s.replace("10", "11"), s.find("học"), s.find("zz"), s.count("ọ"))
+#---
+A = [5, 2, 9, 1]
+A.append(7); A.insert(1, 3); A.remove(9)
+print(A, A.pop(), A.pop(0), A, len(A), sum(A), max(A), min(A), sorted(A), sorted(A, reverse=True), 2 in A, A.index(2))
+del A[0]
+print(A)
+#---
+for i in range(3):
+    print(i, end=" ")
+print()
+for i in range(10, 0, -3):
+    print(i)
+for c in "abc":
+    print(c)
+#---
+n = 5
+while n > 0:
+    if n == 2:
+        break
+    if n % 2 == 0:
+        n -= 1
+        continue
+    print(n)
+    n -= 1
+else:
+    print("hết")
+print("xong", n)
+#---
+def giai_thua(n):
+    if n <= 1:
+        return 1
+    return n * giai_thua(n - 1)
+print(giai_thua(20))
+def f(a, b=2, *c, **d):
+    print(a, b, c, d)
+f(1); f(1, 3); f(1, 3, 4, 5); f(b=1, a=2, z=9)
+#---
+print([x*x for x in range(6) if x % 2], {x: x*2 for x in range(3)}, [a+b for a in "xy" for b in "12"])
+print({3, 1, 1}, set(), (1,), (1, 2), {"a": 1, "b": [1, 2]}, [[1, 2], [3]])
+#---
+ten = "An"; diem = 8.456
+print(f"{ten}: {diem:.2f} {diem:8.1f}| {ten:>5}|{ten:<5}|{ten:^5}|{1234567:,} {0.256:.1%} {5:03d} {255:x} {5:b} {diem!r}")
+print("{} {:.3f} {0}".format(1, 2.5) if False else "{} {:.3f}".format(1, 2.5), "%d %5.2f %s" % (3, 2.345, "x"))
+#---
+print(round(2.5), round(3.5), round(2.675, 2), round(1234.567, -2), round(0.125, 2), round(7), abs(-3), abs(-2.5), int("12"), int(3.99), int(-3.99), float("2.5"), str(3)+"a", bool(0), bool("a"))
+#---
+#vao:7|2.5
+n = int(input("n = "))
+x = float(input("x = "))
+print("Tổng:", n + x)
+#---
+print(1 < 2 < 3, 1 == 1.0, "a" < "b", "An" < "an", not True, 3 and 5, 0 or "x", None is None, 5 != 5, [1, 2] == [1, 2], [1, 2] < [1, 3])
+#---
+import math
+print(math.pi, math.sqrt(16), math.floor(2.7), math.ceil(2.1), math.gcd(12, 18), math.factorial(5), math.pow(2, 3))
+from math import sqrt
+print(sqrt(2))
+#---
+d = {"An": 8, "Bình": 7}
+d["Chi"] = 9
+for k, v in d.items():
+    print(k, v)
+print(d.get("Dũng"), d.get("Dũng", 0), "An" in d, len(d), list(d.keys()), list(d.values()))
+del d["An"]
+print(d)
+#---
+try:
+    x = int("abc")
+except ValueError:
+    print("sai số")
+finally:
+    print("luôn chạy")
+try:
+    print(1/0)
+except ZeroDivisionError as e:
+    print("lỗi:", e)
+else:
+    print("không tới")
+#---
+print(x)
+#---
+print("a" + 1)
+#---
+print(1 + "a")
+#---
+A = [1, 2, 3]
+print(A[3])
+#---
+print(10 / 0)
+#---
+x = int("12.5")
+#---
+x = 5
+x.append(3)
+#---
+def f(a, b):
+    return a + b
+print(f(1))
+#---
+def f(a):
+    return a
+f(1, 2)
+#---
+if 5 > 3
+    print("x")
+#---
+if 5 > 3:
+print("x")
+#---
+  print("x")
+#---
+print("a"
+#---
+print("abc)
+#---
+x = 5
+if x = 5:
+    print(x)
+#---
+dem = 0
+def tang():
+    global dem
+    dem += 1
+tang(); tang()
+print(dem)
+#---
+dem = 0
+def tang():
+    dem += 1
+tang()
+#---
+def a():
+    x = 1
+    def b():
+        nonlocal x
+        x += 1
+        return x
+    b(); b()
+    return x
+print(a())
+#---
+A = [[1, 2, 3], [4, 5, 6]]
+for h in A:
+    for x in h:
+        print(x, end=" ")
+    print()
+print(A[1][2], len(A), len(A[0]), [h[0] for h in A], sum(sum(h) for h in A))
+A[0][0] = 9
+print(A)
+#---
+A = [3, 1, 2]
+B = A
+B.append(0)
+C = A[:]
+C.append(5)
+print(A, B, C, A is B, A is C)
+#---
+def LinearSearch(A, K):
+    for i in range(len(A)):
+        if A[i] == K:
+            return i
+    return -1
+def BinarySearch(A, K):
+    left, right = 0, len(A) - 1
+    while left <= right:
+        mid = (left + right) // 2
+        if A[mid] == K:
+            return mid
+        elif A[mid] < K:
+            left = mid + 1
+        else:
+            right = mid - 1
+    return -1
+print(LinearSearch([4, 7, 1, 9], 1), BinarySearch([1, 3, 5, 7, 9, 11], 9), BinarySearch([1, 3], 4))
+#---
+def InsertionSort(A):
+    n = len(A)
+    for i in range(1, n):
+        value = A[i]
+        j = i - 1
+        while j >= 0 and A[j] > value:
+            A[j + 1] = A[j]
+            j = j - 1
+        A[j + 1] = value
+def BubbleSort(A):
+    n = len(A)
+    for i in range(n - 1):
+        for j in range(n - 1 - i):
+            if A[j] > A[j + 1]:
+                A[j], A[j + 1] = A[j + 1], A[j]
+def SelectionSort(A):
+    n = len(A)
+    for i in range(n - 1):
+        iMin = i
+        for j in range(i + 1, n):
+            if A[j] < A[iMin]:
+                iMin = j
+        A[i], A[iMin] = A[iMin], A[i]
+for f in (InsertionSort, BubbleSort, SelectionSort):
+    A = [5, 2, 9, 1, 5, 6]
+    f(A)
+    print(A)
+#---
+s = "Nguyễn Văn An"
+t = s.split()
+print(t, t[-1], " ".join(t[:-1]), "-".join(["a", "b"]), "  x ".strip() + "|", s.title(), "abc".isalpha(), "12".isdigit(), "a1".isalnum(), "abc".startswith("ab"))
+#---
+print(type(3), type(2.0), type("a"), type([1]), type(True), type(None), isinstance(3, int))
+#---
+print(ord("A"), chr(97), bin(13), hex(255), int("1101", 2), int("ff", 16), oct(8))
+#---
+print(sorted(["b", "a", "C"]), sorted(["bbb", "a", "cc"], key=len), max("a", "b"), min([3, 1, 2]), list(zip([1, 2], "ab")), list(enumerate("ab")), list(map(str, [1, 2])), list(filter(lambda x: x > 1, [1, 2, 3])))
+#---
+print("""nhiều
+dòng""", 'a\tb', "a\\n", r"a\n")
+x = (1 +
+     2)
+print(x)
+y = 1 + \
+    2
+print(y)
+#---
+print(3 if 5 > 4 else 4, [1, 2] + [3], [0] * 3, "ab" * 2, (1, 2) + (3,), "a" in "abc", 5 not in [1, 2])
+#---
+a, *b = [1, 2, 3]
+print(a, b)
+a, b = [1, 2, 3]
+#---
+print(1, 2
+print(3)
+#---
+def f():
+    print("trong hàm")
+kq = f()
+print(kq)
+#---
+x = "5"
+y = x + 3
+#---
+A = []
+A.pop()
+#---
+d = {"a": 1}
+print(d["b"])
+#---
+s = "abc"
+s[0] = "x"
+#---
+for i in 5:
+    print(i)
+#---
+n = "3"
+for i in range(n):
+    print(i)
+#---
+print(5 > "3")
+#---
+while True:
+    pass
+    break
+print("ok")
+#---
+for i in range(3):
+    for j in range(3):
+        if j == 1:
+            break
+        print(i, j)
+#---
+tong = 0
+i = 1
+while tong < 20:
+    tong = tong + i
+    i = i + 1
+print(tong, i)
+#---
+a = 7
+b = 3
+print(a & b, a | b, a ^ b, ~a, a << 2, a >> 1)
+#---
+print(-2**2, (-2)**2, 2**3**2, 10 - 3 - 2, 2 + 3 * 4, (2 + 3) * 4, 17 % 5, -17 % 5, 17 // -5)
+#---
+def chu_so(n):
+    d = 0
+    while n > 0:
+        d += n % 10
+        n //= 10
+    return d
+print(chu_so(98765))
+#---
+x = 3
+assert x > 5, "x phải lớn hơn 5"
+#---
+print(sum([0.1] * 3), sum([1, 2.5]), max([1.5, 1]), 3 == 3.0, 1.0, 1e3, 12345678901234567890 + 1)
+#---
+name = "An"
+print(nmae)
+#---
+pritn("a")
+#---
+f = open("thu.txt", "w", encoding="utf8")
+f.write("An 8.5\nBình 9\n")
+f.writelines(["Chi 7.5\n", "Dũng 6"])
+f.close()
+for d in open("thu.txt", encoding="utf8"):
+    ten, diem = d.split()
+    print(ten, float(diem) + 1)
+with open("thu.txt", "a", encoding="utf8") as g:
+    print(g.write("\nHà 10"))
+with open("thu.txt", encoding="utf8") as g:
+    print(repr(g.readline()), g.readlines(), repr(g.read()))
+#---
+f = open("khong-co.txt")
+#---
+f = open("thu2.txt", "w")
+f.close()
+f.write("a")
+#---
+with open("thu3.txt", "w") as f:
+    f.read()
