@@ -8,14 +8,16 @@ from pathlib import Path
 
 sys.path.insert(0, r"D:\AI\Make-AI-video\engine")
 import audio as A
-from ghep_giong import THAY, THEM, tep_them
+from ghep_giong import CHU, THAY, THEM, tep_them
 
 if __name__ == "__main__":
     THAY.mkdir(exist_ok=True)
-    can = [x for x in dict.fromkeys(x for o in THEM.values() for L in o.values() for x in L) if not tep_them(x).exists()]
+    can = [(x, tep_them(x)) for x in dict.fromkeys(x for o in THEM.values() for L in o.values() for x in L)]
+    can += [(c["loi"], THAY / f"{ma}-{k}.wav") for ma, o in CHU.items() for k, c in o.items() if "loi" in c]  # cảnh thu lại cả lời; đổi lời thì xoá tệp cũ
+    can = [(x, p) for x, p in can if not p.exists()]
     if can:
         with tempfile.TemporaryDirectory() as t:
             f = Path(t, "jobs.json")
-            f.write_text(json.dumps({"ref": str(A.DEFAULT_REF), "items": [{"text": A.normalize_for_tts(x), "out": str(tep_them(x))} for x in can]}, ensure_ascii=False), encoding="utf8")
+            f.write_text(json.dumps({"ref": str(A.DEFAULT_REF), "items": [{"text": A.normalize_for_tts(x), "out": str(p)} for x, p in can]}, ensure_ascii=False), encoding="utf8")
             subprocess.check_call([str(A.VIENEU_PY), str(A.VOICES / "vieneu_synth.py"), str(f)])
     print(len(can), "câu mới")

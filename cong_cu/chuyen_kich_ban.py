@@ -3,7 +3,8 @@ Chạy lại khi kịch bản hoặc cong_cu/chu_man_hinh.json thay đổi: pyth
 
 Kịch bản viết để ĐỌC thành tiếng ("ô lớn của n bình phương"), màn hình cần chữ để NHÌN ("O(n²)").
 Phần để nhìn nằm ở chu_man_hinh.json: mã bài -> mã cảnh -> {x: lời giảng, h: tiêu đề, i: các mục, r: ghi nhớ, g: ghi chú cập nhật,
-q: câu hỏi, op: phương án, v: vì sao đáp án đúng, a: [bắt đầu, dài, tệp tiếng thu bổ sung], tm: mốc từng ý, goc: dấu kiểm của lời gốc}."""
+q: câu hỏi, op: phương án, v: vì sao đáp án đúng, a: [bắt đầu, dài, tệp tiếng thu bổ sung], tm: mốc từng ý, goc: dấu kiểm của lời gốc,
+loi: lời thu lại thay cho cả cảnh gốc (thu bằng thu_them.py, ghép bằng ghep_giong.py)}."""
 import glob, hashlib, json, re
 from pathlib import Path
 
@@ -102,7 +103,7 @@ def kich_ban():
         yield f"{m[1]}.{m[2]}{ {'_KHMT': 'k', '_UD': 'u'}.get(m[3], '') }", p, json.load(open(p + "/lesson.json", encoding="utf8"))
 
 
-nhin = lambda c: {k: v for k, v in c.items() if k not in ("goc", "doc", "at")}  # phần để hiện; ba khoá kia chỉ để soát lời gốc và thu tiếng
+nhin = lambda c: {k: v for k, v in c.items() if k not in ("goc", "doc", "at", "loi")}  # phần để hiện; bốn khoá kia chỉ để soát lời gốc và thu tiếng
 
 
 if __name__ == "__main__":

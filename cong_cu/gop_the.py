@@ -5,7 +5,7 @@ import json, re, subprocess, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from chuyen_kich_ban import kich_ban
+from chuyen_kich_ban import CHU, GIONG, kich_ban
 from ghep_loi import ghep, giay, gon, tu
 
 G = Path(__file__).parent.parent
@@ -63,7 +63,10 @@ def khuc(c):
 
 
 def canh_giay(ma, a):
-    return next((s for s in MOC.get(ma, []) if a and len(a) == 2 and abs(round(s["start"], 2) - a[0]) < .02), None)
+    """Mốc từng chữ của kịch bản gốc cho cảnh có đoạn tiếng a. Cảnh đã thu lại lời khác (khoá "loi" trong chu_man_hinh.json) thì mốc cũ không còn dùng được."""
+    ten = next((k for k, v in GIONG.get(ma, {}).items() if v == a), None)
+    return None if "loi" in CHU.get(ma, {}).get(ten, {}) else next((s for s in MOC.get(ma, []) if s["id"] == ten), None)
+
 
 ra, thieu, tk = {}, [], {"buoc": 0, "tay": 0, "moc": 0}
 for ma, b in TIN.items():
@@ -74,7 +77,7 @@ for ma, b in TIN.items():
         if c["k"] == "k":
             v = khuc(c)
             sc = canh_giay(ma, c.get("a"))
-            g = giay(v, sc["words"], c["a"]) if sc else [None]
+            g = giay(v, sc["words"], [round(sc["start"], 2), c["a"][1]]) if sc else [None]
             R["c"][q - 1] = {"s": v, **({"m": [round(max(0, x - .1), 2) for x in g]} if None not in g else {})}
         if c["k"] not in "fstcn":
             continue
@@ -95,7 +98,7 @@ for ma, b in TIN.items():
         if c.get("a") and len(c["a"]) == 2 and r and ma in MOC:
             sc = canh_giay(ma, c["a"])
             if sc:
-                g = giay(ve, sc["words"], c["a"])
+                g = giay(ve, sc["words"], [round(sc["start"], 2), c["a"][1]])
                 m = [g[k] for _, k in r]
                 cu = c.get("tm") or [None] * len(m)
                 m = [x if x is not None else y for x, y in zip(m, cu)]

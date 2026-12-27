@@ -7,6 +7,25 @@
   "quiz2": {
    "goc": "63f91b",
    "v": "Em nghe tiếng còi bằng tai nên đó là âm thanh."
+  },
+  "types": {
+   "x": "Thông tin thường gặp có ba dạng. Chữ, như biển tên trường. Âm thanh, như tiếng trống trường. Và hình ảnh, như đèn giao thông."
+  },
+  "pair1": {
+   "x": "Bạn Minh biết mình sắp đi đá bóng. Đó là thông tin. Bạn mặc quần áo thể thao và đi giày. Đó là quyết định.",
+   "loi": "Bạn Minh biết mình sắp đi đá bóng. Đó là thông tin. Bạn mặc quần áo thể thao và đi giày. Đó là quyết định.",
+   "i": [
+    [
+     "game",
+     "Thông tin",
+     "Biết mình sắp *đi đá bóng*"
+    ],
+    [
+     "check",
+     "Quyết định",
+     "Mặc *quần áo thể thao*, đi giày"
+    ]
+   ]
   }
  },
  "3.02": {
@@ -16,7 +35,29 @@
   },
   "quiz2": {
    "goc": "1fc7a0",
-   "v": "Đèn nhận ra trời đã tối, xử lí thông tin đó rồi tự bật sáng."
+   "v": "Đèn nhận ra trời đã tối, xử lí thông tin đó rồi tự bật sáng.",
+   "q": "Chiều muộn, đèn đường tự bật sáng. Đèn đã nhận thông tin gì?",
+   "op": [
+    "Trời đã tối",
+    "Trời nóng lên",
+    "Trời đang mưa"
+   ]
+  },
+  "machine": {
+   "i": [
+    [
+     "sun",
+     "Điều hoà"
+    ],
+    [
+     "phone",
+     "Ti vi"
+    ],
+    [
+     "computer",
+     "Máy tính"
+    ]
+   ]
   }
  },
  "3.03": {
@@ -27,6 +68,9 @@
   "quiz2": {
    "goc": "f5b1ea",
    "v": "Dây hở có thể làm em bị điện giật. Không chạm vào, gọi ngay người lớn."
+  },
+  "more": {
+   "x": "Loa phát ra âm thanh. Còn màn hình cảm ứng của máy tính bảng, điện thoại vừa hiện hình, vừa nhận thông tin khi em chạm tay vào."
   }
  },
  "3.04": {
@@ -36,7 +80,15 @@
   },
   "quiz2": {
    "goc": "d2fa19",
-   "v": "Nhấn nhanh hai lần là nháy đúp. Kéo thả là nhấn giữ rồi kéo đi."
+   "v": "Nhấn nhanh hai lần là nháy đúp. Kéo thả là nhấn giữ rồi kéo đi.",
+   "op": [
+    "Nháy đúp",
+    "Kéo thả",
+    "Nháy chuột"
+   ]
+  },
+  "clicks": {
+   "x": "Có năm thao tác chuột. Di chuyển chuột. Nháy chuột là nhấn nút trái một lần. Nháy đúp là nhấn nhanh hai lần. Nháy nút phải. Và kéo thả là giữ nút trái rồi kéo đi."
   }
  },
  "3.05": {
@@ -47,6 +99,12 @@
   "quiz2": {
    "goc": "3951a3",
    "v": "Ngón trỏ tay phải đặt ở phím J. Phím F dành cho ngón trỏ tay trái."
+  },
+  "hook": {
+   "x": "Khoa thấy có bạn đặt tay ở hàng phím số, có bạn đặt ở hàng chữ. Có bạn chỉ gõ một tay. Gõ bàn phím thế nào mới đúng và nhanh?"
+  },
+  "rows": {
+   "x": "Khu vực chính của bàn phím có năm hàng. Từ trên xuống: hàng phím số, hàng phím trên, hàng phím cơ sở, hàng phím dưới, và hàng có phím cách dài nhất."
   }
  },
  "3.06": {
@@ -57,26 +115,71 @@
   "quiz2": {
    "goc": "5e2987",
    "v": "Đóng lại để không xem tiếp nội dung xấu, rồi báo để người lớn giúp em."
+  },
+  "browser": {
+   "x": "Có người lớn hướng dẫn, em mở trình duyệt như Chrome hay Edge. Gõ địa chỉ trang web vào ô địa chỉ, rồi nhấn Enter để xem."
   }
  },
  "3.07": {
   "quiz1": {
    "goc": "21a368",
-   "v": "Đồ vật có chỗ riêng thì khi cần em tìm thấy ngay."
+   "v": "Đồ vật có chỗ riêng thì khi cần em tìm thấy ngay.",
+   "op": [
+    "Để tìm nhanh hơn",
+    "Để đồ dùng luôn mới",
+    "Để cặp sách nhẹ hơn"
+   ]
   },
   "quiz2": {
    "goc": "7b864c",
    "v": "Từ điển xếp theo vần chữ cái, nên biết chữ đầu là biết tìm ở đoạn nào."
+  },
+  "group": {
+   "x": "Hãy xếp đồ theo nhóm. Một ngăn cho sách giáo khoa, một ngăn cho vở bài tập, một hộp cho đồ dùng học tập."
+  },
+  "data": {
+   "x": "Thông tin cũng được sắp xếp. Danh sách lớp xếp theo bảng chữ cái. Từ điển xếp theo vần. Thời khoá biểu xếp theo ngày trong tuần."
+  },
+  "hook": {
+   "x": "Trong cửa hàng có rất nhiều mặt hàng, vậy mà khách vẫn tìm thấy ngay thứ mình cần. Chủ cửa hàng đã làm gì nhỉ?",
+   "loi": "Trong cửa hàng có rất nhiều mặt hàng, vậy mà khách vẫn tìm thấy ngay thứ mình cần. Chủ cửa hàng đã làm gì nhỉ?",
+   "i": [
+    [
+     "home",
+     "Rất nhiều mặt hàng"
+    ],
+    [
+     "folder",
+     "Kệ hàng"
+    ],
+    [
+     "search",
+     "Khách tìm thấy ngay"
+    ]
+   ]
   }
  },
  "3.08": {
   "quiz1": {
    "goc": "dc5e72",
-   "v": "Mỗi bài văn, bức tranh, bài hát em lưu trong máy là một tệp."
+   "v": "Mỗi bài văn, bức tranh, bài hát em lưu trong máy là một tệp.",
+   "op": [
+    "Một tệp",
+    "Một ổ đĩa",
+    "Một thư mục"
+   ]
   },
   "quiz2": {
    "goc": "f94561",
-   "v": "Thư mục giống ngăn kéo, chứa được tệp và thư mục con. Tệp thì không chứa được thư mục."
+   "v": "Thư mục giống ngăn kéo, chứa được tệp và thư mục con. Tệp thì không chứa được thư mục.",
+   "op": [
+    "Tệp",
+    "Thư mục",
+    "Tên tệp"
+   ]
+  },
+  "tree": {
+   "x": "Sơ đồ hình cây phân loại đồ dùng học tập. Gốc là Đồ dùng học tập, các cành là Sách, Vở, Bút. Trên cành Bút có các lá: bút chì, bút mực."
   }
  },
  "3.09": {
@@ -86,7 +189,11 @@
   },
   "quiz2": {
    "goc": "198cae",
-   "v": "Xoá thư mục là xoá luôn mọi thứ bên trong, nên phải xem kĩ trước khi xoá."
+   "v": "Xoá thư mục là xoá luôn mọi thứ bên trong, nên phải xem kĩ trước khi xoá.",
+   "q": "Xoá thư mục Du lịch thì ảnh bên trong sẽ ra sao?"
+  },
+  "find": {
+   "x": "Để tìm ảnh Biển Sầm Sơn, em đi theo cây thư mục. Mở thư mục Ảnh gia đình, rồi thư mục con Du lịch, và thấy tệp cần tìm."
   }
  },
  "3.10": {
@@ -96,17 +203,52 @@
   },
   "quiz2": {
    "goc": "e90c96",
-   "v": "Ai có mật khẩu đều vào được tài khoản của em, nên mật khẩu phải giữ kín nhất."
+   "v": "Ai có mật khẩu đều vào được tài khoản của em, nên mật khẩu phải giữ kín nhất.",
+   "op": [
+    "Họ tên của em",
+    "Mật khẩu",
+    "Ngày sinh của em"
+   ]
+  },
+  "info": {
+   "x": "Thông tin cá nhân cần giữ kín gồm họ tên, ngày sinh, địa chỉ nhà, số điện thoại của em và gia đình. Và đặc biệt là mật khẩu."
+  },
+  "rules": {
+   "x": "Em có thể tự bảo vệ. Không cho ai biết mật khẩu, hỏi bố mẹ trước khi cung cấp thông tin, và không nháy vào thứ lạ trên máy tính."
+  },
+  "danger": {
+   "x": "Đừng kể cho người lạ trên mạng địa chỉ nhà hay giờ bố mẹ đi làm. Người xấu có thể lợi dụng để gây hại cho em và gia đình.",
+   "loi": "Đừng kể cho người lạ trên mạng địa chỉ nhà hay giờ bố mẹ đi làm. Người xấu có thể lợi dụng để gây hại cho em và gia đình.",
+   "tm": [
+    0.24,
+    3.95
+   ]
   }
  },
  "3.11": {
   "quiz1": {
    "goc": "075f99",
-   "v": "New Slide thêm một trang chiếu mới. Save để lưu bài, Esc để thoát trình chiếu."
+   "v": "New Slide thêm một trang chiếu mới. Save để lưu bài, Pictures để chèn ảnh.",
+   "op": [
+    "New Slide",
+    "Save",
+    "Pictures"
+   ]
   },
   "quiz2": {
    "goc": "66d574",
    "v": "F5 chiếu bài ra toàn màn hình. Muốn thoát thì nhấn Esc."
+  },
+  "hook": {
+   "x": "Thầy cô thường chiếu hình ảnh, video lên màn hình lớn, từng trang một. Thầy cô đã dùng phần mềm gì nhỉ?",
+   "loi": "Thầy cô thường chiếu hình ảnh, video lên màn hình lớn, từng trang một. Thầy cô đã dùng phần mềm gì nhỉ?"
+  },
+  "recap": {
+   "r": [
+    "Mở PowerPoint, thêm trang bằng *New Slide*",
+    "Gõ chữ, *chèn ảnh*",
+    "Ctrl+S lưu, *F5 chiếu*"
+   ]
   }
  },
  "3.13": {
@@ -116,13 +258,26 @@
   },
   "quiz2": {
    "goc": "4fe4fe",
-   "v": "Lăn nút cuộn ở giữa chuột thì trang web chạy lên, chạy xuống."
+   "v": "Lăn nút cuộn ở giữa chuột thì trang web chạy lên, chạy xuống.",
+   "q": "Để cuộn trang web lên xuống, em dùng thao tác nào?",
+   "op": [
+    "Nháy đúp",
+    "Lăn nút cuộn",
+    "Kéo thả"
+   ]
+  },
+  "hook": {
+   "x": "Có bạn nắm chặt chuột cả bàn tay, có bạn chỉ dùng hai ngón. Có bạn úp tay nhẹ lên chuột. Cách nào đúng nhỉ?"
+  },
+  "hold": {
+   "x": "Úp bàn tay phải nhẹ lên chuột. Ngón trỏ đặt ở nút trái, ngón giữa đặt ở nút phải, các ngón khác giữ hai bên. Tay thả lỏng, rê chuột trên mặt bàn."
   }
  },
  "3.14": {
   "quiz1": {
    "goc": "8491b5",
-   "v": "Phải có nước chanh trong cốc rồi mới thêm đường, nước và khuấy đều."
+   "v": "Phải có nước chanh trong cốc rồi mới thêm đường, nước và khuấy đều.",
+   "q": "Khi pha nước chanh, bước nào làm trước?"
   },
   "quiz2": {
    "goc": "7b12b5",
@@ -136,7 +291,15 @@
   },
   "quiz2": {
    "goc": "1feab9",
-   "v": "Đèn xanh thì được đi, nhưng em vẫn phải quan sát để chắc chắn xe đã dừng."
+   "v": "Đèn xanh thì được đi, nhưng em vẫn phải quan sát để chắc chắn xe đã dừng.",
+   "op": [
+    "Đứng lại chờ đèn đỏ",
+    "Quan sát rồi qua đường",
+    "Chạy thật nhanh"
+   ]
+  },
+  "more": {
+   "x": "Quanh em có rất nhiều câu nếu, thì. Nếu làm xong bài thì được chơi. Nếu đến 9 giờ tối thì đi ngủ. Nếu thấy dây điện hở thì báo người lớn."
   }
  },
  "3.16": {
@@ -146,7 +309,16 @@
   },
   "quiz2": {
    "goc": "0070a5",
-   "v": "Phải biết đã có gì, cần tạo gì thì mới chia việc và làm đúng được."
+   "v": "Phải biết đã có gì, cần tạo gì thì mới chia việc và làm đúng được.",
+   "q": "Bước đầu tiên khi nhận nhiệm vụ là gì?",
+   "op": [
+    "Hiểu rõ nhiệm vụ",
+    "Trình bày ngay",
+    "Chọn ảnh đẹp ngay"
+   ]
+  },
+  "split": {
+   "x": "Chia nhiệm vụ thành việc nhỏ. Nghĩ xem sẽ giới thiệu gì, chọn ảnh đẹp, làm bài trình chiếu, rồi trình bày trước lớp."
   }
  },
  "4.01": {

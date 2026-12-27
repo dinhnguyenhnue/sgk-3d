@@ -42,8 +42,8 @@
   ],
   "off": [
    "Đóng các phần mềm.",
-   "Xờ tát, chọn pao ơ. Nút xờ tát nằm ở thanh dưới màn hình, pao ơ là nút nguồn.",
-   "Chọn sắt đao. Máy lưu nốt việc đang làm rồi mới tắt."
+   "Xờ tát, chọn pao ơ. Nút xờ tát nằm ở thanh dưới màn hình. Pao ơ có hình nút nguồn.",
+   "Chọn sắt đao. Máy tự tắt. Nhớ lưu bài trước khi tắt máy nhé."
   ]
  },
  "3.05": {
@@ -139,8 +139,8 @@
   "info": [
    "Họ tên, ngày sinh.",
    "Địa chỉ nhà. Người lạ biết địa chỉ thì có thể tìm tới nhà.",
-   "Số điện thoại.",
-   "Mật khẩu."
+   "Số điện thoại. Không chia sẻ số điện thoại của em và gia đình.",
+   "Mật khẩu. Không được để lộ mật khẩu cho ai cả."
   ],
   "rules": [
    "Không cho ai biết mật khẩu. Kể cả bạn thân, vì bạn có thể lỡ nói ra.",
@@ -196,7 +196,7 @@
  "3.15": {
   "more": [
    "Nếu làm xong bài thì được chơi. Điều kiện: đã làm xong bài.",
-   "Nếu đến 9 giờ tối thì đi ngủ. Điều kiện: đồng hồ chỉ 9 giờ.",
+   "Nếu đến 9 giờ tối thì đi ngủ. Điều kiện: đồng hồ chỉ 9 giờ tối.",
    "Nếu thấy dây điện hở thì báo người lớn. Điều kiện: dây điện bị hở. Không chạm vào."
   ]
  },
