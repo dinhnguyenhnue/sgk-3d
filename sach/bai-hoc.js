@@ -20,12 +20,12 @@ return(ma,ch)=>{
       s.tick=(t,dt)=>{kit.nguois.forEach(o=>o.cham(t+o.le,o.kd));kit.songs.forEach(f=>f(t));B.tick0(t,dt);X?.tick?.(t,dt)}});
     if(la())K.hien(s);return X};
   const nghe=(a,m,le=0)=>(den,het)=>{if(!b.am||!a||!K.coTieng())return 0;K.doc(ma,a,m||null,i=>den(i+le));K.hetDoc(het);return 1};
-  const buocCanh=q=>{const c=sua[q]||b.b[q],t=Th.c[q]||{};dau=+!!(t.d&&(!t.m||t.m[0]>1.4));const x=dung('canh',q),cu=$('#cb'+q);
+  const buocCanh=q=>{const c=sua[q]||b.b[q],t=Th.c[q]||{},m=c.tb||t.m;dau=+!!(t.d&&(!m||m[0]>1.4));const x=dung('canh',q),cu=$('#cb'+q);
     if(!'mkl'.includes(c.k)&&x.n>1&&x.n<13&&!ds[q]){ds[q]=D(x.n).map(x.the);const o=cu?.querySelector('.bc');if(o){o.innerHTML=veDs(q);ganBuoc(cu,q)}}
     const B=D(x.n).map(i=>[...x.the(i).map(esc),async()=>{danh(q,i,x);await x.buoc(i)}]);if(dau)B.unshift([esc(tho(c.h)),esc(t.d),async()=>danh(q,-1,x)]);return B};
   const C={tuDo:1,st:{},nut:[
     {ten:'Mở đầu',buoc:()=>{const x=dung('mo');return[[...x.the(0).map(esc),async()=>{}]]},nghe:nghe(b.d.a)},
-    ...b.b.map((c,q)=>({ten:esc(tho(c.h)),so:q+1,buoc:()=>buocCanh(q),nghe:(den,het)=>sua[q]?0:nghe(c.a,Th.c[q]?.m||c.tm,dau)(den,het)})),
+    ...b.b.map((c,q)=>({ten:esc(tho(c.h)),so:q+1,buoc:()=>buocCanh(q),nghe:(den,het)=>sua[q]?0:nghe(c.a,c.tb||Th.c[q]?.m||c.tm,dau)(den,het)})),
     {ten:'Ghi nhớ',buoc:()=>{const x=dung('nho');dau=0;return D(x.n).map(i=>[...x.the(i).map(esc),()=>x.buoc(i)])},nghe:nghe(b.ra,Th.r)},
     {ten:'Tự kiểm tra',tay:1,buoc:()=>{dau=0;return st.Q.map((q,i)=>[`Câu ${i+1} trên ${st.Q.length}`,st.sai[i].includes(q[2])?esc(tho(q[3])):'Chọn đáp án trên mô hình hoặc trong phần chữ.',async()=>{dung('hoi',i)}])}}],
     ve(){if(!X)dung('mo')}};

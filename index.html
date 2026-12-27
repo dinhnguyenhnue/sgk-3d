@@ -194,6 +194,7 @@ const banChu=()=>{const $=i=>document.getElementById(i),T=window.TIN||{},e=x=>St
 <script src="sach/tin-chay-that.js"></script>
 <script src="sach/tin-lab.js"></script>
 <script src="sach/tin-the.js"></script>
+<script src="sach/tin-giong.js"></script>
 <script src="sach/python-nho.js"></script>
 <script src="sach/sql-nho.js"></script>
 <script src="sach/tin-hoc.js"></script>
@@ -521,8 +522,8 @@ const am=(()=>{let A,cN,cH,hen=0,o=0,g0=11;const tt={giong:1,hieu:1,nhac:1};try{
   const docXong=()=>{const f=khiHet;im();f?.()};doc.onerror=docXong; // thiếu tệp tiếng thì mô hình tự chạy theo tốc độ đọc
   doc.ontimeupdate=()=>{if(!doc.paused&&doc.currentTime>=het)docXong()};doc.onended=docXong;
   const nhip=()=>{if(!moc||doc.paused)return;while(kt<moc.length&&doc.currentTime>=bd0+moc[kt])khi(kt++)};
-  return{tt,len,im,nhip,nghi:k=>{if(moc||doc.src)k?doc.pause():doc.play().catch(()=>{})},het:f=>{khiHet=f},coTieng:()=>!!A&&tt.giong,xem:()=>[doc.currentTime,doc.paused,het,moc&&moc.length,kt,bd0],hieu:k=>{if(A&&tt.hieu&&HU[k])HU[k](A.currentTime+.005)},
-    doc:(ma,a,m,f)=>{im();het=1e9;moc=m||null;khi=f;kt=0;bd0=a?a[0]:0;if(!A||!tt.giong||!a)return;const src='tieng/'+(a[2]||ma)+'.mp3',chay=()=>{doc.currentTime=a[0];het=a[0]+a[1];doc.play().then(()=>{nho(.14);document.body.classList.add('dang-doc')}).catch(e=>e.name!=='AbortError'&&docXong())};if(!doc.src.endsWith(src)){doc.src=src;doc.load();doc.onloadedmetadata=chay}else chay()},
+  return{tt,len,im,nhip,nghi:k=>{if(!moc&&!doc.src)return;if(k)doc.pause();else{doc.currentTime=Math.max(0,bd0-.3,doc.currentTime-.5);doc.play().catch(()=>{})}},het:f=>{khiHet=f},coTieng:()=>!!A&&tt.giong,xem:()=>[doc.currentTime,doc.paused,het,moc&&moc.length,kt,bd0],hieu:k=>{if(A&&tt.hieu&&HU[k])HU[k](A.currentTime+.005)},
+    doc:(ma,a,m,f)=>{im();het=1e9;moc=m||null;khi=f;kt=0;bd0=a?a[0]:0;if(!A||!tt.giong||!a)return;const src='tieng/'+(a[2]||ma)+'.mp3',chay=()=>{doc.currentTime=Math.max(0,a[0]-.3);het=a[0]+a[1]+.35;doc.play().then(()=>{nho(.14);document.body.classList.add('dang-doc')}).catch(e=>e.name!=='AbortError'&&docXong())};if(!doc.src.endsWith(src)){doc.src=src;doc.load();doc.onloadedmetadata=chay}else chay()},
     doi:k=>{tt[k]^=1;try{localStorage.gdAm=JSON.stringify(tt)}catch{}len();if(A){cH.gain.value=tt.hieu?1:0;nho(.5)}if(k==='giong'&&!tt.giong)im()}}})();
 addEventListener('pointerdown',am.len,{capture:true});addEventListener('keydown',am.len,{capture:true});
 const nutAm=document.querySelectorAll('.amt button'),veAm=()=>nutAm.forEach(b=>b.setAttribute('aria-pressed',!!am.tt[b.dataset.k]));veAm();nutAm.forEach(b=>b.onclick=()=>{am.doi(b.dataset.k);veAm()});

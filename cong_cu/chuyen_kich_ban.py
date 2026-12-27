@@ -10,6 +10,7 @@ from pathlib import Path
 G = Path(__file__).parent.parent
 NGUON = "D:/AI/Make-AI-video/Tin_hoc"
 CHU = json.loads((G / "cong_cu/chu_man_hinh.json").read_text(encoding="utf8"))
+GIONG = json.loads((G / "cong_cu/giong.json").read_text(encoding="utf8"))  # mốc từng cảnh trong tieng/, do ghep_giong.py ghi
 LOAI = {"flow": "f", "compare": "s", "cards": "c", "term": "k", "code": "m", "sheet": "b", "blocks": "l", "timeline": "t", "netmap": "n", "keymap": "p"}
 
 
@@ -117,19 +118,17 @@ if __name__ == "__main__":
             if "goc" in c and c["goc"] != hashlib.md5(s["text"].encode()).hexdigest()[:6]:
                 print(f"lời gốc đã đổi, xem lại chu_man_hinh.json: {ma} {s['id']}")
             if k == "hook" or s["id"] == "hook" and k == "keymap":
-                b["d"] = {"h": s["title"], "x": s["text"], "i": [[i.get("icon", "star" if k == "hook" else "keyboard"), nhan(i)] for i in s["items"]][:3], "a": tg[s["id"]]}
+                b["d"] = {"h": s["title"], "x": s["text"], "i": [[i.get("icon", "star" if k == "hook" else "keyboard"), nhan(i)] for i in s["items"]][:3], "a": GIONG[ma][s["id"]]}
                 b["d"].update(nhin(c))
             elif k == "quiz":
                 b["q"].append([c.get("q", s["question"]), c.get("op", s["options"]), s["answer"], c.get("v") or re.sub(r"^Đáp án [A-D]\s*[:,.]\s*", "", s["answer_text"])])
             elif k == "recap":
                 b["r"] = c.get("r") or [nhan(i) for i in s["items"]]
-                w = [x["k"] for x in t[s["id"]]["words"]]
-                cat = next((t[s["id"]]["words"][n]["t"] for n in range(len(w) - 1) if w[n] == "theo" and w[n + 1].startswith("dõi")), None)
-                a = tg[s["id"]]
-                b["ra"] = [a[0], round(min(a[1], cat - (0 if cat < a[0] else a[0])) - 0.1, 2)] if cat else a
+                b["ra"] = GIONG[ma][s["id"]]
             elif k in LOAI and s["id"] != "goals":
-                b["b"].append({**canh(s, tg, t), **nhin(c)})
+                tb = GIONG[ma].get(s["id"] + ":buoc")  # lúc đọc tới từng bước, tính từ đầu cảnh
+                b["b"].append({**canh(s, tg, t), "a": GIONG[ma][s["id"]], **nhin(c), **({"tb": tb} if tb else {})})
         b.setdefault("d", {"h": j["title"], "x": "", "i": b["b"][0].get("i", [])[:3] if isinstance(b["b"][0].get("i"), list) and b["b"][0]["k"] in "fcts" else [["question", "Em nghĩ sao?"]], "a": None, **nhin(chu.get("mo_dau", {}))})  # bài không có cảnh mở đầu; "mo_dau" không trùng mã cảnh nào
         ra[ma] = b
     (G / "sach/tin-du-lieu.js").write_text("/* Sinh tự động từ kịch bản video bằng cong_cu/chuyen_kich_ban.py, đừng sửa tay */\nwindow.TIN=" + json.dumps(ra, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf8")
-    print(len(ra), "bài", sum(len(b["b"]) for b in ra.values()), "cảnh; thời gian chốt mẫu:", ra["6.01"]["ra"], [k for k, b in ra.items() if b["ra"][1] < 2])
+    print(len(ra), "bài", sum(len(b["b"]) for b in ra.values()), "cảnh; bài có phần chốt dưới 2 giây:", [k for k, b in ra.items() if b["ra"][1] < 2])

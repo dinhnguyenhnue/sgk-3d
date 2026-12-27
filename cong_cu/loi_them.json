@@ -1,0 +1,800 @@
+{
+ "3.01": {
+  "pair1": [
+   "Thông tin. Minh biết mình sắp đi đá bóng. Đó là thông tin.",
+   "Quyết định. Biết sắp đá bóng nên Minh mặc đồ thể thao, đi giày."
+  ],
+  "pair2": [
+   "Thông tin. Khoa nhìn ra ngoài, thấy trời đang mưa.",
+   "Quyết định."
+  ]
+ },
+ "3.03": {
+  "types": [
+   "Máy tính để bàn.",
+   "Máy tính xách tay. Gập lại mang đi được, bàn phím gắn liền với màn hình.",
+   "Máy tính bảng. Mỏng, không cần bàn phím, em chạm ngón tay lên màn hình.",
+   "Điện thoại thông minh. Nhỏ vừa bàn tay, vừa gọi điện vừa chạy phần mềm."
+  ],
+  "safe": [
+   "Không tự cắm, rút điện.",
+   "Không chạm tay ướt vào máy. Nước dẫn điện, tay ướt chạm vào máy có thể bị điện giật.",
+   "Thấy dây hở, báo người lớn."
+  ]
+ },
+ "3.04": {
+  "sit": [
+   "Lưng thẳng. Lưng tựa ghế, vai thả lỏng, ngồi lâu cũng đỡ mỏi.",
+   "Hai chân chạm sàn. Ghế cao quá thì kê thêm bục nhỏ dưới chân.",
+   "Mắt cách màn hình 50 đến 80 xăng ti mét."
+  ],
+  "clicks": [
+   "Di chuyển chuột. Con trỏ trên màn hình chạy theo tay em.",
+   "Nháy chuột.",
+   "Nháy đúp.",
+   "Nháy nút phải. Hiện ra một danh sách lệnh để chọn.",
+   "Kéo thả."
+  ],
+  "on": [
+   "Nhấn nút nguồn. Nút nguồn trên thân máy, nhấn một lần rồi thả tay.",
+   "Chờ màn hình làm việc. Chờ tới khi các biểu tượng hiện đủ.",
+   "Nháy đúp biểu tượng phần mềm. Biểu tượng là hình nhỏ của phần mềm trên màn hình."
+  ],
+  "off": [
+   "Đóng các phần mềm.",
+   "Xờ tát, chọn pao ơ. Nút xờ tát nằm ở thanh dưới màn hình, pao ơ là nút nguồn.",
+   "Chọn sắt đao. Máy lưu nốt việc đang làm rồi mới tắt."
+  ]
+ },
+ "3.05": {
+  "rows": [
+   "Hàng phím số. Hàng trên cùng, có các phím số từ 1 đến 0.",
+   "Hàng phím trên. Bắt đầu bằng quy, vê kép, e, rờ, tê, i dài.",
+   "Hàng phím cơ sở. Bắt đầu bằng a, ét, đê, ép. Đây là chỗ đặt tay.",
+   "Hàng phím dưới. Bắt đầu bằng dét, ích xì, xê, vê. Ngón tay vươn xuống để gõ.",
+   "Hàng có phím cách. Phím cách dài nhất, gõ bằng ngón cái."
+  ],
+  "type": [
+   "Đặt tay ở hàng cơ sở. Hai ngón trỏ tìm gờ nổi trên phím ép và gi.",
+   "Vươn lên hàng trên: phím rờ. Ngón trỏ trái vươn lên, các ngón khác vẫn ở yên.",
+   "Vươn xuống hàng dưới: phím vê. Vẫn ngón trỏ trái, lần này vươn xuống.",
+   "Vươn lên: phím u. Đến lượt ngón trỏ phải vươn lên.",
+   "Vươn xuống: phím mờ. Ngón trỏ phải vươn xuống.",
+   "Gõ xong, về hàng cơ sở. Về đúng chỗ thì phím tiếp theo không bị lệch."
+  ]
+ },
+ "3.06": {
+  "news": [
+   "Dự báo thời tiết. Biết trước ngày mai nắng hay mưa để chuẩn bị.",
+   "Tin thể thao. Xem kết quả trận đấu và ảnh các vận động viên.",
+   "Tin của trường. Trang oép của trường đăng lịch học, ảnh ngày hội."
+  ],
+  "fun": [
+   "Phim hoạt hình.",
+   "Bài hát thiếu nhi. Nghe và hát theo, có cả lời chạy trên màn hình.",
+   "Truyện tranh. Lật từng trang truyện ngay trên màn hình."
+  ],
+  "browser": [
+   "Mở trình duyệt crôm, ét. Trình duyệt là phần mềm để xem trang oép.",
+   "Gõ địa chỉ trang oép. Gõ đúng từng chữ, từng dấu chấm trong địa chỉ.",
+   "Nhấn en tơ, xem trang. Trang oép hiện ra sau vài giây."
+  ]
+ },
+ "3.07": {
+  "group": [
+   "Ngăn sách giáo khoa. Sách cùng loại đứng cạnh nhau, gáy quay ra ngoài.",
+   "Ngăn vở bài tập. Tới giờ học chỉ cần mở đúng một ngăn.",
+   "Hộp đồ dùng học tập. Bút, thước, tẩy gom một chỗ nên không rơi mất."
+  ],
+  "data": [
+   "Danh sách lớp theo bảng chữ cái. Tên bắt đầu bằng a ở đầu, chữ cái sau thì ở dưới.",
+   "Từ điển xếp theo vần. Biết vần của từ là biết lật tới đoạn nào.",
+   "Thời khoá biểu theo ngày. Hôm nay thứ mấy thì nhìn đúng cột đó."
+  ],
+  "find": [
+   "Danh sách xếp theo chữ cái.",
+   "Tìm đến nhóm chữ mờ.",
+   "Thấy ngay tên Minh. Không phải đọc hết cả danh sách."
+  ]
+ },
+ "3.08": {
+  "tree": [
+   "Gốc: Đồ dùng học tập.",
+   "Cành: Sách, Vở, Bút.",
+   "Lá: Bút chì, Bút mực. Lá là thứ nhỏ nhất, không chia tiếp nữa."
+  ],
+  "pc": [
+   "Ổ đĩa đê.",
+   "Thư mục Lớp ba a, thư mục con Tin học. Thư mục con nằm trong thư mục cha, như hộp nhỏ trong hộp to.",
+   "Tệp Bài tập 1. Tệp nằm ở cuối đường đi, giống chiếc lá."
+  ],
+  "why": [
+   "Mỗi loại một thư mục.",
+   "Tìm tệp nhanh. Em chỉ mở đúng nhánh, không phải lục cả máy.",
+   "Không thất lạc. Bài nào cũng có chỗ của nó."
+  ]
+ },
+ "3.09": {
+  "open": [
+   "Nháy biểu tượng thư mục vàng.",
+   "Bên trái: các ổ đĩa, thư mục. Nháy vào tên nào thì mở nhánh đó.",
+   "Bên phải: nội dung bên trong. Em nhìn thấy mọi tệp và thư mục con ở đây."
+  ],
+  "create": [
+   "Mở thư mục cha. Thư mục cha là nơi em muốn đặt thư mục mới.",
+   "Nháy niu phôn đơ. Một thư mục mới hiện ra, đang chờ em đặt tên.",
+   "Gõ tên, nhấn en tơ."
+  ],
+  "careful": [
+   "Hiểu sai. Nghĩ vậy là mất ảnh lúc nào không hay.",
+   "Đúng."
+  ],
+  "find": [
+   "Mở thư mục Ảnh gia đình. Thư mục này chứa mọi ảnh của gia đình.",
+   "Mở thư mục con Du lịch. Ảnh các chuyến đi nằm trong nhánh này.",
+   "Thấy tệp Biển Sầm Sơn."
+  ]
+ },
+ "3.10": {
+  "info": [
+   "Họ tên, ngày sinh.",
+   "Địa chỉ nhà. Người lạ biết địa chỉ thì có thể tìm tới nhà.",
+   "Số điện thoại.",
+   "Mật khẩu."
+  ],
+  "rules": [
+   "Không cho ai biết mật khẩu. Kể cả bạn thân, vì bạn có thể lỡ nói ra.",
+   "Hỏi bố mẹ trước khi cho thông tin.",
+   "Không nháy vào thứ lạ."
+  ]
+ },
+ "3.11": {
+  "open": [
+   "Nháy đúp biểu tượng chữ pê màu cam.",
+   "Chọn bài trình chiếu trống. Trang đầu tiên trống, chờ em viết tên bài.",
+   "Nháy vào khung, gõ tiêu đề. Con trỏ nhấp nháy là chỗ chữ sẽ hiện ra."
+  ],
+  "save": [
+   "Con trôn ét, gõ tên tệp, xếp.",
+   "Nhấn ép năm để chiếu.",
+   "Nhấn ét để thoát. Em trở lại chỗ sửa bài."
+  ]
+ },
+ "3.13": {
+  "ops": [
+   "Di chuyển. Con trỏ đi theo tay em.",
+   "Nháy chuột. Nhấn nút trái một lần để chọn.",
+   "Nháy đúp. Nhấn nhanh hai lần để mở.",
+   "Nháy nút phải. Hiện danh sách lệnh.",
+   "Kéo thả. Giữ nút trái, rê đi rồi thả.",
+   "Lăn nút cuộn."
+  ],
+  "drag": [
+   "Đưa con trỏ tới hình. Con trỏ phải nằm ngay trên hình.",
+   "Nhấn giữ nút trái. Giữ nguyên ngón tay, chưa thả vội.",
+   "Rê đến chỗ mới, thả tay. Hình nằm lại đúng chỗ em thả."
+  ],
+  "practice": [
+   "Trò chơi nháy vào hình.",
+   "Qua bài, tăng cấp độ.",
+   "Phần mềm chỉ thao tác đúng. Làm sai thì phần mềm nhắc và cho làm lại."
+  ]
+ },
+ "3.14": {
+  "steps": [
+   "Vắt chanh vào cốc. Chanh vào trước, vì đường tan nhờ nước chanh và nước.",
+   "Thêm đường và nước. Hai muỗng đường, nửa cốc nước lọc.",
+   "Khuấy đều. Khuấy tới khi không còn thấy hạt đường.",
+   "Thêm đá và thưởng thức. Đá thả sau cùng, vì nước lạnh làm đường khó tan."
+  ],
+  "room": [
+   "Xếp sách vở lên giá. Sách vở về đúng ngăn, bàn trống ra một nửa.",
+   "Cất bút vào hộp. Bút nằm gọn một chỗ, mai tìm là thấy.",
+   "Lau sạch mặt bàn."
+  ]
+ },
+ "3.15": {
+  "more": [
+   "Nếu làm xong bài thì được chơi. Điều kiện: đã làm xong bài.",
+   "Nếu đến 9 giờ tối thì đi ngủ. Điều kiện: đồng hồ chỉ 9 giờ.",
+   "Nếu thấy dây điện hở thì báo người lớn. Điều kiện: dây điện bị hở. Không chạm vào."
+  ]
+ },
+ "3.16": {
+  "split": [
+   "Nghĩ sẽ giới thiệu gì. Giới thiệu mấy người, mỗi người nói điều gì.",
+   "Chọn ảnh đẹp. Ảnh rõ mặt, đủ người trong nhà.",
+   "Làm bài trình chiếu. Mỗi trang một ảnh và một dòng chữ.",
+   "Trình bày trước lớp. Em nói, máy chiếu giúp cả lớp cùng xem."
+  ],
+  "myth": [
+   "Hiểu sai. Máy không biết em muốn kể điều gì.",
+   "Đúng."
+  ]
+ },
+ "4.01": {
+  "hw": [
+   "Chuột. Chỉ, nháy và kéo thả trên màn hình.",
+   "Bàn phím. Gõ chữ, gõ số vào máy.",
+   "Màn hình. Hiện chữ, hình ảnh và video.",
+   "Thân máy. Bên trong là những bộ phận xử lí thông tin.",
+   "Loa. Biến tín hiệu trong máy thành âm thanh.",
+   "Máy in. Đưa bài từ máy tính ra giấy."
+  ],
+  "sw": [
+   "Trò chơi. Chạm vào màn hình không thấy trò chơi, chỉ thấy hình nó tạo ra.",
+   "Phần mềm trình chiếu. pao ơ poi là một phần mềm như vậy.",
+   "Từ điển. Có từ điển thì điện thoại của bố dịch được bài hát."
+  ],
+  "need": [
+   "Phần mềm được lưu trong phần cứng. Phần mềm nằm trong ổ đĩa, mà ổ đĩa là phần cứng.",
+   "Phần mềm điều khiển phần cứng. Màn hình, loa, máy in đều làm theo lệnh của phần mềm.",
+   "Có đủ cả hai, máy mới chạy."
+  ]
+ },
+ "4.02": {
+  "steps": [
+   "Đặt tay ở hàng cơ sở. Hai ngón trỏ chạm gờ nổi ở phím ép và gi.",
+   "Vươn ngón gõ phím, rồi về chỗ cũ.",
+   "Mắt nhìn màn hình."
+  ],
+  "sit": [
+   "Lưng thẳng, vai thả lỏng.",
+   "Mắt ngang tầm màn hình. Không phải cúi đầu hay ngửa cổ.",
+   "Gõ phím nhẹ nhàng. Phím chỉ cần chạm nhẹ là nhận."
+  ]
+ },
+ "4.03": {
+  "types": [
+   "Văn bản. Chữ em đọc được, như bài giới thiệu Tết Trung thu.",
+   "Hình ảnh. Ảnh chụp, tranh vẽ đèn lồng.",
+   "Âm thanh. Bài hát, lời thuyết minh, nghe bằng tai.",
+   "Video."
+  ],
+  "spot": [
+   "Di chuột lên chữ hoặc hình.",
+   "Con trỏ thành bàn tay.",
+   "Nháy chuột: mở trang mới. Trang cũ vẫn còn, bấm mũi tên quay lại là về."
+  ],
+  "harm": [
+   "Nội dung bạo lực, xấu.",
+   "Bị dụ dỗ, bắt nạt. Người lạ rủ kết bạn, xin ảnh, hỏi địa chỉ.",
+   "Lãng phí thời gian."
+  ]
+ },
+ "4.04": {
+  "steps": [
+   "Mở trình duyệt. crôm, ét, Cốc Cốc đều là trình duyệt.",
+   "Vào trang máy tìm kiếm. Gõ gu gồ chấm com vào ô địa chỉ.",
+   "Gõ từ khoá, nhấn en tơ.",
+   "Chọn kết quả phù hợp. Đọc tiêu đề và đoạn mô tả rồi mới nháy."
+  ],
+  "results": [
+   "Tiêu đề.",
+   "Địa chỉ trang oép. Nhìn địa chỉ để biết trang của ai.",
+   "Đoạn mô tả ngắn."
+  ]
+ },
+ "4.05": {
+  "create": [
+   "Mở thư mục cần tạo bên trong. Đứng ở đâu thì thư mục mới sinh ra ở đó.",
+   "Chọn niu phôn đơ. Nháy nút phải vào chỗ trống cũng có lệnh này.",
+   "Gõ tên, nhấn en tơ. Đặt tên rõ ràng để sau này dễ tìm."
+  ],
+  "ops": [
+   "Đổi tên. Chọn thư mục, nhấn ép hai cũng được.",
+   "Sao chép. Có thêm một bản, bản cũ vẫn ở chỗ cũ.",
+   "Di chuyển. Cả thư mục chuyển hẳn sang chỗ mới.",
+   "Xoá. Thứ bị xoá vào thùng rác ri sai cồ bin."
+  ],
+  "move": [
+   "Chọn thư mục Thu An. Nháy một lần để chọn, chưa cần mở ra.",
+   "Nhấn con trôn ích. Biểu tượng mờ đi: máy đang chờ em dán.",
+   "Mở thư mục Nhóm 2, nhấn con trôn vê. Mở đúng nơi đến rồi mới dán."
+  ],
+  "careful": [
+   "Xoá nhầm bài tập.",
+   "Để nhầm chỗ, không tìm thấy. Tệp vẫn còn trong máy nhưng em không nhớ ở đâu.",
+   "Làm mất bài của bạn."
+  ]
+ },
+ "4.06": {
+  "respect": [
+   "Nhiều người cùng làm.",
+   "Mất nhiều thời gian. Vẽ hình, viết lệnh, chạy thử, sửa lỗi nhiều tháng liền.",
+   "Tôn trọng công sức."
+  ],
+  "rule": [
+   "Hỏi bố mẹ, thầy cô. Nói rõ tên phần mềm và em cần nó để làm gì.",
+   "Chỉ cài khi được đồng ý. Máy ở trường là máy dùng chung.",
+   "Tải từ trang chính thức. Trang lạ có thể gắn thêm vi rút vào tệp tải về."
+  ]
+ },
+ "4.07": {
+  "open": [
+   "Nháy đúp biểu tượng pao ơ poi. Biểu tượng có chữ pê màu cam.",
+   "Chọn bài trình chiếu trống. Mẫu trống, em tự trang trí sau.",
+   "Gõ tiêu đề vào khung. Nháy vào khung thì con trỏ nhấp nháy, sẵn sàng gõ."
+  ],
+  "telex": [
+   "Gõ a a được chữ â. Tương tự: e e ra ê, o o ra ô.",
+   "Gõ đê đê được chữ đ. Hai chữ d liền nhau thành một chữ đ.",
+   "Thêm ét là dấu sắc. Gõ a ét được á. Dấu gõ sau cùng cũng được.",
+   "Thêm ép là dấu huyền. Gõ a ép được à. Chữ e rờ là dấu hỏi, ích xì là dấu ngã, gi là dấu nặng."
+  ],
+  "more": [
+   "Hôm, chọn niu xlai. Vào thẻ hôm, nháy niu xlai, trang mới hiện ngay phía sau.",
+   "In xớt, chọn pích chơ. pích chơ nằm trong thẻ in xớt.",
+   "Chọn ảnh, nháy in xớt. Kéo góc ảnh để chỉnh to nhỏ."
+  ],
+  "save": [
+   "Nhấn con trôn ét. Lần đầu lưu, máy hỏi tên tệp và nơi cất.",
+   "Chọn thư mục của em, gõ tên tệp. Đúng thư mục của mình, tên tệp gợi nhớ nội dung.",
+   "Xếp, rồi đóng phần mềm."
+  ]
+ },
+ "4.08": {
+  "format": [
+   "Phon. Đổi kiểu dáng của chữ. Hãy chọn phông có đủ dấu tiếng Việt.",
+   "Phon sai. Số càng lớn, chữ càng to.",
+   "Đậm, nghiêng, gạch chân. bê là đậm, i là nghiêng, u là gạch chân.",
+   "Phon cô lơ. Mũi tên bên cạnh mở ra bảng màu."
+  ],
+  "steps": [
+   "Bôi đen tiêu đề. Không bôi đen thì máy không biết em muốn đổi chữ nào.",
+   "Chọn cỡ chữ lớn hơn. Tiêu đề từ 36 trở lên cho cả lớp thấy.",
+   "Chọn màu, nhấn bê in đậm. Màu khác chữ thường để tiêu đề nổi hẳn lên."
+  ],
+  "tip": [
+   "Màu chữ khác hẳn màu nền. Nền tối chữ sáng, nền sáng chữ tối.",
+   "Chữ đủ to. Đứng cuối lớp vẫn đọc được là đủ to.",
+   "Ít phông chữ. Một phông cho tiêu đề, một phông cho nội dung."
+  ]
+ },
+ "4.09": {
+  "steps": [
+   "Chọn trang chiếu. Nháy vào trang nhỏ ở cột bên trái.",
+   "Thẻ tran di sần, chọn hiệu ứng.",
+   "Nháy pri viu để xem thử. Chưa ưng thì chọn hiệu ứng khác, không mất gì."
+  ],
+  "show": [
+   "Nhấn ép năm để bắt đầu.",
+   "Nháy chuột để sang trang. Phím mũi tên phải cũng sang trang.",
+   "Nhấn ét để thoát. Về lại màn hình soạn để sửa."
+  ]
+ },
+ "4.10": {
+  "word": [
+   "Nháy đúp biểu tượng chữ vê kép xanh.",
+   "Chọn văn bản trống. Một trang giấy trắng hiện ra trên màn hình.",
+   "Con trỏ nhấp nháy: bắt đầu gõ."
+  ],
+  "type": [
+   "Bật iu ni ki, kiểu tê lếch.",
+   "Síp cộng chữ: chữ hoa.",
+   "En tơ: xuống đoạn mới. Hết dòng thì chữ tự xuống, chỉ nhấn en tơ khi hết đoạn."
+  ],
+  "select": [
+   "Kéo chuột qua các chữ để bôi đen. Phần được chọn đổi màu nền.",
+   "Nhấn đi lít để xoá cả đoạn. Nhầm thì nhấn con trôn dét để lấy lại."
+  ],
+  "save": [
+   "Nhấn con trôn ét. Lưu sớm, lưu nhiều lần, mất điện cũng không lo.",
+   "Chọn thư mục, gõ tên tệp.",
+   "Nháy xếp. Tên tệp hiện trên thanh tiêu đề là đã lưu xong."
+  ]
+ },
+ "4.11": {
+  "fix": [
+   "Bôi đen câu thơ sai chỗ. Chọn đúng câu cần chuyển, không chọn thừa.",
+   "Nhấn con trôn ích. Câu thơ biến mất, máy đang giữ tạm.",
+   "Đặt con trỏ đúng chỗ, nhấn con trôn vê. Câu thơ hiện ra ở chỗ mới."
+  ],
+  "image": [
+   "In xớt, chọn pích chơ. Đặt con trỏ ở chỗ muốn có ảnh trước.",
+   "Chọn ảnh, nháy in xớt. Ảnh nằm ngay chỗ con trỏ.",
+   "Kéo nốt tròn ở góc để đổi cỡ. Kéo ở góc thì ảnh không bị méo."
+  ]
+ },
+ "4.12": {
+  "screen": [
+   "Dòng chữ mẫu cần gõ. Đọc từng chữ, gõ theo, đừng nhìn trước quá xa.",
+   "Phím cần gõ sáng lên.",
+   "Bàn tay chỉ ngón cần dùng. Ngón nào nhấp nháy là ngón phải dùng."
+  ],
+  "levels": [
+   "Hàng phím cơ sở. Hàng này là nhà của các ngón tay, học trước hết.",
+   "Hàng phím trên, hàng phím dưới. Vươn ngón lên, vươn ngón xuống rồi về nhà.",
+   "Hàng phím số. Xa hơn một hàng nên tập sau.",
+   "Gõ từ, gõ câu. Ghép các hàng lại thành từ có nghĩa."
+  ],
+  "type": [
+   "Đặt tay ở hàng cơ sở. Hai ngón trỏ tìm gờ nổi trước khi bắt đầu.",
+   "Nhìn màn hình, không nhìn phím.",
+   "Dùng đúng ngón theo hình bàn tay."
+  ],
+  "result": [
+   "Độ chính xác.",
+   "Tốc độ. Số từ gõ được mỗi phút. Gõ đúng trước, gõ nhanh sau."
+  ]
+ },
+ "4.13": {
+  "areas": [
+   "Nhóm lệnh và các khối lệnh. Khối lệnh xếp theo nhóm, mỗi nhóm một màu.",
+   "Vùng lập trình.",
+   "Sân khấu.",
+   "Vùng nhân vật. Chọn nhân vật nào thì ghép lệnh cho nhân vật đó."
+  ],
+  "demo": [
+   "Bấm lá cờ là các khối bên dưới bắt đầu chạy.",
+   "Đi tới 80 bước theo hướng đang quay mặt.",
+   "Bong bóng lời nói hiện trên đầu nhân vật.",
+   "Khối đang chạy sáng lên. Nháy lá cờ để chạy lại."
+  ],
+  "run": [
+   "Nháy đúp biểu tượng xờ crát. Biểu tượng hình chú mèo.",
+   "Bấm lá cờ xanh để chạy.",
+   "Nút tròn đỏ để dừng. Nhân vật đứng yên ngay tại chỗ.",
+   "Đóng cửa sổ để thoát. Nhớ lưu lại trước khi đóng."
+  ]
+ },
+ "4.14": {
+  "groups": [
+   "Sự kiện. Khối vàng quyết định khi nào chương trình bắt đầu.",
+   "Chuyển động. Khối xanh lam làm nhân vật đi, xoay, lướt.",
+   "Hiển thị. Khối tím làm nhân vật nói, đổi hình.",
+   "Điều khiển. Khối cam bắt lệnh chờ hoặc lặp lại."
+  ],
+  "prog": [
+   "Bấm lá cờ là các khối bên dưới bắt đầu chạy.",
+   "Đi tới 100 bước theo hướng đang quay mặt.",
+   "Loa phát tiếng, chương trình chạy tiếp ngay.",
+   "Bong bóng lời nói hiện trên đầu nhân vật.",
+   "Khối đang chạy sáng lên. Nháy lá cờ để chạy lại."
+  ],
+  "pen": [
+   "Nháy nút mở rộng góc trái dưới.",
+   "Chọn Bút vẽ. Nháy vào hình cây bút trong danh sách.",
+   "Có thêm nhóm lệnh màu xanh lục."
+  ]
+ },
+ "4.15": {
+  "script": [
+   "Có những nhân vật nào? Ai xuất hiện, tính cách ra sao: mèo và chó.",
+   "Câu chuyện ở đâu? Nơi xảy ra chuyện: công viên.",
+   "Từng bước xảy ra gì? Mèo tới trước, chào, rồi chó đáp lại."
+  ],
+  "sprite": [
+   "Nháy nút Chọn nhân vật góc dưới phải. Nút hình đầu mèo có dấu cộng.",
+   "Tìm và chọn chú chó.",
+   "Nháy thùng rác để xoá nhân vật thừa."
+  ],
+  "backdrop": [
+   "Nháy nút Chọn phông nền.",
+   "Chọn cảnh công viên. Gõ tên cảnh vào ô tìm kiếm cho nhanh.",
+   "Sân khấu đổi cảnh ngay. Nhân vật vẫn đứng đó, chỉ cảnh phía sau đổi."
+  ],
+  "prog": [
+   "Bấm lá cờ là các khối bên dưới bắt đầu chạy.",
+   "Đi tới 120 bước theo hướng đang quay mặt.",
+   "Loa phát tiếng, chương trình chạy tiếp ngay.",
+   "Bong bóng hiện đủ số giây rồi tự tắt.",
+   "Khối đang chạy sáng lên. Nháy lá cờ để chạy lại."
+  ]
+ },
+ "4.16": {
+  "plan": [
+   "Thêm nhân vật bướm. Chọn bướm trong thư viện, thu nhỏ bằng nửa chó.",
+   "Lập trình cho bướm bay. Bướm lướt tới chỗ bất kì, bay mãi không dừng.",
+   "Lập trình cho chó đuổi. Mỗi vòng lặp chó quay về phía bướm rồi đi vài bước.",
+   "Chạy thử, lưu tệp. Bấm cờ xanh, thấy sai chỗ nào sửa chỗ đó."
+  ],
+  "butterfly": [
+   "Bấm lá cờ là các khối bên dưới bắt đầu chạy.",
+   "Làm lại các khối bên trong mãi mãi.",
+   "Trượt êm tới một chỗ bất kì.",
+   "Khối liên tục chạy mãi, ở đây mô hình dừng sau vài giây."
+  ],
+  "dog": [
+   "Bấm lá cờ là các khối bên dưới bắt đầu chạy.",
+   "Làm lại các khối bên trong mãi mãi.",
+   "Quay mặt về phía nhân vật kia.",
+   "Đi tới 5 bước theo hướng đang quay mặt.",
+   "Đúng thì mới chạy các khối nằm bên trong.",
+   "Loa phát tiếng, chương trình chạy tiếp ngay.",
+   "Khối liên tục chạy mãi, ở đây mô hình dừng sau vài giây."
+  ],
+  "save": [
+   "Tệp, chọn Lưu về máy tính. Tệp đang ở trên mạng thì cũng lưu về máy cho chắc.",
+   "Đặt tên: Chó đuổi bướm.",
+   "Tệp có đuôi chấm ét bê ba."
+  ]
+ },
+ "5.01": {
+  "learn": [
+   "Khám phá khoa học. Phần mềm cho xem hành tinh, núi lửa, cơ thể người.",
+   "Xem video lịch sử.",
+   "Dịch từ tiếng Anh."
+  ],
+  "fun": [
+   "Nghe nhạc. Bài hát nào cũng tìm được, nhớ vặn vừa tai.",
+   "Xem phim. Chọn phim đúng lứa tuổi, hẹn giờ trước khi xem.",
+   "Trò chơi trí tuệ."
+  ],
+  "talk": [
+   "Tìm kiếm thông tin.",
+   "Gửi thư điện tử. Viết ở nhà, cô giáo ở xa đọc được ngay.",
+   "Trò chuyện video.",
+   "Làm bài nhóm cùng bạn."
+  ],
+  "make": [
+   "Văn bản.",
+   "Tranh vẽ. Vẽ sai thì hoàn tác, không tốn giấy.",
+   "Bài trình chiếu. Kể câu chuyện của em bằng chữ và hình.",
+   "Video."
+  ]
+ },
+ "5.02": {
+  "way1": [
+   "Mở trang chủ. Trang chủ là cửa vào, từ đây đi được mọi chuyên mục.",
+   "Chọn chuyên mục phù hợp.",
+   "Đọc bài viết cần tìm. Đọc tiêu đề trước, đúng ý mới mở."
+  ],
+  "way2": [
+   "Bấm vào kính lúp.",
+   "Gõ từ khoá: Trạng Nguyên nhỏ tuổi. Gõ từ khoá ngắn, đúng tên thứ cần tìm.",
+   "Chọn kết quả phù hợp. Nhìn ngày đăng để chọn bài mới."
+  ],
+  "share": [
+   "Mỗi bạn tìm một nội dung. Phân công rõ thì không ai tìm trùng.",
+   "Gửi thông tin cho cả nhóm. Gửi cả địa chỉ trang để bạn kiểm tra lại được.",
+   "Cùng làm bài trình chiếu."
+  ]
+ },
+ "5.03": {
+  "result": [
+   "Nha Trang: nắng đẹp, hợp đồ bơi.",
+   "Đà Lạt: trời mát, lạnh về đêm. Đồ bơi không dùng tới, áo ấm lại không có.",
+   "Úc: đang là mùa đông."
+  ],
+  "steps": [
+   "Xác định cần biết gì. Viết ra: đi đâu, tháng mấy, cần biết điều gì.",
+   "Chọn từ khoá, tìm trên mạng. Ghép tên nơi đến với điều cần biết: thời tiết Đà Lạt tháng 7.",
+   "Chọn thông tin phù hợp. Chọn trang có ngày tháng và tên cơ quan rõ ràng.",
+   "Cùng nhóm thống nhất kế hoạch. Mỗi bạn nêu điều tìm được rồi cùng chọn."
+  ]
+ },
+ "5.04": {
+  "example": [
+   "Học tập lớp 5.",
+   "Tiếng Việt, Toán, Tin học. Mỗi môn một nhánh, tên không dấu cho dễ gõ.",
+   "Bài tập tuần 1."
+  ],
+  "rules": [
+   "Chia theo chủ đề, môn học.",
+   "Tên rõ ràng, gợi nhớ.",
+   "Không lồng quá nhiều tầng. Mở quá ba bốn lần mới tới tệp là quá sâu."
+  ],
+  "create": [
+   "Mở thư mục cha. Thư mục mới sẽ nằm bên trong thư mục cha.",
+   "Nháy nút phải, chọn niu, phôn đơ.",
+   "Gõ tên, nhấn en tơ. Lỡ sai tên thì nhấn ép hai để đổi."
+  ],
+  "search": [
+   "Mở phai ích xờ plo rơ. Mở đúng ổ đĩa hoặc thư mục cha để tìm nhanh hơn.",
+   "Gõ tên vào ô xơ chờ.",
+   "Nháy đúp kết quả để mở. Muốn biết tệp nằm đâu, nhìn đường dẫn bên dưới tên."
+  ]
+ },
+ "5.05": {
+  "use": [
+   "Xin phép tác giả nếu cần. Nhắn hoặc gửi thư hỏi: em muốn dùng bài này cho báo tường.",
+   "Ghi tên tác giả, nguồn. Ghi ngay dưới bài: tên tác giả, lấy từ đâu.",
+   "Không nhận là của mình."
+  ],
+  "privacy": [
+   "Xem thư riêng của bạn. Thư là chuyện của người gửi và người nhận.",
+   "Sao chép tệp chưa xin phép. Hỏi trước một câu, bạn đồng ý rồi hãy chép.",
+   "Dùng mật khẩu người khác. Kể cả khi bạn lỡ để lộ, em cũng không dùng."
+  ]
+ },
+ "5.06": {
+  "steps": [
+   "Bôi đen tiêu đề. Đưa chuột ra lề trái, nháy một cái là chọn cả dòng.",
+   "Chọn cỡ chữ lớn hơn. Tiêu đề to hơn nội dung để đọc trước tiên.",
+   "Chọn màu, in đậm. Đậm và đổi màu là đủ, không cần thêm kiểu khác."
+  ]
+ },
+ "5.07": {
+  "select": [
+   "Đặt con trỏ ở đầu đoạn. Nháy chuột ngay trước chữ đầu tiên của đoạn.",
+   "Giữ nút trái, kéo đến cuối đoạn. Kéo tới đâu, chữ đổi màu nền tới đó.",
+   "Đoạn được bôi đen. Giờ mọi lệnh chỉ tác động lên đoạn này."
+  ],
+  "chorus": [
+   "Bôi đen điệp khúc. Chọn từ chữ đầu tới chữ cuối của điệp khúc.",
+   "Nhấn con trôn xê. Máy ghi nhớ tạm, đoạn gốc vẫn nằm nguyên.",
+   "Đặt con trỏ chỗ mới, nhấn con trôn vê. Dán bao nhiêu lần cũng được."
+  ],
+  "image": [
+   "Đặt con trỏ nơi cần chèn. Ảnh sẽ hiện đúng chỗ con trỏ.",
+   "In xớt, chọn pích chơ. pích chơ mở ra cửa sổ chọn ảnh trong máy.",
+   "Chọn ảnh, chỉnh kích thước. Kéo ở góc thì ảnh to nhỏ mà không méo."
+  ]
+ },
+ "5.08": {
+  "tools": [
+   "Bút vẽ.",
+   "Tô màu.",
+   "Hình có sẵn. Hình tròn, vuông, ngôi sao, trái tim kéo ra là xong.",
+   "Chèn chữ.",
+   "Cục tẩy. Lau tới đâu, màu nền hiện ra tới đó.",
+   "Bảng màu. Nháy vào ô màu trước khi vẽ."
+  ],
+  "card": [
+   "Vẽ khung bằng hình có sẵn. Giữ síp khi kéo thì được hình vuông, hình tròn thật đều.",
+   "Tô màu nền. Vùng phải kín, hở một chỗ là màu tràn ra ngoài.",
+   "Chèn lời chúc.",
+   "Lưu tệp bằng con trôn ét. Đặt tên Thiệp tặng mẹ để dễ tìm."
+  ],
+  "fix": [
+   "Cục tẩy. Lau tới đâu, nét vẽ mất tới đó.",
+   "Con trôn dét. Mỗi lần nhấn là lùi lại một việc vừa làm."
+  ]
+ },
+ "5.09": {
+  "process": [
+   "Lên ý tưởng. Viết một câu: em muốn người xem làm gì?",
+   "Vẽ hình chính.",
+   "Tô màu, trang trí, chèn chữ. Chữ to, đậm, khác hẳn màu nền.",
+   "Lưu và chia sẻ. Lưu bản để sửa và một bản ảnh để gửi."
+  ],
+  "draw": [
+   "Hình có sẵn.",
+   "Bút vẽ. Vẽ thân cây, cành cây theo ý mình.",
+   "Tô màu.",
+   "Chèn chữ."
+  ],
+  "save": [
+   "Nhấn con trôn ét. Lưu nhiều lần trong lúc vẽ, đừng đợi tới cuối.",
+   "Chọn đúng thư mục, đặt tên rõ ràng.",
+   "Chia sẻ với cả lớp."
+  ]
+ },
+ "5.10": {
+  "life": [
+   "Lấy kem đánh răng ra bàn chải. Chưa có kem thì chải cũng không sạch.",
+   "Chải răng. Chải đủ hai phút, cả mặt trong.",
+   "Súc miệng bằng nước sạch. Súc miệng trước khi chải là làm ngược."
+  ],
+  "prog": [
+   "Bấm lá cờ là các khối bên dưới bắt đầu chạy.",
+   "Đi tới 100 bước theo hướng đang quay mặt.",
+   "Bong bóng hiện đủ số giây rồi tự tắt.",
+   "Đi tới 60 bước theo hướng đang quay mặt.",
+   "Khối đang chạy sáng lên. Nháy lá cờ để chạy lại."
+  ]
+ },
+ "5.11": {
+  "life": [
+   "Vươn thở 8 lần. Biết trước số lần: đủ 8 thì dừng.",
+   "Kim đồng hồ quay mãi.",
+   "Hát điệp khúc 2 lần. Cùng một đoạn, hát hai lần."
+  ],
+  "long": [
+   "Bấm lá cờ là các khối bên dưới bắt đầu chạy.",
+   "Đi tới 30 bước theo hướng đang quay mặt.",
+   "Lại đi thêm 30 bước nữa.",
+   "Lại đi thêm 30 bước nữa.",
+   "Lại đi thêm 30 bước nữa.",
+   "Khối đang chạy sáng lên. Nháy lá cờ để chạy lại."
+  ],
+  "repeat": [
+   "Bấm lá cờ là các khối bên dưới bắt đầu chạy.",
+   "Làm lại các khối bên trong 4 lần.",
+   "Đi tới 30 bước theo hướng đang quay mặt.",
+   "Bong bóng lời nói hiện trên đầu nhân vật.",
+   "Khối đang chạy sáng lên. Nháy lá cờ để chạy lại."
+  ]
+ },
+ "5.12": {
+  "walk": [
+   "Bấm lá cờ là các khối bên dưới bắt đầu chạy.",
+   "Làm lại các khối bên trong mãi mãi.",
+   "Đi tới 10 bước theo hướng đang quay mặt.",
+   "Đổi hình để trông như đang bước đi.",
+   "Dừng một chút cho mắt kịp nhìn.",
+   "Tới mép sân khấu thì quay đầu.",
+   "Khối liên tục chạy mãi, ở đây mô hình dừng sau vài giây."
+  ],
+  "fish": [
+   "Bấm lá cờ là các khối bên dưới bắt đầu chạy.",
+   "Làm lại các khối bên trong 5 lần.",
+   "Đi tới 40 bước theo hướng đang quay mặt.",
+   "Tới mép sân khấu thì quay đầu.",
+   "Bong bóng lời nói hiện trên đầu nhân vật.",
+   "Khối đang chạy sáng lên. Nháy lá cờ để chạy lại."
+  ]
+ },
+ "5.13": {
+  "prog": [
+   "Bấm lá cờ là các khối bên dưới bắt đầu chạy.",
+   "Đi tới 100 bước theo hướng đang quay mặt.",
+   "Đúng thì mới chạy các khối nằm bên trong.",
+   "Bong bóng lời nói hiện trên đầu nhân vật.",
+   "Phần này chạy khi điều kiện ở trên sai.",
+   "Bong bóng lời nói hiện trên đầu nhân vật.",
+   "Khối đang chạy sáng lên. Nháy lá cờ để chạy lại."
+  ]
+ },
+ "5.14": {
+  "answer": [
+   "Bấm lá cờ là các khối bên dưới bắt đầu chạy.",
+   "Chương trình chờ người dùng gõ câu trả lời.",
+   "Tính xong khối phép toán rồi mới nói ra.",
+   "Khối đang chạy sáng lên. Nháy lá cờ để chạy lại."
+  ],
+  "make": [
+   "Nhóm Các biến số. Nhóm này có màu cam đậm.",
+   "Nháy Tạo một biến, gõ tên: điểm. Đặt tên theo thứ nó giữ: điểm, tuổi, tên.",
+   "Có thêm lệnh đặt, thay đổi. Hộp mới có số 0 bên trong."
+  ],
+  "score": [
+   "Bấm lá cờ là các khối bên dưới bắt đầu chạy.",
+   "Ghi giá trị mới vào biến, giá trị cũ mất đi.",
+   "Mỗi lần nháy vào nhân vật thì chạy một lượt.",
+   "Cộng thêm 1 vào giá trị đang có.",
+   "Khối đang chạy sáng lên. Nháy lá cờ để chạy lại."
+  ]
+ },
+ "5.15": {
+  "ops": [
+   "Cộng. Đặt biến hoặc số vào hai ô tròn hai bên.",
+   "Trừ. Số bên trái trừ số bên phải.",
+   "Nhân. Dấu sao trong máy là dấu nhân trong vở.",
+   "Chia. Dấu gạch chéo là dấu chia.",
+   "So sánh. Kết quả chỉ là đúng hoặc sai."
+  ],
+  "prog": [
+   "Bấm lá cờ là các khối bên dưới bắt đầu chạy.",
+   "Chương trình chờ người dùng gõ câu trả lời.",
+   "Ghi giá trị mới vào biến, giá trị cũ mất đi.",
+   "Tính xong khối phép toán rồi mới nói ra.",
+   "Khối đang chạy sáng lên. Nháy lá cờ để chạy lại."
+  ],
+  "area": [
+   "Bên trong: Dài nhân Rộng.",
+   "Bên ngoài: chia 2. Lấy kết quả chia 2, ra diện tích tam giác vuông."
+  ]
+ },
+ "5.16": {
+  "script": [
+   "Nhân vật: Mèo, Bóng. Mèo chạy dưới đất, bóng rơi từ trên cao.",
+   "Bối cảnh: sân chơi. Chọn phông nền có nhiều trời để thấy bóng rơi.",
+   "Mèo theo phím mũi tên.",
+   "Biến điểm: chạm bóng cộng 1. Biến điểm bắt đầu bằng 0."
+  ],
+  "process": [
+   "Viết kịch bản. Viết hai, ba câu: ai, ở đâu, làm gì, thắng thế nào.",
+   "Chọn nhân vật, phông nền, tạo biến. Mèo, bóng, sân chơi và biến điểm.",
+   "Viết lệnh cho từng nhân vật. Bóng có lệnh của bóng, mèo có lệnh của mèo.",
+   "Chạy thử, sửa lỗi. Mỗi lần chỉ sửa một chỗ rồi chạy lại."
+  ],
+  "ball": [
+   "Bấm lá cờ là các khối bên dưới bắt đầu chạy.",
+   "Làm lại các khối bên trong mãi mãi.",
+   "Số âm nên rơi xuống dưới.",
+   "Đúng thì mới chạy các khối nằm bên trong.",
+   "Cộng thêm 1 vào giá trị đang có.",
+   "Nhảy lên mép trên ở một chỗ ngẫu nhiên.",
+   "Khối liên tục chạy mãi, ở đây mô hình dừng sau vài giây."
+  ],
+  "cat": [
+   "Chỉ chạy khi em nhấn đúng phím này.",
+   "Số dương nên đi sang phải.",
+   "Chỉ chạy khi em nhấn đúng phím này.",
+   "Số âm nên đi sang trái.",
+   "Khối đang chạy sáng lên. Nháy lá cờ để chạy lại."
+  ]
+ }
+}

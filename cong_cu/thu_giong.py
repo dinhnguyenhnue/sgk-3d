@@ -13,7 +13,7 @@ import audio as A
 from chuyen_kich_ban import CHU, G, kich_ban, moc
 
 LOC = ("silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,"
-       "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08,areverse,loudnorm=I=-16:TP=-1.5:LRA=11")
+       "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08,areverse,loudnorm=I=-16:TP=-1.5:LRA=11,adelay=400:all=1,apad=pad_dur=0.8")  # khoảng lặng hai đầu như ghep_giong.py
 
 if __name__ == "__main__":
     chon = sys.argv[1:]
@@ -26,13 +26,13 @@ if __name__ == "__main__":
         subprocess.check_call([str(A.VIENEU_PY), str(A.VOICES / "vieneu_synth.py"), str(jobs)], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         for (ma, cid, c), w in zip(viec, tho):
             ra = G / f"tieng/{ma}-{cid}.mp3"
-            subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", w, "-af", LOC, "-ar", "24000", "-ac", "1", "-b:a", "40k", str(ra)])
+            subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", w, "-af", LOC, "-ar", "32000", "-ac", "1", "-b:a", "64k", str(ra)])
             nghe = A.transcribe(ra)
-            dai = round(A.probe(ra), 2)
-            c["a"] = [0, dai, ra.stem]
+            dai = round(A.probe(ra) - 1.2, 2)
+            c["a"] = [0.4, dai, ra.stem]
             canh = next((s for s in KB[ma]["scenes"] if s["id"] == cid), {})
             at = c.get("at") or [i.get("at") for i in canh.get("items", [])]
             if at:
-                c["tm"] = moc(at, {"words": A.align(c["doc"], nghe, 0)}, [0, dai])
+                c["tm"] = moc(at, {"words": A.align(c["doc"], nghe, 0)}, [0.4, dai])
             print(f"{ma} {cid}: {dai} giây, mốc {c.get('tm')}\n   viết: {c['doc']}\n   nghe: {' '.join(x['w'] for x in nghe)}")
     (G / "cong_cu/chu_man_hinh.json").write_text(json.dumps(CHU, ensure_ascii=False, indent=1), encoding="utf8", newline="\n")

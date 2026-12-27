@@ -551,7 +551,7 @@
    ],
    "doc": "Một quả bóng rơi từ trên cao, chú mèo chạy qua chạy lại để đón. Trò chơi ấy được làm ra như thế nào? Việc đầu tiên phải làm là gì?",
    "a": [
-    0,
+    0.4,
     7.14,
     "5.16-mo_dau"
    ]
@@ -1220,7 +1220,7 @@
    ],
    "doc": "Cả nhà cùng ghi chi tiêu vào một bảng tính. Người gõ ba trăm bằng chữ, người gõ nhầm số âm, thế là tổng tiền sai. Bảng tính có tự chặn giúp được không?",
    "a": [
-    0,
+    0.4,
     7.99,
     "9.09a-mo_dau"
    ]

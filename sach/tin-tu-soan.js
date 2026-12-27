@@ -80,7 +80,7 @@ Object.assign(window.TIN,{
  [['Vì sao nên lưu thành tệp mới sau khi sửa?',['Để còn giữ ảnh gốc','Để ảnh nặng hơn','Vì phần mềm bắt buộc'],0,'Giữ ảnh gốc để sửa lại từ đầu khi cần.'],['Việc nào không nên làm?',['Tăng sáng ảnh tối','Ghép ảnh bạn để chế giễu','Cắt bớt viền thừa'],1,'Chỉnh ảnh người khác để chế giễu là sai.']],
  ['Chỉnh sáng, cắt, thêm chữ, hiệu ứng','Luôn *giữ ảnh gốc*','Không dùng ảnh ghép để đánh lừa']),
 '8.09b':B('Thay đổi khung hình, kích thước ảnh',['Cắt, xoay, đổi kích thước ảnh đúng cách','Giữ đúng tỉ lệ khi đổi kích thước'],
- ['Kéo ảnh cho to ra, *mặt bạn bị bẹp*?','Em kéo một cạnh cho ảnh vừa khung. Ảnh vừa thật, nhưng mặt ai cũng dài ngoằng. Sai ở đâu?',[['image','Ảnh gốc'],['op:↔','Kéo một cạnh'],['people','Mặt bị méo']]],
+ ['Kéo ảnh cho to ra, *mặt bạn bị bẹp*?','Em kéo một cạnh cho ảnh vừa khung. Ảnh vừa thật, nhưng mặt ai cũng bè ra. Sai ở đâu?',[['image','Ảnh gốc'],['op:↔','Kéo một cạnh'],['people','Mặt bị méo']]],
  [['c','Ba thao tác *hay dùng*','Chọn đúng thao tác cho đúng lỗi.',[['op:✂','Cắt: bỏ phần thừa'],['loop','Xoay: sửa ảnh nghiêng'],['op:↔','Đổi cỡ: to hơn, nhỏ hơn']]],
   ['s','Kéo cạnh hay *kéo góc*?','Khóa tỉ lệ rồi đổi cỡ, chiều rộng và chiều cao luôn đổi cùng nhau.',[['cross','Kéo một cạnh','Ảnh méo, người bẹp hoặc dài'],['check','Kéo góc, giữ tỉ lệ','Ảnh to nhỏ mà không méo']]],
   ['s','Cắt khác *thu nhỏ*','Cắt làm mất bớt nội dung. Thu nhỏ giữ nguyên nội dung nhưng ít điểm ảnh hơn.',[['op:✂','Cắt','Bỏ hẳn phần bên ngoài khung'],['image','Thu nhỏ','Còn đủ cảnh, tệp nhẹ hơn']]],

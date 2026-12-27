@@ -21,8 +21,8 @@ const canh=(o,ch)=>{const P=o.phan,sua={};let le=0,A;
   const s=TD.trang({...o,than:(o.doan?'{doan}':'')+P.map(([,t,l],i)=>`<section class="cb mo" id="cb${i}"><h2><button class="sc" data-nut="${i}" aria-label="Chạy mô hình phần ${i+1}">${i+1}</button><span>${t}</span></h2>${l.replace('{ma}',`<div class="banchay" data-bc="${i}"></div>`)}</section>`).join('')+(o.sau||'')},ch);
   const V=P.map(([kh,t],i)=>{const[ma,q1]=kh.split('/'),q=q1-1,c=TIN[ma].b[q],Th=window.TIN_THE?.[ma]?.c?.[q]||{},g=parseInt(ma);
     const dung=()=>A.dung(i+(sua[i]?'*'+sua[i].lan:''),kit=>{const B=CB(s,kit,{ma,g:g+q,q,cau:Th.s,L:Th.l||[],nhay:j=>s.may.nhay(j+le),tl(){}}),x=sua[i]||{...c,vt:Th.v};return[B,(B[x.k]||B.c)(x)]});
-    return{id:String(i),ten:t.replace(/<[^>]+>/g,''),so:i+1,dung,buoc(){const x=dung();le=sua[i]?0:+!!(Th.d&&(!Th.m||Th.m[0]>1.4));const L=D(x.n).map(j=>[...x.the(j).map(esc),async()=>{to(i,j);await x.buoc(j)}]);if(le)L.unshift([esc(tho(c.h)),esc(Th.d),async()=>to(i,-1)]);return L},
-      nghe:(den,het)=>{const m=Th.m||c.tm;if(sua[i]||!TIN[ma].am||!c.a||!K.coTieng())return 0;K.doc(ma,c.a,m||null,j=>den(j+le));K.hetDoc(het);return 1}}});
+    return{id:String(i),ten:t.replace(/<[^>]+>/g,''),so:i+1,dung,buoc(){const x=dung();le=sua[i]?0:+!!(Th.d&&(!(c.tb||Th.m)||(c.tb||Th.m)[0]>1.4));const L=D(x.n).map(j=>[...x.the(j).map(esc),async()=>{to(i,j);await x.buoc(j)}]);if(le)L.unshift([esc(tho(c.h)),esc(Th.d),async()=>to(i,-1)]);return L},
+      nghe:(den,het)=>{const m=c.tb||Th.m||c.tm;if(sua[i]||!TIN[ma].am||!c.a||!K.coTieng())return 0;K.doc(ma,c.a,m||null,j=>den(j+le));K.hetDoc(het);return 1}}});
   A=san(s,V);
   /* tô dòng mã đang chạy, tô mục đang xem */
   const to=(i,j)=>$('#cb'+i)?.querySelectorAll('.code:not(.ra) span').forEach((x,k)=>x.classList.toggle('hl',j>=0&&k===A.X.dong?.(j)));
