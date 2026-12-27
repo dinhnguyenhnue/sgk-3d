@@ -30,7 +30,7 @@
 7.02/4.1=Em bấm nút In trong Word.
 7.02/4.2=Nhận yêu cầu, tìm đúng máy in, xếp hàng chờ.
 7.02/4.3=Máy in chạy, giấy ra.
-7.02+bang=Nhìn đuôi đoán loại tệp#Đuôi|Loại|Mở bằng#.docx|văn bản|Word#.xlsx|bảng tính|Excel#.pptx|trình chiếu|PowerPoint#.jpg .png|hình ảnh|trình xem ảnh#.mp3 .mp4|âm thanh, phim|trình phát#.zip|tệp nén|phần mềm giải nén#.exe|chương trình|tự chạy, cẩn thận!
+7.02+bang=Nhìn đuôi đoán loại tệp#Đuôi|Loại|Mở bằng#.docx|văn bản|Word#.xlsx|bảng tính|Excel#.pptx|trình chiếu|PowerPoint#.jpg .png|hình ảnh|trình xem ảnh#.mp3 .mp4|âm thanh, phim|trình phát#.zip|tệp nén|phần mềm giải nén#.exe|chương trình|chạy trực tiếp khi mở, cẩn thận!
 7.02+thu=Mở thư mục Downloads, gọi tên loại của mười tệp chỉ bằng cách nhìn đuôi.
 7.02+nham=Đổi đuôi .txt thành .jpg thì được một bức ảnh.|Đổi tên không đổi nội dung. Máy sẽ mở nhầm phần mềm rồi báo lỗi.
 7.03/1.1=Thư mục cha, mang tên chuyến đi và năm.
@@ -81,7 +81,7 @@
 7.07/2.5=Ví dụ =5^2 ra 25.
 7.07+bang=Viết công thức cho đúng#Trong vở|Trong ô|Kết quả#5 × 3|=5*3|15#12 : 4|=12/4|3#5²|=5^2|25#(3 + 4) × 2|=(3+4)*2|14#2(3 + 4)|=2*(3+4)|14
 7.07+thu=Lập bảng tính tiền mua dụng cụ học tập: số lượng, đơn giá, thành tiền. Đổi số lượng xem tổng đổi theo.
-7.07+nham=Gõ số thẳng vào công thức cho nhanh.|Lần sau số đổi thì phải sửa từng công thức. Dùng địa chỉ ô thì chỉ sửa một chỗ.
+7.07+nham=Trong bảng tính, =3+4*2 tính từ trái sang phải ra 14.|Bảng tính ưu tiên nhân chia trước, cộng trừ sau nên =3+4*2 ra 11.
 7.08/5.1=Bạn vắng ghi chữ "vắng" thì không bị tính là 0 điểm.
 7.08/5.2=Ô ghi số 0 thì vẫn được tính.
 7.08+bang=Với điểm 8, 9, 6, 10, 7#Hàm|Cho biết|Kết quả#=SUM(B4:B8)|tổng|40#=AVERAGE(B4:B8)|trung bình|8#=MAX(B4:B8)|cao nhất|10#=MIN(B4:B8)|thấp nhất|6#=COUNT(B4:B8)|có mấy ô chứa số|5
@@ -90,18 +90,19 @@
 7.09/1.2=0,25 hiện thành 25%.
 7.09/3.1=Hàng mới chèn vào phía trên hàng đang chọn.
 7.09/3.2=Xoá cả hàng, khác với phím Delete chỉ xoá chữ trong ô.
-7.09/4.1=Kéo từ ô đầu tới ô cuối của bảng.
+7.09/4.1=Kéo từ ô đầu tới ô cuối của hàng tiêu đề.
 7.09/4.2=Nút nằm trong nhóm Alignment, thẻ Home.
+7.09/1.3=Định dạng ngày/tháng/năm theo kiểu Việt Nam.
 7.09+bang=Một số, nhiều cách hiện#Giá trị thật|Định dạng|Em nhìn thấy#0,256|phần trăm|26%#0,256|phần trăm, một số lẻ|25,6%#1250000|dấu tách nghìn|1.250.000#2,456|hai chữ số lẻ|2,46
 7.09+thu=Gõ 1 chia 3 rồi giảm số chữ số lẻ còn hai. Nhân ô đó với 3, xem máy ra 0,99 hay 1.
-7.09+nham=Ô hiện 2,46 thì máy tính bằng 2,46.|Máy vẫn dùng giá trị thật 2,456. Định dạng chỉ đổi cách nhìn.
-7.10/1.3=Kéo thẻ tên trang sang trái, sang phải.
+7.09+nham=Gộp nhiều ô có dữ liệu sẽ ghép hết chữ lại.|Merge & Center chỉ giữ dữ liệu ở ô trên cùng bên trái, các ô còn lại bị xoá.
+7.10/1.3=Kéo thẻ tên trang để di chuyển; giữ Ctrl khi kéo để sao chép.
 7.10/1.4=Xoá trang tính thì không hoàn tác được.
 7.10/5.1=Lấy một dòng tính tay để đối chiếu.
 7.10/5.2=Người khác nhìn vào hiểu ngay bảng nói gì.
 7.10+bang=Chỉnh trước khi in#Vấn đề|Cách sửa#Không có đường kẻ|Borders, All Borders#Bảng rộng bị cắt cột|chọn giấy ngang Landscape#Tràn thêm vài dòng sang trang sau|Fit Sheet on One Page#Trang sau mất tiêu đề|Print Titles
 7.10+thu=Xem trước bản in của một bảng dài, tìm cách để in vừa đúng một trang.
-7.10+nham=Màn hình có lưới thì giấy cũng có lưới.|Lưới chỉ để nhìn. Phải kẻ Borders thì in ra mới có đường.
+7.10+nham=Xoá nhầm trang tính thì nhấn Ctrl+Z để lấy lại.|Xoá trang tính không hoàn tác được bằng Ctrl+Z, cần kiểm tra kĩ trước khi xoá.
 7.11/1.2=Mỗi trang một ý, có hình đi kèm.
 7.11/3.1=Đây là ý lớn, nằm sát lề.
 7.11/3.2=Chữ nhỏ hơn và lùi vào, thuộc về ý lớn phía trên.
@@ -110,21 +111,22 @@
 7.11/5.3=Lưu từ đầu rồi vừa làm vừa nhấn Ctrl+S.
 7.11+bang=Kiểu trang có sẵn#Kiểu|Dùng khi#Title Slide|mở đầu#Title and Content|một ý kèm chữ, ảnh hoặc bảng#Two Content|so sánh hai bên#Section Header|chuyển sang phần mới#Blank|đặt ảnh kín trang
 7.11+thu=Viết dàn ý năm trang cho bài giới thiệu một cuốn sách, mỗi trang không quá ba ý.
-7.11+nham=Ghi hết lên trang chiếu để khỏi quên.|Người nghe sẽ đọc thay vì nghe em. Điều cần nhớ thì để ở phần ghi chú dưới trang.
+7.11+nham=Muốn lùi dòng thành ý nhỏ thì nhấn phím cách nhiều lần.|Nên nhấn Tab để lùi thành ý nhỏ đúng cấp và nhấn Shift+Tab để đưa ra ý lớn.
 7.12/1.1=Chỉ lấy đoạn cần, đừng lấy cả bài.
 7.12/1.3=Chữ dán vào mang theo kiểu cũ, có thể chọn giữ hoặc bỏ.
 7.12/1.4=Một câu dài thành một cụm từ.
 7.12/2.3=Nhiều hơn thì tách thành hai trang.
 7.12/3.3=Để ảnh cách mép và cách chữ một khoảng trống.
+7.12/4.1=Nháy nút phải vào ảnh rồi chọn Send to Back để đưa ảnh xuống dưới.
 7.12+bang=Vừa mắt người ngồi cuối lớp#Phần|Nên#Tiêu đề|cỡ 40 đến 50#Nội dung|từ 24, không dưới 18#Số dòng|5 đến 7#Số phông|một hoặc hai#Màu|chữ và nền khác hẳn độ sáng
 7.12+thu=Lấy một trang chiếu nhiều chữ, bỏ bớt cho còn năm dòng mà không mất ý.
 7.12+nham=Kéo cạnh ảnh cho vừa khung.|Kéo cạnh làm ảnh bẹt đi. Kéo góc thì giữ đúng tỉ lệ.
-7.13/2.2=Appear hiện ngay, Fade mờ dần, Fly In bay vào.
+7.13/2.2=Appear hiện ngay, Fade hiện dần, Fly In bay vào.
 7.13/3.2=Fade hoặc Push là đủ dùng cho báo cáo.
 7.13/5.2=Đọc to từng trang, chỗ nào vấp thì sửa.
 7.13+bang=Hiệu ứng bắt đầu khi nào?#Chọn ở mục Start|Hiệu ứng chạy#On Click|khi em nháy chuột#With Previous|cùng lúc với cái trước#After Previous|ngay sau cái trước
 7.13+thu=Cho ba ý hiện lần lượt khi nháy chuột, tập nói sao cho nháy đúng lúc nói tới ý đó.
-7.13+nham=Càng nhiều hiệu ứng càng chuyên nghiệp.|Người xem nhớ chữ bay, quên nội dung. Một kiểu dùng cho cả bài là đủ.
+7.13+nham=Chọn hiệu ứng ở Transitions là cả bài tự động có hiệu ứng đó.|Transitions chỉ áp dụng cho trang đang chọn. Muốn dùng cho cả bài phải nháy Apply To All.
 7.14/3.1=Bắt đầu từ vị trí số 1.
 7.14/3.2=Đúng rồi thì không cần xem các phần tử còn lại.
 7.14/3.3=Tăng vị trí lên 1 rồi so sánh tiếp.

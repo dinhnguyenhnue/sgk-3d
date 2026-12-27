@@ -8,7 +8,7 @@
 4.01/2.2=PowerPoint là một phần mềm như vậy.
 4.01/2.3=Có từ điển thì điện thoại của bố dịch được bài hát.
 4.01+thu=Kể ba phần cứng và ba phần mềm có trong điện thoại của bố mẹ.
-4.01+nham=Bộ phận nằm trong thân máy là phần mềm.|Không nhìn thấy vì có vỏ che, nhưng chạm được thì vẫn là phần cứng.
+4.01+nham=Hình ảnh và chữ hiện trên màn hình là phần cứng.|Màn hình là phần cứng, còn hình ảnh và chữ là kết quả của phần mềm.
 4.02/4.1=Hai ngón trỏ chạm gờ nổi ở phím F và J.
 4.02/5.2=Không phải cúi đầu hay ngửa cổ.
 4.02/5.3=Phím chỉ cần chạm nhẹ là nhận.
@@ -38,6 +38,7 @@
 4.05/3.2=Biểu tượng mờ đi: máy đang chờ em dán.
 4.05/3.3=Mở đúng nơi đến rồi mới dán.
 4.05/5.2=Tệp vẫn còn trong máy nhưng em không nhớ ở đâu.
+4.05/5.3=Xoá nhầm có thể làm mất bài của bạn. Mở Recycle Bin để khôi phục.
 4.05+thu=Tạo thư mục Bài vẽ, chép hai bức tranh vào đó rồi đổi tên từng tệp.
 4.05+nham=Ctrl+C là đã chép xong.|Ctrl+C mới chỉ nhớ tạm. Phải nhấn Ctrl+V ở nơi đến thì bản sao mới hiện ra.
 4.06/4.2=Vẽ hình, viết lệnh, chạy thử, sửa lỗi nhiều tháng liền.
@@ -128,6 +129,7 @@
 4.15/2.1=Nút hình đầu mèo có dấu cộng.
 4.15/3.2=Gõ tên cảnh vào ô tìm kiếm cho nhanh.
 4.15/3.3=Nhân vật vẫn đứng đó, chỉ cảnh phía sau đổi.
+4.15/2.2=Tìm và chọn chú chó trong thư viện.
 4.15+thu=Viết kịch bản bốn câu cho chuyện Rùa và Thỏ: ai, ở đâu, làm gì, kết thúc ra sao.
 4.15+nham=Ghép lệnh luôn cho nhanh, kịch bản tính sau.|Có kịch bản trước thì biết cần khối nào, ghép ít phải sửa.
 4.16/1.1=Chọn bướm trong thư viện, thu nhỏ bằng nửa chó.

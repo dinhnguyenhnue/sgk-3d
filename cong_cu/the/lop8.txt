@@ -8,7 +8,7 @@
 8.02/4.2=Xem ngày đăng, tin cũ có thể đã hết đúng.
 8.02/4.3=Tìm xem có ít nhất hai nguồn khác nói giống vậy không.
 8.02/4.4=Để báo tin, để bán hàng, hay để câu lượt xem?
-8.02+bang=Chấm điểm một bài viết#Câu hỏi|Đáng tin|Phải ngờ#Ai viết?|có tên, có cơ quan|nick lạ, giấu tên#Khi nào?|ghi rõ ngày|không có ngày#Bằng chứng?|số liệu, dẫn nguồn|"nghe nói", "ai cũng biết"#Giọng văn?|bình tĩnh|giật gân, giục chia sẻ
+8.02+bang=Chấm điểm một bài viết#Câu hỏi|Đáng tin|Phải ngờ#Ai viết?|có tên, có cơ quan|nick lạ, giấu tên#Khi nào?|ghi rõ ngày|không có ngày#Bằng chứng?|số liệu, dẫn nguồn|"nghe nói", "ai cũng biết"#Mục đích?|báo tin khách quan|bán hàng, câu lượt xem
 8.02+thu=Chọn một tin đang lan trên mạng, trả lời đủ bốn câu hỏi rồi quyết định có chia sẻ hay không.
 8.02+nham=Nhiều người chia sẻ thì chắc là đúng.|Tin giả thường lan nhanh hơn tin thật vì gây sốc. Số lượt chia sẻ không phải bằng chứng.
 8.03/1.1=Viết thành một câu hỏi: năng lượng nào thay được than ở Việt Nam?
@@ -18,6 +18,7 @@
 8.03/2.4=Chọn "Trong năm qua" để bỏ tin cũ.
 8.03/5.1=Một tệp chung, ai sửa mọi người đều thấy.
 8.03/5.2=Bình luận ngay cạnh chỗ cần sửa.
+8.03/2.3=Thêm site:gov.vn để tìm trong trang chính phủ.
 8.03+bang=Bảng so sánh của nhóm Minh#Nguồn điện|Điểm mạnh|Điểm yếu#Mặt trời|không khói, lắp trên mái nhà được|đêm và ngày mưa không có điện#Gió|không khói, chạy cả đêm|cần nơi nhiều gió, vốn lớn#Nước|ổn định, giá rẻ|chặn sông, ảnh hưởng rừng và cá
 8.03+thu=Tìm xem tỉnh em có nhà máy điện nào không, chạy bằng gì. Ghi lại hai nguồn em đã đọc.
 8.03+nham=Chép nguyên đoạn rồi ghi nguồn là được.|Ghi nguồn chưa đủ. Phải hiểu rồi viết lại bằng lời của mình, đoạn nào giữ nguyên văn thì đặt trong ngoặc kép.
@@ -52,7 +53,7 @@
 8.08+bang=Các kiểu Wrap Text#Kiểu|Ảnh và chữ#In Line with Text|ảnh như một chữ cái thật to#Square, Tight|chữ chảy quanh ảnh#Behind Text|ảnh làm nền, nằm dưới chữ#In Front of Text|ảnh đè lên chữ
 8.08+thu=Làm tờ rơi giới thiệu câu lạc bộ: một danh sách đầu dòng, một danh sách đánh số, một ảnh có chữ bao quanh.
 8.08+nham=Gõ tay số 1, 2, 3 ở đầu dòng.|Thêm một bước vào giữa là phải sửa hết. Dùng Numbering thì số tự nhảy.
-8.08b/1.1=Cứu ảnh tối, ảnh cháy sáng, ảnh nhạt màu.
+8.08b/1.1=Cứu ảnh tối, ảnh quá sáng, ảnh nhạt màu.
 8.08b/1.2=Bỏ phần thừa, sửa ảnh nghiêng, làm nhẹ tệp.
 8.08b/1.3=Tên sự kiện, ngày tháng, lời chúc.
 8.08b/1.4=Đen trắng, mờ nền, viền khung.
@@ -72,7 +73,7 @@
 8.09/4.2=Bottom of Page là ở chân trang.
 8.09/5.1=Phần nội dung mờ đi là đã vào đúng chỗ.
 8.09/5.2=Cỡ nhỏ hơn chữ trong bài để không lấn át.
-8.09+bang=Đánh số trang như thế nào?#Muốn|Chọn#Trang bìa không có số|Different First Page#Trang chẵn, lẻ khác nhau|Different Odd & Even#Bắt đầu từ số khác 1|Format Page Numbers, Start at#Ghi "Trang 3 trên 12"|mẫu Page X of Y
+8.09+bang=Đánh số trang như thế nào?#Muốn|Chọn#Trang bìa không có số|Different First Page#Trang chẵn, lẻ khác nhau|Different Odd & Even Pages#Bắt đầu từ số khác 1|Format Page Numbers, Start at#Ghi "Trang 3 trên 12"|mẫu Page X of Y, sửa lại chữ
 8.09+thu=Thêm đầu trang và số trang cho một bài cũ, để trang bìa không có số.
 8.09+nham=Gõ số trang bằng tay ở cuối mỗi trang.|Thêm vài dòng là số trôi đi hết. Page Number tự đánh lại cho em.
 8.09b/1.1=Mất hẳn phần nằm ngoài khung.
@@ -91,9 +92,10 @@
 8.10/5.1=Lùi về cuối lớp vẫn đọc trôi chảy.
 8.10/5.2=Tiêu đề các trang cùng chỗ, cùng cỡ, cùng màu.
 8.10/5.3=Đếm được không quá ba màu, hai phông.
+8.10/4.3=Đánh dấu Footer, gõ nội dung chân trang, rồi nháy Apply to All.
 8.10+bang=Cặp màu dễ đọc#Nền|Chữ|Đọc từ xa#Xanh đậm|Trắng|rất rõ#Trắng|Xanh đậm|rất rõ#Vàng nhạt|Đen|rõ#Đỏ|Xanh lá|chói mắt, tránh dùng#Xám|Trắng|mờ, tránh dùng
 8.10+thu=Lấy một trang chiếu có đoạn văn dài, viết lại thành bốn dòng, mỗi dòng dưới tám từ.
-8.10+nham=Chữ nhỏ thì vẫn còn người nói đọc giúp.|Người nghe đọc nhanh hơn em nói. Họ đọc xong là thôi nghe.
+8.10+nham=Chữ nhỏ thì vẫn còn người nói đọc giúp.|Người ngồi xa không đọc được thì trang chiếu thành vô ích. Chữ phải đủ to để cuối lớp vẫn thấy.
 8.10b/1.1=Nét dày nổi hơn nét mảnh.
 8.10b/1.2=Ảnh sáng thì chữ đậm màu, ảnh tối thì chữ trắng.
 8.10b/1.3=Một dải đen mờ phía sau, vẫn thấy ảnh bên dưới.
@@ -109,7 +111,8 @@
 8.11/5.1=Trang mở đầu có hai khung: tên bài và tên người trình bày.
 8.11/5.2=Kiểu dùng nhiều nhất: tiêu đề phía trên, ý bên dưới.
 8.11/5.3=Hai cột ngang nhau, một bên chữ, một bên ảnh.
-8.11+bang=Ba từ hay lẫn#Từ|Quyết định điều gì#Theme|màu, phông, nền của cả bài#Variants|đổi bộ màu trong cùng một Theme#Layout|chỗ đặt các khung trên một trang#Template|tệp mẫu để bắt đầu bài mới
+8.11/2.2=Không phải chỉnh lại màu và phông cho từng trang.
+8.11+bang=Bốn từ hay lẫn#Từ|Quyết định điều gì#Theme|màu, phông, nền của cả bài#Variants|đổi bộ màu trong cùng một Theme#Layout|chỗ đặt các khung trên một trang#Template|tệp mẫu để bắt đầu bài mới
 8.11+thu=Áp ba Theme khác nhau cho cùng một bài, nhờ bạn chọn bài dễ đọc nhất và nói vì sao.
 8.11+nham=Dùng bản mẫu thì bài nào cũng giống nhau.|Bản mẫu lo phần hình thức. Nội dung và ảnh của em mới làm bài khác biệt.
 8.11b/1.1=Chốt khung hình trước, mọi thứ khác tính theo khung này.
@@ -144,7 +147,7 @@
 8.14+bang=Chọn kiểu lặp#Tình huống|Khối lệnh#Phát 5 tờ đề|lặp lại 5 lần#Đi tới khi chạm tường|lặp lại cho đến khi chạm tường#Mây trôi mãi|liên tục#Hỏi lại tới khi đúng mật khẩu|lặp lại cho đến khi đúng
 8.14+thu=Viết chương trình hỏi "5 + 3 bằng mấy?" cho tới khi trả lời đúng thì khen.
 8.14+nham=Điều kiện trong "lặp cho đến khi" là lúc còn lặp.|Ngược lại: điều kiện đúng thì dừng. "Cho đến khi hết táo" nghĩa là còn táo thì còn lặp.
-8.15/1.1=Thiếu dấu ngoặc, viết sai tên lệnh: máy dừng và chỉ ra dòng.
+8.15/1.1=Quên đóng ngoặc, viết sai tên lệnh: máy dừng và chỉ ra dòng.
 8.15/4.1=Nhập đúng bộ số đã gây ra lỗi.
 8.15/4.2=In thử giá trị ở giữa để biết sai từ đoạn nào.
 8.15/4.3=Ghi lại đã đổi gì để quay về được.
@@ -159,10 +162,12 @@
 8.16/3.1=Gõ nhanh, tìm nhanh, tự cài được phần mềm.
 8.16/3.2=Chia việc lớn thành việc nhỏ, thử, sửa.
 8.16/3.4=Giữ bí mật của khách hàng, không dùng bản lậu.
+8.16/2.3=Tìm xu hướng từ số liệu lớn để giúp ra quyết định.
+8.16/3.3=Chủ động học công nghệ mới vì kiến thức luôn thay đổi.
 8.16+bang=Tin học trong nghề khác#Nghề|Dùng tin học để#Bác sĩ|xem phim chụp, hồ sơ bệnh án#Nông dân|đo độ ẩm đất, tưới tự động#Tài xế|bản đồ, nhận chuyến#Kiến trúc sư|dựng nhà ba chiều trước khi xây
 8.16+thu=Phỏng vấn một người lớn: công việc của cô chú dùng máy tính vào việc gì, nếu mất máy một ngày thì sao?
 8.16+nham=Không giỏi toán thì không theo được nghề tin học.|Có nghề cần toán, có nghề cần óc thẩm mĩ, có nghề cần kiên nhẫn và biết lắng nghe.
-8.09b/2.1=Chiều rộng đổi mà chiều cao đứng yên.
+8.09b/2.1=Chỉ đổi một chiều, chiều kia đứng yên.
 8.09b/2.2=Khoá tỉ lệ thì rộng và cao luôn đổi cùng nhau.
 8.03/2.1=Ngoặc kép giữ nguyên cả cụm từ.
 8.09/3.3=Gõ xong, nháy Close để về phần thân trang.

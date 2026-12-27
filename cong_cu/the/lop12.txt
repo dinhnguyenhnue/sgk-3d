@@ -18,7 +18,7 @@
 12.04+thu=Mở cửa sổ lệnh, gõ ping google.com. Bốn dòng trả về cho em biết những gì?
 12.04+nham=TCP và UDP cái nào cũng gửi lại gói mất.|UDP gửi rồi quên, đổi lại rất nhanh. Gọi video, chơi trò chơi dùng UDP; tải tệp, xem web dùng TCP.
 12.05/1.3=Bảng Network and Sharing, mục File and printer sharing.
-12.05/3.1=Cắm USB vào máy in, luôn bật khi có người cần in.
+12.05/3.1=Nối máy tính với máy in qua USB, luôn bật máy tính này khi có người cần in.
 12.05/3.2=Nhận lệnh in từ mọi máy, xếp hàng từng lệnh.
 12.05/3.3=Chọn tên máy in trong danh sách, in như máy in của mình.
 12.05+bang=Không vào được thư mục chia sẻ?#Kiểm tra|Cách sửa#Hai máy có cùng mạng?|nối chung một Wi-Fi hoặc switch#Mạng đang để Public?|đổi sang Private#Đã bật chia sẻ chưa?|bật Network discovery, File sharing#Bị hỏi mật khẩu?|cấp quyền cho đúng tài khoản#Vẫn không thấy tên máy|gõ thẳng \\\\địa chỉ IP
@@ -40,6 +40,7 @@
 12.09+thu=Làm thời khoá biểu có ô "Chào cờ" gộp hai cột, ô "Buổi sáng" gộp năm hàng.
 12.09+nham=colspan gộp cột nên các ô cùng cột nhập lại.|colspan="2" làm một ô trải ngang qua hai cột trong cùng một hàng. Gộp dọc thì dùng rowspan.
 12.10/4.1=Ví dụ <h2 id="ket">Kết quả</h2>.
+12.10/4.2=Tạo liên kết với href bắt đầu bằng dấu #.
 12.10+bang=Đường dẫn tương đối#Từ trang/bai1.html|Viết#tới bai2.html cùng thư mục|bai2.html#tới anh/a.jpg nằm trong thư mục con|anh/a.jpg#tới index.html ở thư mục cha|../index.html#mở ở thẻ mới|target="_blank"#mở ứng dụng gửi thư|href="mailto:lop12a@truong.vn"
 12.10+thu=Làm trang dài có mục lục ở đầu, nháy vào mục nào thì nhảy tới mục đó.
 12.10+nham=Viết href="www.google.com" là mở được Google.|Thiếu https:// thì trình duyệt tưởng đó là tên tệp trong thư mục của em.
@@ -85,11 +86,15 @@
 12.19/2.1=Biết từng linh kiện làm gì, hỏng thì có biểu hiện gì.
 12.19/2.3=Giải thích lỗi bằng lời người không chuyên hiểu được.
 12.19/3.1=Trung cấp, cao đẳng nghề, học nhiều giờ thực hành.
+12.19/2.2=Khoanh vùng nguyên nhân rồi chọn cách sửa phù hợp.
+12.19/3.2=Đào tạo sâu về cấu tạo, thiết kế và bảo trì linh kiện.
+12.19/3.3=Quản trị và kĩ thuật mạng, học ở cao đẳng hoặc đại học.
 12.19+bang=Bắt bệnh máy tính#Biểu hiện|Kiểm tra trước#Không lên nguồn|ổ cắm, dây nguồn, công tắc sau máy#Quạt chạy, màn hình đen|cáp màn hình, thanh RAM#Chạy chậm dần|ổ đầy, phần mềm chạy nền, mã độc#Tự tắt khi đang dùng|quá nóng, bụi bám quạt#Không vào mạng|đèn cổng mạng, mật khẩu Wi-Fi
 12.19+thu=Lập phiếu bảo trì phòng máy trường em: mỗi tháng làm gì, mỗi học kì làm gì?
 12.19+nham=Máy hỏng là phải thay linh kiện.|Phần lớn lỗi nằm ở dây lỏng, bụi bẩn và phần mềm. Kiểm tra thứ rẻ nhất trước.
 12.20/2.2=Lừa đảo lấy mật khẩu, làm nghẽn máy chủ, cài mã tống tiền.
-12.20+bang=Ba nhánh nghề#Nhánh|Mỗi ngày làm gì|Chứng chỉ hay gặp#Quản trị mạng|cấu hình router, switch, theo dõi băng thông|CCNA, CompTIA Network+#Bảo mật|dò lỗ hổng, xử lí sự cố|Security+, CEH#Quản trị hệ thống|cập nhật máy chủ, sao lưu, cấp tài khoản|MCSA, Linux LPIC
+12.20/2.3=Theo dõi cảnh báo từ hệ thống phát hiện xâm nhập IDS.
+12.20+bang=Ba nhánh nghề#Nhánh|Mỗi ngày làm gì|Chứng chỉ hay gặp#Quản trị mạng|cấu hình router, switch, theo dõi băng thông|CCNA, CompTIA Network+#Bảo mật|dò lỗ hổng, xử lí sự cố|Security+, CEH#Quản trị hệ thống|cập nhật máy chủ, sao lưu, cấp tài khoản|CompTIA Server+, Linux LPIC
 12.20+thu=Đóng vai quản trị mạng: phòng máy mất mạng lúc 7 giờ sáng, viết năm bước em kiểm tra.
 12.20+nham=Có tường lửa là không ai vào được.|Phần lớn vụ xâm nhập bắt đầu từ một người bấm vào liên kết lạ. Con người là lớp phòng thủ quan trọng.
 12.21/1.3=Chuyển tiền, chống gian lận, ứng dụng ngân hàng.
@@ -100,6 +105,7 @@
 12.21/3.3=Bằng cấp, ngoại ngữ, kĩ năng mềm.
 12.21/3.4=Tên ngành, tên trường, tổ hợp môn xét tuyển.
 12.21/3.5=Số tin tuyển dụng, mức lương khởi điểm, nơi làm việc.
+12.21/3.2=Hằng ngày làm việc gì, giải quyết bài toán nào.
 12.21+bang=Phân công cho nhóm sáu bạn#Vai|Việc#Trưởng nhóm|lên lịch, nối các phần#Hai bạn tìm tài liệu|số liệu, phỏng vấn#Hai bạn làm trang chiếu|nội dung, hình ảnh#Người dẫn|giới thiệu, điều khiển hỏi đáp
 12.21+thu=Phỏng vấn một người làm công nghệ thông tin ở bệnh viện, ngân hàng hoặc xã em.
 12.21+nham=Chọn nghề đang nóng là chắc chắn có việc.|Nghề nóng hôm nay có thể nguội sau bốn năm. Nền tảng vững và thói quen tự học mới bền.
@@ -114,6 +120,7 @@
 12.22u+thu=Tập nối máy tính với ti vi trong hai phút, có cả hình lẫn tiếng.
 12.22u+nham=Bluetooth và Wi-Fi giống nhau vì đều không dây.|Bluetooth nối trực tiếp hai thiết bị ở gần, tốn ít pin, chậm hơn. Wi-Fi nối vào cả một mạng.
 12.23k/3.3=Số bit hỏng trên tổng số bit, cáp quang thấp nhất.
+12.23k/2.2=Mạng thông tin di động số bắt đầu từ chuẩn GSM (2G), sau mạng 1G tương tự.
 12.23k+bang=Chọn đường truyền#Đường truyền|Khoảng cách|Hợp với#Cáp xoắn Cat 5e|tới 100 m, 1 Gbps|trong toà nhà#Cáp quang|hàng chục km|nối toà nhà, nối tỉnh#Wi-Fi|vài chục mét|điện thoại, máy tính xách tay#4G, 5G|vài km quanh trạm|ngoài đường#Vệ tinh|khắp nơi|biển, vùng núi, độ trễ cao
 12.23k+thu=Đo tốc độ mạng ở ba chỗ trong nhà: sát hộp mạng, cách một bức tường, cách hai bức tường.
 12.23k+nham=Băng thông lớn thì chơi trò chơi không giật.|Trò chơi cần độ trễ thấp. Đường truyền rộng mà xa thì tải phim nhanh, bấm nút vẫn trễ.
@@ -135,7 +142,7 @@
 12.25k/2.1=Gom hàng nghìn bức thư thật.
 12.25k/2.2=Bỏ thư trùng, sửa ô thiếu, gỡ thông tin riêng tư.
 12.25k/2.3=Máy dò tìm đặc điểm chung của thư rác.
-12.25k+bang=Học có giám sát chia hai loại#|Phân loại|Hồi quy#Trả lời|thuộc nhóm nào|bao nhiêu#Ví dụ|thư rác hay không|giá nhà bao nhiêu#Đo sai|bao nhiêu phần trăm đoán đúng|lệch trung bình bao nhiêu
+12.25k+bang=Học có giám sát chia hai loại#|Phân loại|Hồi quy#Trả lời|thuộc nhóm nào|bao nhiêu#Ví dụ|thư rác hay không|giá nhà bao nhiêu#Đánh giá|bao nhiêu phần trăm đoán đúng|lệch trung bình bao nhiêu
 12.25k+thu=Mở thí nghiệm Học có giám sát ngay sau bài này, tìm vị trí vách ngăn đúng cả 20 quả.
 12.25k+nham=Mô hình đúng 100% trên dữ liệu đã học là mô hình tốt.|Có khi nó chỉ học thuộc lòng. Phải thử với dữ liệu chưa thấy bao giờ.
 12.25u/3.1=Vùng trống dưới cùng của trang.
@@ -146,10 +153,10 @@
 12.26k/3.2=Mỗi phút có hàng trăm giờ video được tải lên mạng.
 12.26k/3.3=Chữ, ảnh, tiếng nói, vị trí, nhịp tim.
 12.26k/4.3=Đèn giao thông đổi thời gian theo lượng xe thật.
-12.26k+bang=Quán trà sữa dùng dữ liệu#Câu hỏi|Dữ liệu|Quyết định#Hôm nào đông nhất?|giờ của từng hoá đơn|xếp thêm người#Vị nào sắp bỏ?|số cốc bán theo tuần|thay vị mới#Khách quen thích gì?|lịch sử mua|gửi đúng khuyến mãi
+12.26k+bang=Quán trà sữa dùng dữ liệu#Câu hỏi|Dữ liệu|Quyết định#Hôm nào đông nhất?|ngày giờ của từng hoá đơn|xếp thêm người#Vị nào sắp bỏ?|số cốc bán theo tuần|thay vị mới#Khách quen thích gì?|lịch sử mua|gửi đúng khuyến mãi
 12.26k+thu=Ghi giờ bắt đầu học bài và số trang làm được trong một tuần. Giờ nào em học hiệu quả nhất?
 12.26k+nham=Hai số cùng tăng là số này gây ra số kia.|Kem và đuối nước cùng tăng vào mùa hè, vì trời nóng. Phải tìm nguyên nhân chung.
-12.26u/2.1=Biểu tượng trang giấy ở cột bên phải.
+12.26u/2.1=Thẻ Trang ở cột bên phải.
 12.26u/2.2=Trang mới nằm thụt vào dưới trang cha.
 12.26u/3.2=Hoặc nhấn Ctrl+K.
 12.26u+bang=Đặt chữ liên kết thế nào?#Đừng viết|Hãy viết#Nháy vào đây|Xem lịch sinh hoạt tháng 3#https://sites.google.com/view/…|Ảnh trại hè 2026#Xem thêm|Đọc hết bài về cuộc thi robot
@@ -162,7 +169,7 @@
 12.27u/1.2=Mỗi câu hỏi đúng một điều.
 12.27u/2.1=Cột bên phải của Google Sites.
 12.27u/2.2=Danh sách biểu mẫu trong Drive hiện ra.
-12.27u/3.2=Mỗi câu một biểu đồ, thấy ngay ý kiến số đông.
+12.27u/3.2=Xem câu trả lời của mọi người, gom theo từng câu.
 12.27u+bang=Chọn kiểu trả lời#Hỏi gì|Kiểu#Chọn một|trắc nghiệm#Chọn nhiều|hộp kiểm#Chấm điểm|thang tỉ lệ 1 đến 5#Danh sách dài|thả xuống#Ý kiến riêng|đoạn văn
 12.27u+thu=Lập biểu mẫu góp ý năm câu, gửi cho mười bạn, viết ba dòng nhận xét từ bản tóm tắt.
 12.27u+nham=Hỏi càng nhiều càng thu được nhiều.|Quá mười câu thì nhiều người bỏ dở. Chỉ hỏi điều em sẽ dùng tới.

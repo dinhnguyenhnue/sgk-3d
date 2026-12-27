@@ -4,13 +4,14 @@
 9.01+nham=Chỉ thứ có màn hình mới là thiết bị số.|Khoá thẻ, nhiệt kế điện tử, bóng đèn thông minh không có màn hình lớn vẫn có bộ xử lí.
 9.02/1.1=Ngày hội tuyển sinh, trang của trường, anh chị khoá trên.
 9.02/1.2=So điểm chuẩn, khoảng cách, học phí với khả năng của mình.
+9.02/1.3=Cân nhắc xong mới đưa ra quyết định. Thông tin sai thì quyết định cũng dễ sai.
 9.02+bang=Chấm tin "Trường X lấy 32 điểm"#Tiêu chí|Tự hỏi|Kiểm bằng cách#Mới|Điểm của năm nào?|xem ngày đăng#Chính xác|Ai công bố?|so với trang của Sở, của trường#Đầy đủ|Có đủ môn, đủ hệ số?|đọc hết thông báo#Sử dụng được|Có đúng khu vực của mình?|đối chiếu hộ khẩu, nguyện vọng
 9.02+thu=Lấy ba thông tin về cùng một trường THPT, chấm mỗi tin theo bốn tiêu chí, thang 5 điểm.
 9.02+nham=Tin chính xác là tin dùng được.|Điểm chuẩn năm 2019 đúng sự thật nhưng không giúp em chọn trường năm nay.
 9.03/1.2=câu lạc bộ hè + tên quận + lớp 9.
 9.03+bang=Bảng quyết định của em#Câu lạc bộ|Gần nhà|Học phí|Hợp sở thích|Tổng#Robotics|2|1|3|6#Bơi lội|3|2|2|7#Vẽ|1|3|2|6
 9.03+thu=Lập bảng quyết định cho một lựa chọn thật của em, mỗi tiêu chí chấm từ 1 đến 3.
-9.03+nham=Trợ lí AI trả lời trôi chảy nên chắc đúng.|Nó có thể bịa ra địa chỉ, ngày giờ rất giống thật. Chỗ nào quan trọng thì mở trang chính thức.
+9.03+nham=Kết quả đầu tiên trên máy tìm kiếm luôn tốt nhất.|Trang đứng đầu có thể do quảng cáo hoặc phổ biến, chưa chắc hợp yêu cầu. Vẫn phải chấm theo bốn tiêu chí.
 9.04/2.3=Quy định việc giữ an toàn dữ liệu và xử lí hành vi phá hoại trên mạng.
 9.04/3.1=Chia sẻ lại tin giả cũng có thể bị phạt.
 9.04/3.2=Kể cả khi viết trong nhóm kín.
@@ -19,14 +20,15 @@
 9.04+thu=Tìm một vụ xử phạt vì tung tin giả trên báo chính thống: người đó đã đăng gì, bị xử lí thế nào?
 9.04+nham=Chia sẻ thì không có lỗi, người viết mới có lỗi.|Người chia sẻ làm tin lan rộng nên cũng phải chịu trách nhiệm.
 9.05/4.1=Xem bao nhiêu lần cũng chỉ có một kết cục.
+9.05/2.4=Mô phỏng giúp dự báo thời tiết.
 9.05+bang=Mô phỏng nào có gì để chỉnh?#Mô phỏng|Thứ chỉnh được|Thứ quan sát#Mạch điện|số pin, điện trở|độ sáng của đèn#Con lắc|độ dài dây|thời gian một lần đung đưa#Hệ Mặt Trời|vị trí, tốc độ|quỹ đạo#Bệnh lây lan|tỉ lệ tiêm phòng|số người mắc
 9.05+thu=Mở thí nghiệm Mô phỏng lan truyền ngay sau bài này, đổi tỉ lệ tiêm phòng từ 0 lên 60 xem số người mắc giảm bao nhiêu.
 9.05+nham=Kết quả mô phỏng là kết quả thật.|Mô phỏng chạy theo giả thiết người ta đặt vào. Giả thiết sai thì kết quả cũng sai.
 9.06/1.1=Vào trang PhET, chọn một thí nghiệm, bấm nút chạy.
-9.06+bang=Ghi thí nghiệm như nhà khoa học#Lần|Giữ nguyên|Đổi|Quan sát#1|khối lượng 1 kg|lực 10 N|gia tốc 10 m/s²#2|khối lượng 1 kg|lực 20 N|gia tốc 20 m/s²#3|khối lượng 2 kg|lực 20 N|gia tốc 10 m/s²
+9.06+bang=Ghi thí nghiệm như nhà khoa học#Lần|Giữ nguyên|Đổi|Quan sát#1|khối lượng 1 kg|lực 10 N|gia tốc 10 m/s²#2|khối lượng 1 kg|lực 20 N|gia tốc 20 m/s²#3|lực 20 N|khối lượng 2 kg|gia tốc 10 m/s²
 9.06+thu=Kéo đỉnh tam giác tới khi nó gần như bẹp dí. Tổng ba góc hiện trên màn hình là bao nhiêu?
 9.06+nham=Đổi nhiều thông số cùng lúc cho nhanh.|Khi đó không biết thay đổi nào gây ra kết quả. Mỗi lần chỉ đổi một thứ.
-9.07+bang=Chọn công cụ trình bày#Em muốn|Hợp nhất#Gom ý, chia việc|sơ đồ tư duy#Thuyết phục người nghe|bài trình chiếu#So sánh số liệu|bảng, biểu đồ#Để người khác tự đọc|văn bản
+9.07+bang=Chọn công cụ trình bày#Em muốn|Phù hợp nhất#Gom ý, chia việc|sơ đồ tư duy#Thuyết phục người nghe|bài trình chiếu#So sánh số liệu|bảng, biểu đồ#Để người khác tự đọc|văn bản
 9.07+thu=Lấy cùng một nội dung, làm một sơ đồ tư duy và năm trang chiếu. Bạn em hiểu nhanh hơn với cái nào?
 9.07+nham=Trình chiếu thì không cần tập nói.|Trang chiếu chỉ là phông nền. Người nói mới là phần chính, tập ít nhất hai lần.
 9.08/1.3=Ghi việc cụ thể, tên người làm, ngày xong.
@@ -37,7 +39,7 @@
 9.09a/3.1=Bôi đen B4:B100 để dùng cho cả những dòng sẽ nhập sau.
 9.09a+bang=Đặt điều kiện cho sổ chi tiêu#Cột|Allow|Điều kiện#Ngày|Date|từ 1/1/2026 trở đi#Khoản chi|List|Ăn uống, Đi lại, Học tập, Khác#Số tiền|Whole number|lớn hơn 0
 9.09a+thu=Tạo ô chọn giới tính, ô tuổi chỉ nhận từ 6 đến 18, rồi nhờ bạn cố tình nhập sai.
-9.09a+nham=Đặt xác thực xong thì dữ liệu cũ tự sửa.|Nó chỉ kiểm dữ liệu gõ mới. Muốn tìm ô cũ bị sai thì dùng Circle Invalid Data.
+9.09a+nham=Bật xác thực dữ liệu thì mọi ô sai đều bị chặn.|Kiểu Warning và Information vẫn cho giữ dữ liệu sai. Chỉ kiểu Stop mới chặn hẳn.
 9.09b/1.2=Cắt đoạn thừa, chỉnh tiếng to nhỏ.
 9.09b/1.3=Tên phim, phụ đề, chuyển cảnh.
 9.09b/3.1=Phim nói về điều gì, dài mấy phút, cho ai xem?
@@ -45,7 +47,7 @@
 9.09b/3.4=Xuất thành tệp MP4 rồi mới gửi được.
 9.09b+bang=Tệp dự án và tệp phim#|Tệp dự án|Tệp MP4#Để làm gì|sửa tiếp|cho người khác xem#Mở bằng|đúng phần mềm đã tạo|máy nào cũng mở được#Chứa|đường dẫn tới ảnh, clip|hình và tiếng đã gộp
 9.09b+thu=Xem một đoạn phim quảng cáo 30 giây, đếm xem có bao nhiêu cảnh, mỗi cảnh dài mấy giây.
-9.09b+nham=Cắt clip trong phần mềm là tệp gốc bị cắt.|Tệp gốc vẫn nguyên trong máy. Phần mềm chỉ ghi nhớ đoạn nào được dùng.
+9.09b+nham=Gửi tệp dự án cho bạn là bạn xem được phim.|Tệp dự án chỉ lưu đường dẫn tới ảnh, clip trên máy em. Phải xuất ra tệp MP4 mới gửi được.
 9.10a/3.1=Chữ luôn nằm trong ngoặc kép, không phân biệt hoa thường.
 9.10a/3.2=Cả dấu so sánh và con số nằm chung một cặp ngoặc.
 9.10a/3.3=Đếm ô đúng bằng 100 thì viết thẳng số.
@@ -83,13 +85,13 @@
 9.13b/3.2=Nút nằm ở góc trên bên phải.
 9.13b+bang=Chọn chất lượng khi xuất#Mức|Khi nào dùng|1 phút nặng khoảng#1080p|chiếu lên màn hình lớn|80–130 MB#720p|gửi qua mạng, xem điện thoại|40–60 MB#540p|mạng yếu|20–30 MB
 9.13b+thu=Xuất cùng một video ở hai mức chất lượng, so dung lượng và nhìn thử trên màn hình lớn.
-9.13b+nham=Nhạc nền để to cho sôi động.|Có lời nói thì nhạc phải nhỏ hẳn xuống, người xem mới nghe rõ.
+9.13b+nham=Xuất ở mức 1080p thì clip mờ sẽ tự nét hơn.|1080p chỉ giữ độ nét gốc và làm tệp nặng hơn, không biến cảnh mờ thành nét.
 9.14/1.1=Mê cung rộng bao nhiêu, robot xuất phát ở đâu?
 9.14/1.2=Thử nghĩ hai, ba cách: đi bám tường, đi thử từng ngả.
 9.14/1.3=Viết các bước của cách đã chọn.
 9.14/1.4=Chạy thử trong mê cung nhỏ trước.
 9.14/4.1=Cảm biến trả lời có hoặc không.
-9.14/4.2=Quy tắc: phải được thì rẽ phải, không thì đi thẳng, không nữa thì rẽ trái.
+9.14/4.2=Phải được thì rẽ phải, không thì đi thẳng, không nữa thì rẽ trái. Cụt cả ba phía thì quay lại.
 9.14+bang=Phân rã việc "tổ chức sinh nhật"#Bài toán lớn|Bài toán con#Mời khách|lập danh sách, viết thiệp, đếm người#Đồ ăn|chọn món, tính lượng, đi mua#Trò chơi|chọn trò, chuẩn bị đồ#Dọn dẹp|chia người, chia chỗ
 9.14+thu=Phân rã việc tổ chức một buổi dã ngoại cho lớp cho tới khi mỗi việc nhỏ một người làm được trong một buổi.
 9.14+nham=Phân rã càng nhỏ càng tốt.|Dừng khi việc nhỏ đã đủ rõ để làm. Chia vụn quá thì tốn công ghép lại.
@@ -100,6 +102,7 @@
 9.15+nham=Output là thứ hiện trên màn hình, nên bài nào cũng như bài nào.|Output là câu trả lời cho đúng câu hỏi của bài toán: có thể là số, chữ, đường đi, đúng hay sai.
 9.16/1.1=Ví dụ t = 45.
 9.16/1.4=Màn hình hiện 1187.5.
+9.16/2.3=Lệnh print() in kết quả ra màn hình.
 9.16+bang=Chọn bộ thử#t|Vì sao chọn|Đúng ra (nghìn đồng)#30|dưới mức 40|750#40|đúng ranh giới|1000#41|vừa qua ranh giới|1037,5#0|không làm giờ nào|0
 9.16+thu=Sửa chương trình: làm trên 50 giờ thì phần vượt được trả gấp đôi. Thử với t = 52.
 9.16+nham=Trên 40 giờ thì cả tuần được trả gấp rưỡi.|Chỉ những giờ vượt quá 40 mới gấp rưỡi: 40 × 25 + (t − 40) × 37,5.
@@ -107,7 +110,7 @@
 9.17/3.2=Tìm lỗ hổng trước khi kẻ xấu tìm ra.
 9.17/3.3=Vẽ giao diện, hình ảnh cho sản phẩm số.
 9.17/3.4=Đọc con số để trả lời câu hỏi của doanh nghiệp.
-9.17+bang=Hợp với em không?#Nghề|Hợp nếu em thích|Môn nên học chắc#Lập trình viên|giải đố, sửa cho chạy được|Toán, Tin, Tiếng Anh#An ninh mạng|dò tìm, suy đoán|Tin, Toán#Thiết kế đồ hoạ|vẽ, phối màu|Mĩ thuật, Tin#Phân tích dữ liệu|con số, đặt câu hỏi|Toán, Ngữ văn
+9.17+bang=Hợp với em không?#Nghề|Hợp nếu em thích|Môn nên học chắc#Lập trình viên|giải đố, sửa cho chạy được|Toán, Tin, Tiếng Anh#An ninh mạng|dò tìm, suy đoán|Tin, Toán#Thiết kế đồ hoạ|vẽ, phối màu|Mĩ thuật, Tin#Phân tích dữ liệu|con số, đặt câu hỏi|Toán, Tin, Ngữ văn
 9.17+thu=Tìm một tin tuyển dụng nghề tin học, gạch chân ba yêu cầu em đã có và ba yêu cầu cần học thêm.
 9.17+nham=Làm tin học là ngồi một mình với máy.|Phần lớn dự án làm theo nhóm. Trình bày và lắng nghe quan trọng không kém viết mã.
 9.09a/4.2=Cho nhập số có phần lẻ, như 7,5.

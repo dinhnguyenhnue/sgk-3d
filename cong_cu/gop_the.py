@@ -79,6 +79,8 @@ for ma, b in TIN.items():
             sc = canh_giay(ma, c.get("a"))
             g = giay(v, sc["words"], [round(sc["start"], 2), c["a"][1]]) if sc else [None]
             R["c"][q - 1] = {"s": v, **({"m": [round(max(0, x - .1), 2) for x in g]} if None not in g else {})}
+            if not sc and len(c.get("tm") or []) == len(v):  # cảnh thu lại lời khác: mốc từng khúc nằm sẵn ở "tm"
+                R["c"][q - 1]["m"] = c["tm"]
         if c["k"] not in "fstcn":
             continue
         muc = [i[1] for i in c["i"]]

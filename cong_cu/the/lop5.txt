@@ -4,6 +4,8 @@
 5.01/3.2=Viết ở nhà, cô giáo ở xa đọc được ngay.
 5.01/4.2=Vẽ sai thì hoàn tác, không tốn giấy.
 5.01/4.3=Kể câu chuyện của em bằng chữ và hình.
+5.01/1.3=Dịch từ tiếng Anh sang tiếng Việt.
+5.01/4.4=Tạo video theo ý tưởng của mình. Các sản phẩm này được lưu thành tệp trong máy tính.
 5.01+thu=Kể một việc em muốn làm thật giỏi trên máy tính và ba bước để tập.
 5.01+nham=Dùng máy tính nhiều giờ là giỏi máy tính.|Giỏi là biết dùng máy để học và làm ra thứ có ích, đúng lúc, vừa đủ.
 5.02/2.1=Trang chủ là cửa vào, từ đây đi được mọi chuyên mục.
@@ -13,12 +15,13 @@
 5.02/5.1=Phân công rõ thì không ai tìm trùng.
 5.02/5.2=Gửi cả địa chỉ trang để bạn kiểm tra lại được.
 5.02+thu=Vào một báo thiếu nhi, tìm cùng một tin bằng chuyên mục rồi bằng ô kính lúp. Cách nào nhanh hơn?
-5.02+nham=Muốn tìm gì cũng phải vào Google.|Biết sẵn trang có thông tin thì tìm ngay trong trang đó nhanh hơn.
+5.02+nham=Trên website, chỉ có ô kính lúp mới tìm được bài viết.|Em còn tìm được theo thanh chuyên mục khi chưa nhớ rõ từ khoá.
 5.03/1.2=Đồ bơi không dùng tới, áo ấm lại không có.
 5.03/3.1=Viết ra: đi đâu, tháng mấy, cần biết điều gì.
 5.03/3.2=Ghép tên nơi đến với điều cần biết: thời tiết Đà Lạt tháng 7.
 5.03/3.3=Chọn trang có ngày tháng và tên cơ quan rõ ràng.
 5.03/3.4=Mỗi bạn nêu điều tìm được rồi cùng chọn.
+5.03/1.3=Ở Úc, tháng bảy lại đang là mùa đông. Minh đã chuẩn bị sai.
 5.03+thu=Lập danh sách đồ mang đi Sa Pa vào tháng 12. Tìm thông tin nào trước?
 5.03+nham=Tháng 7 ở đâu cũng là mùa hè.|Úc ở nửa kia Trái Đất nên tháng 7 là mùa đông. Phải tìm hiểu trước khi đi.
 5.04/3.2=Mỗi môn một nhánh, tên không dấu cho dễ gõ.
@@ -27,6 +30,7 @@
 5.04/5.3=Lỡ sai tên thì nhấn F2 để đổi.
 5.04/6.1=Mở đúng ổ đĩa hoặc thư mục cha để tìm nhanh hơn.
 5.04/6.3=Muốn biết tệp nằm đâu, nhìn đường dẫn bên dưới tên.
+5.04/3.1=Thư mục Học tập lớp 5 chứa thư mục con cho từng môn: Tiếng Việt, Toán, Tin học.
 5.04+thu=Vẽ cây thư mục cho năm học này rồi tạo đúng cây ấy trên máy.
 5.04+nham=Tạo càng nhiều thư mục càng gọn.|Lồng quá sâu thì mở mỏi tay. Hai đến ba tầng là đủ.
 5.05/3.1=Nhắn hoặc gửi thư hỏi: em muốn dùng bài này cho báo tường.
@@ -39,6 +43,7 @@
 5.06/3.1=Đưa chuột ra lề trái, nháy một cái là chọn cả dòng.
 5.06/3.2=Tiêu đề to hơn nội dung để đọc trước tiên.
 5.06/3.3=Đậm và đổi màu là đủ, không cần thêm kiểu khác.
+5.06/2.3=Nút U để gạch chân, hoặc dùng phím tắt Ctrl+U.
 5.06+thu=Lấy một đoạn văn trơn, làm nổi tiêu đề và hai từ quan trọng nhất, chỉ dùng một phông.
 5.06+nham=Kéo ảnh đi đâu ảnh nằm đó.|Ảnh cùng dòng với chữ thì khó kéo. Chọn Wrap Text trước, kéo sau.
 5.07/1.1=Nháy chuột ngay trước chữ đầu tiên của đoạn.
@@ -73,6 +78,8 @@
 5.09/1.4=Lưu bản để sửa và một bản ảnh để gửi.
 5.09/3.2=Vẽ thân cây, cành cây theo ý mình.
 5.09/4.1=Lưu nhiều lần trong lúc vẽ, đừng đợi tới cuối.
+5.09/1.2=Vẽ hình chính của áp phích.
+5.09/2.1=Nghĩ xem thông điệp là gì, ví dụ: hãy trồng thêm cây xanh.
 5.09+thu=Nghĩ một câu khẩu hiệu dưới tám chữ cho áp phích tiết kiệm nước.
 5.09+nham=Áp phích phải vẽ thật nhiều thứ.|Một hình chính, một câu ngắn. Người đi ngang nhìn ba giây là hiểu.
 5.09b/1.1=Nhìn quanh nhà xem đang thiếu gì.
@@ -82,7 +89,7 @@
 5.09b/1.5=Chụp cả lúc đang làm để kể lại từng bước.
 5.09b/2.1=Dán băng keo quanh mép vừa cắt.
 5.09b/2.2=Bỏ vài viên sỏi xuống đáy cho nặng.
-5.09b/2.3=Rửa sạch, lau khô rồi mới trang trí.
+5.09b/2.3=Kiểm tra bề mặt sạch sẽ, không dính keo thừa hay bụi bẩn.
 5.09b/3.1=Làm quen tay, biết vì sao có từng bước.
 5.09b/3.2=Đổi màu, thêm quai, viết tên em lên đó.
 5.09b+thu=Chọn một món đồ sắp bỏ đi và nghĩ ra hai cách dùng lại.
@@ -99,7 +106,7 @@
 5.12+thu=Đổi 10 bước thành 2 bước, rồi bỏ lệnh đợi. Mỗi lần đổi, đoán trước mèo sẽ đi thế nào.
 5.12+nham=Đặt lệnh nói bên trong vòng lặp hay bên ngoài cũng như nhau.|Trong vòng lặp thì nói 5 lần, ngoài vòng lặp thì chỉ nói một lần.
 5.13+thu=Viết câu "nếu… thì… nếu không thì…" cho việc chọn giày đi học hôm nay.
-5.13+nham=Máy chạy cả hai nhánh rồi chọn kết quả.|Máy kiểm tra điều kiện trước, rồi chỉ chạy đúng một nhánh.
+5.13+nham=Trong dạng thiếu, điều kiện sai thì chương trình dừng hẳn.|Máy chỉ bỏ qua phần bên trong lệnh nếu, rồi chạy tiếp lệnh sau.
 5.14/3.1=Nhóm này có màu cam đậm.
 5.14/3.2=Đặt tên theo thứ nó giữ: điểm, tuổi, tên.
 5.14/3.3=Hộp mới có số 0 bên trong.

@@ -109,7 +109,7 @@
    "Đồ dùng tự làm phải chắc chắn và không làm ai bị thương.",
    "Không có cạnh sắc. Dán băng keo quanh mép vừa cắt.",
    "Đứng vững, không đổ. Bỏ vài viên sỏi xuống đáy cho nặng.",
-   "Đẹp và sạch sẽ. Rửa sạch, lau khô rồi mới trang trí."
+   "Đẹp và sạch sẽ. Kiểm tra bề mặt sạch sẽ, không dính keo thừa hay bụi bẩn."
   ],
   "2": [
    "Làm đúng theo mẫu trước. Quen tay rồi, em đổi màu, đổi hình để thành món đồ của riêng mình.",
@@ -292,7 +292,7 @@
   ],
   "0": [
    "Mỗi nhóm công cụ lo một loại lỗi của ảnh.",
-   "Chỉnh sáng, tương phản. Cứu ảnh tối, ảnh cháy sáng, ảnh nhạt màu.",
+   "Chỉnh sáng, tương phản. Cứu ảnh tối, ảnh quá sáng, ảnh nhạt màu.",
    "Cắt, xoay, đổi cỡ. Bỏ phần thừa, sửa ảnh nghiêng, làm nhẹ tệp.",
    "Thêm chữ. Tên sự kiện, ngày tháng, lời chúc.",
    "Thêm hiệu ứng. Đen trắng, mờ nền, viền khung."
@@ -327,7 +327,7 @@
   ],
   "1": [
    "Khóa tỉ lệ rồi đổi cỡ, chiều rộng và chiều cao luôn đổi cùng nhau.",
-   "Kéo một cạnh. Chiều rộng đổi mà chiều cao đứng yên.",
+   "Kéo một cạnh. Chỉ đổi một chiều, chiều kia đứng yên.",
    "Kéo góc, giữ tỉ lệ. Khoá tỉ lệ thì rộng và cao luôn đổi cùng nhau."
   ],
   "2": [
@@ -440,7 +440,7 @@
   ],
   "0": [
    "Lỗi cú pháp thì máy chỉ cho em. Lỗi lôgic thì em phải tự tìm.",
-   "Lỗi cú pháp. Thiếu dấu ngoặc, viết sai tên lệnh: máy dừng và chỉ ra dòng.",
+   "Lỗi cú pháp. Quên đóng ngoặc, viết sai tên lệnh: máy dừng và chỉ ra dòng.",
    "Lỗi lôgic. Lỗi lôgic thì em phải tự tìm."
   ],
   "1": [

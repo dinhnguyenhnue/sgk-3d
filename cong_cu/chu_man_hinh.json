@@ -329,6 +329,15 @@
   "quiz2": {
    "goc": "706225",
    "v": "Phần mềm ra lệnh cho phần cứng. Không có phần mềm, máy không biết phải làm gì."
+  },
+  "need": {
+   "x": "Phần mềm được lưu trong phần cứng và điều khiển phần cứng hoạt động. Máy tính chỉ chạy được khi có đủ cả hai. Điện thoại của mẹ chưa dịch được vì chưa cài phần mềm từ điển.",
+   "loi": "Phần mềm được lưu trong phần cứng và điều khiển phần cứng hoạt động. Máy tính chỉ chạy được khi có đủ cả hai. Điện thoại của mẹ chưa dịch được vì chưa cài phần mềm từ điển.",
+   "tm": [
+    0,
+    3.08,
+    5.84
+   ]
   }
  },
  "4.02": {
@@ -339,6 +348,12 @@
   "quiz2": {
    "goc": "74576c",
    "v": "Ngón tay luôn về hàng phím cơ sở để lần gõ sau bắt đầu từ đúng chỗ."
+  },
+  "home": {
+   "x": "Trước khi gõ, đặt tay ở hàng phím cơ sở. Tay trái đặt lên A, S, D, F. Tay phải đặt lên J, K, L và dấu chấm phẩy. Gõ xong phím nào, ngón tay lại về đây."
+  },
+  "numbers": {
+   "x": "Ở hàng phím số, tay trái: ngón út gõ phím 1, áp út gõ 2. Ngón giữa gõ 3, ngón trỏ gõ 4 và 5. Tay phải: ngón trỏ gõ 6 và 7, ngón giữa gõ 8, áp út gõ 9, ngón út gõ 0."
   }
  },
  "4.03": {
@@ -348,27 +363,57 @@
   },
   "quiz2": {
    "goc": "518f97",
-   "v": "Con trỏ thành bàn tay báo rằng chỗ đó nháy vào được để sang trang khác."
+   "v": "Con trỏ thành bàn tay báo rằng chỗ đó nháy vào được để sang trang khác.",
+   "q": "Con trỏ chuột đổi thành bàn tay nghĩa là gì?",
+   "op": [
+    "Chỗ đó dùng để gõ chữ",
+    "Đó là siêu liên kết",
+    "Trang web đang tải dữ liệu"
+   ]
   }
  },
  "4.04": {
   "quiz1": {
    "goc": "462734",
-   "v": "Google tìm các trang web theo từ khoá em gõ, nên gọi là máy tìm kiếm."
+   "v": "Google tìm các trang web theo từ khoá em gõ, nên gọi là máy tìm kiếm.",
+   "q": "Google là gì?",
+   "op": [
+    "Trang nghe nhạc",
+    "Máy tìm kiếm",
+    "Trang bán hàng"
+   ]
   },
   "quiz2": {
    "goc": "38487d",
    "v": "Từ khoá nói đủ việc cần tìm và loài hoa. Chỉ gõ “hoa” hay “cây” thì kết quả quá chung."
+  },
+  "steps": {
+   "x": "Bốn bước: mở trình duyệt, vào trang máy tìm kiếm, gõ từ khoá vào ô tìm kiếm rồi nhấn Enter. Sau đó nháy vào kết quả phù hợp."
   }
  },
  "4.05": {
   "quiz1": {
    "goc": "ebe3c1",
-   "v": "Ctrl+C rồi Ctrl+V tạo thêm một bản. Ctrl+X rồi Ctrl+V thì chuyển hẳn sang chỗ khác."
+   "v": "Ctrl+C rồi Ctrl+V tạo thêm một bản. Ctrl+X rồi Ctrl+V thì chuyển hẳn sang chỗ khác.",
+   "q": "Muốn có thêm một bản tệp ở thư mục khác, em dùng?",
+   "op": [
+    "Ctrl+C rồi Ctrl+V",
+    "Ctrl+X rồi Ctrl+V",
+    "Ctrl+V rồi Ctrl+C"
+   ]
   },
   "quiz2": {
    "goc": "5aef5f",
-   "v": "Tệp vừa xoá nằm trong Recycle Bin, giống thùng rác, em lấy lại được."
+   "v": "Tệp vừa xoá nằm trong Recycle Bin, giống thùng rác, em lấy lại được.",
+   "q": "Lỡ xoá nhầm tệp, em tìm lại ở đâu?",
+   "op": [
+    "Recycle Bin",
+    "Thư mục mới",
+    "Trình duyệt web"
+   ]
+  },
+  "ops": {
+   "x": "Chọn tệp hoặc thư mục rồi: đổi tên bằng Rename, sao chép bằng Ctrl+C rồi Ctrl+V. Di chuyển bằng Ctrl+X rồi Ctrl+V, và xoá bằng phím Delete."
   }
  },
  "4.06": {
@@ -403,6 +448,9 @@
   "quiz2": {
    "goc": "143edf",
    "v": "Nền tối cần chữ sáng thì mới nổi rõ. Chữ xanh đậm hay đen sẽ chìm vào nền."
+  },
+  "tip": {
+   "x": "Mẹo nhỏ: chọn màu chữ khác hẳn màu nền. Chữ đủ to để cả lớp đọc được, và đừng dùng quá nhiều phông chữ, chỉ cần ít phông thôi."
   }
  },
  "4.09": {
@@ -413,6 +461,9 @@
   "quiz2": {
    "goc": "5695f5",
    "v": "F5 bắt đầu trình chiếu, còn Esc để thoát."
+  },
+  "types": {
+   "x": "Một số hiệu ứng đơn giản: Fade làm trang mờ dần rồi hiện ra. Push cho trang mới đẩy trang cũ đi. Wipe quét dần từ một phía."
   }
  },
  "4.10": {
@@ -422,7 +473,13 @@
   },
   "quiz2": {
    "goc": "9cc5dd",
-   "v": "Giữ phím Shift rồi gõ chữ cái thì được chữ hoa. Enter là xuống đoạn mới."
+   "v": "Giữ phím Shift rồi gõ chữ cái thì được chữ hoa. Ctrl và Alt dùng cho phím tắt.",
+   "q": "Viết chữ hoa đầu câu, em làm gì?",
+   "op": [
+    "Giữ Shift rồi gõ chữ",
+    "Giữ Ctrl rồi gõ chữ",
+    "Giữ Alt rồi gõ chữ"
+   ]
   }
  },
  "4.11": {
@@ -442,7 +499,22 @@
   },
   "quiz2": {
    "goc": "6bbef0",
-   "v": "Gõ đúng trước thì tay quen phím, tốc độ sẽ tăng dần."
+   "v": "Gõ đúng trước thì tay quen phím, tốc độ sẽ tăng dần.",
+   "q": "Điều gì quan trọng hơn khi mới tập?",
+   "op": [
+    "Gõ thật nhanh",
+    "Gõ đúng",
+    "Gõ bài khó"
+   ]
+  },
+  "screen": {
+   "x": "Màn hình phần mềm RapidTyping có dòng chữ mẫu cần gõ. Bàn phím ảo sáng lên ở phím cần gõ, và hình bàn tay chỉ ngón nào gõ phím đó."
+  },
+  "levels": {
+   "x": "Chọn bài từ dễ đến khó. Bắt đầu với hàng phím cơ sở, rồi hàng phím trên, hàng phím dưới, hàng phím số. Sau đó gõ từ và gõ câu."
+  },
+  "type": {
+   "x": "Khi luyện gõ, đặt tay ở hàng phím cơ sở. Mắt nhìn màn hình chứ không nhìn phím, và dùng đúng ngón theo hình bàn tay gợi ý."
   }
  },
  "4.13": {
@@ -462,27 +534,54 @@
   },
   "quiz2": {
    "goc": "94f4f0",
-   "v": "Kéo khối lệnh trả về khu vực danh sách lệnh thì khối đó bị xoá."
+   "v": "Kéo khối lệnh trả về khu vực danh sách lệnh thì khối đó bị xoá.",
+   "q": "Muốn xoá một lệnh, em làm gì?",
+   "op": [
+    "Kéo trả về danh sách lệnh",
+    "Nháy đúp vào lệnh",
+    "Kéo thả ra nền trống"
+   ]
+  },
+  "pen": {
+   "h": "Mở rộng Bút vẽ"
   }
  },
  "4.15": {
   "quiz1": {
    "goc": "9187b5",
-   "v": "Có kịch bản thì biết cần nhân vật nào, cảnh nào và ghép lệnh theo thứ tự nào."
+   "v": "Có kịch bản thì biết cần nhân vật nào, cảnh nào và ghép lệnh theo thứ tự nào.",
+   "q": "Trước khi lập trình kể chuyện, nên làm gì?",
+   "op": [
+    "Viết kịch bản",
+    "Ghép lệnh luôn",
+    "Chạy thử ngay"
+   ]
   },
   "quiz2": {
    "goc": "689661",
    "v": "Phông nền là cảnh phía sau sân khấu, nên muốn đổi cảnh thì chọn phông nền."
+  },
+  "script": {
+   "x": "Trước khi lập trình, hãy viết kịch bản. Có những nhân vật nào, câu chuyện diễn ra ở đâu, và từng bước xảy ra chuyện gì?"
   }
  },
  "4.16": {
   "quiz1": {
    "goc": "703096",
-   "v": "Lệnh này làm chó quay mặt về phía bướm, rồi mới di chuyển tới."
+   "v": "Lệnh này làm chó quay mặt về phía bướm, rồi mới di chuyển tới.",
+   "q": "Muốn chó quay mặt nhìn theo bướm, em dùng lệnh nào?",
+   "op": [
+    "hướng về phía Bướm",
+    "di chuyển 5 bước",
+    "lướt tới vị trí ngẫu nhiên"
+   ]
   },
   "quiz2": {
    "goc": "f88cb9",
    "v": "Tệp Scratch có đuôi .sb3. Đuôi .docx là văn bản, .pptx là bài trình chiếu."
+  },
+  "hook": {
+   "x": "Minh muốn nâng cấp chương trình chú chó đáng yêu: thêm một chú bướm. Chó đuổi theo bướm, đuổi kịp thì kêu lên một tiếng. Minh cần làm gì?"
   }
  },
  "5.01": {
@@ -502,17 +601,35 @@
   },
   "quiz2": {
    "goc": "474205",
-   "v": "Báo xếp bài theo chuyên mục, nên tin thể thao nằm trong chuyên mục Thể thao."
+   "v": "Báo xếp bài theo chuyên mục, nên tin thể thao nằm trong chuyên mục Thể thao.",
+   "q": "Muốn đọc tin thể thao trên báo điện tử, em chọn gì?",
+   "op": [
+    "Chuyên mục Thể thao",
+    "Chuyên mục Giáo dục",
+    "Chuyên mục Khoa học"
+   ]
   }
  },
  "5.03": {
   "quiz1": {
    "goc": "e0c9a1",
-   "v": "Biết rõ mình cần gì thì mới chọn đúng từ khoá và chọn đúng kết quả."
+   "v": "Biết rõ mình cần gì thì mới chọn đúng từ khoá và chọn đúng kết quả.",
+   "q": "Bước đầu tiên khi tìm thông tin là gì?",
+   "op": [
+    "Gõ từ khoá trên mạng",
+    "Xác định cần biết gì",
+    "Chọn thông tin phù hợp"
+   ]
   },
   "quiz2": {
    "goc": "96fa93",
-   "v": "Từ khoá nói đủ ba ý: giờ mở cửa, bảo tàng, Hà Nội, nên kết quả đúng ngay thứ cần tìm."
+   "v": "Từ khoá nói đủ ba ý: giờ mở cửa, bảo tàng, Hà Nội, nên kết quả đúng ngay thứ cần tìm.",
+   "q": "Từ khoá nào *tốt nhất* để xem giờ mở cửa bảo tàng Hà Nội?",
+   "op": [
+    "bảo tàng",
+    "giờ mở cửa bảo tàng Hà Nội",
+    "cho em hỏi giờ mở cửa bảo tàng ạ"
+   ]
   }
  },
  "5.04": {
@@ -523,6 +640,9 @@
   "quiz2": {
    "goc": "8fcaab",
    "v": "Tên thư mục cho biết ngay bên trong là tranh, lần sau dễ tìm lại."
+  },
+  "tree": {
+   "x": "Cây thư mục là cách sắp xếp phân cấp. Thư mục chứa các thư mục con và tệp, thư mục con lại chứa tiếp, phân nhánh như cành cây."
   }
  },
  "5.05": {
@@ -548,11 +668,15 @@
  "5.07": {
   "quiz1": {
    "goc": "6d2792",
-   "v": "Ctrl+X cắt đoạn văn khỏi chỗ cũ, Ctrl+V dán vào chỗ mới. Dùng Ctrl+C thì chỗ cũ vẫn còn."
+   "v": "Ctrl+X cắt đoạn văn khỏi chỗ cũ, Ctrl+V dán vào chỗ mới. Dùng Ctrl+C thì chỗ cũ vẫn còn.",
+   "q": "Muốn di chuyển một đoạn văn sang chỗ khác, em dùng?"
   },
   "quiz2": {
    "goc": "7a76d1",
    "v": "Máy cần biết em muốn sao chép phần nào, nên phải chọn, tức là bôi đen đoạn đó trước."
+  },
+  "select": {
+   "x": "Muốn làm gì với một đoạn, trước hết phải chọn nó. Đặt con trỏ ở đầu đoạn, giữ nút trái chuột và kéo đến cuối đoạn. Đoạn văn được bôi đen."
   }
  },
  "5.08": {
@@ -562,7 +686,13 @@
   },
   "quiz2": {
    "goc": "d13bd0",
-   "v": "Ctrl+Z quay lại ngay trước nét vừa vẽ, các nét khác vẫn còn."
+   "v": "Ctrl+Z quay lại ngay trước nét vừa vẽ, các nét khác vẫn còn.",
+   "q": "Vừa vẽ lệch một nét, cách nào sửa nhanh nhất?",
+   "op": [
+    "Nhấn Ctrl+S",
+    "Nhấn Ctrl+Z",
+    "Vẽ lại từ đầu"
+   ]
   }
  },
  "5.09": {
@@ -583,6 +713,9 @@
   "quiz2": {
    "goc": "6aaee0",
    "v": "Lá cờ xanh chạy chương trình, nút đỏ để dừng."
+  },
+  "term": {
+   "x": "Cấu trúc tuần tự là các bước được thực hiện lần lượt. Bước này xong mới đến bước kia, theo thứ tự từ trên xuống dưới."
   }
  },
  "5.11": {
@@ -592,7 +725,21 @@
   },
   "quiz2": {
    "goc": "9f2d10",
-   "v": "Không phải ghép đi ghép lại các khối giống nhau, muốn sửa chỉ sửa một chỗ."
+   "v": "Không phải ghép đi ghép lại các khối giống nhau, muốn sửa chỉ sửa một chỗ.",
+   "q": "Vì sao nên dùng lệnh lặp?",
+   "op": [
+    "Chương trình ngắn gọn, dễ sửa",
+    "Để mèo chạy chậm",
+    "Để tự động lưu chương trình"
+   ]
+  },
+  "forever": {
+   "x": "Trong Scratch có hai lệnh lặp hay dùng: lặp lại n lần thì lặp đúng n lần rồi dừng. Lệnh liên tục thì lặp mãi mãi, đến khi em bấm nút dừng.",
+   "loi": "Trong Scratch có hai lệnh lặp hay dùng: lặp lại n lần thì lặp đúng n lần rồi dừng. Lệnh liên tục thì lặp mãi mãi, đến khi em bấm nút dừng.",
+   "tm": [
+    2.04,
+    4.52
+   ]
   }
  },
  "5.12": {
@@ -602,7 +749,16 @@
   },
   "quiz2": {
    "goc": "c89fee",
-   "v": "Đổi qua lại giữa các trang phục làm chân mèo trông như đang bước."
+   "v": "Đổi qua lại giữa các trang phục làm chân mèo trông như đang bước.",
+   "q": "Lệnh nào giúp chân mèo *như đang bước*?",
+   "op": [
+    "trang phục kế tiếp",
+    "di chuyển 10 bước",
+    "đợi 1 giây"
+   ]
+  },
+  "fish": {
+   "h": "Chú cá bơi 5 lần"
   }
  },
  "5.13": {
@@ -612,7 +768,11 @@
   },
   "quiz2": {
    "goc": "27946a",
-   "v": "Điều kiện đúng thì làm nhánh này, sai thì làm nhánh kia, không bao giờ làm cả hai."
+   "v": "Điều kiện đúng thì làm nhánh này, sai thì làm nhánh kia, không bao giờ làm cả hai.",
+   "q": "Trong \"nếu thì, nếu không thì\", máy làm mấy nhánh?"
+  },
+  "term": {
+   "x": "Cấu trúc rẽ nhánh là kiểm tra một điều kiện. Nếu đúng thì làm việc này, nếu sai thì làm việc khác hoặc không làm gì."
   }
  },
  "5.14": {
@@ -622,7 +782,32 @@
   },
   "quiz2": {
    "goc": "155f2d",
-   "v": "Lệnh hỏi và đợi cất lời em gõ vào biến trả lời để dùng tiếp."
+   "v": "Lệnh hỏi và đợi cất lời em gõ vào biến trả lời để dùng tiếp.",
+   "q": "Em gõ nội dung cho lệnh hỏi, nó được lưu vào đâu?",
+   "op": [
+    "Biến trả lời",
+    "Biến do em tự tạo",
+    "Khối lệnh hỏi"
+   ]
+  },
+  "answer": {
+   "i": [
+    [
+     "events",
+     "khi bấm vào lá cờ xanh",
+     0
+    ],
+    [
+     "sensing",
+     "hỏi [Tên của bạn là gì?] và đợi",
+     0
+    ],
+    [
+     "looks",
+     "nói (kết hợp [Xin chào ] với {trả lời})",
+     0
+    ]
+   ]
   }
  },
  "5.15": {
@@ -736,7 +921,13 @@
  "6.01": {
   "quiz1": {
    "goc": "3a2715",
-   "v": "USB dùng để lưu trữ dữ liệu nên là vật mang tin. Nội dung bài trình chiếu mới cho em thông tin."
+   "v": "USB dùng để lưu trữ dữ liệu nên là vật mang tin. Nội dung bài trình chiếu mới cho em thông tin.",
+   "q": "Chiếc USB chứa bài trình chiếu là gì?",
+   "op": [
+    "Thông tin",
+    "Vật mang tin",
+    "Dữ liệu"
+   ]
   },
   "quiz2": {
    "goc": "73877d",
@@ -754,6 +945,26 @@
      "umbrella",
      "Thông tin",
      "Rất có thể mưa: *mang áo mưa*"
+    ]
+   ]
+  },
+  "carrier": {
+   "i": [
+    [
+     "book",
+     "Trang sách, vở"
+    ],
+    [
+     "file",
+     "Bảng thông báo"
+    ],
+    [
+     "usb",
+     "USB, thẻ nhớ"
+    ],
+    [
+     "camera",
+     "Tấm ảnh in, đĩa"
     ]
    ]
   }
@@ -835,7 +1046,13 @@
   },
   "quiz2": {
    "goc": "7d3339",
-   "v": "Dấu ngoặc kép buộc máy tìm đúng cả cụm, không tách rời từng từ."
+   "v": "Dấu ngoặc kép buộc máy tìm đúng cả cụm, không tách rời từng từ.",
+   "q": "Muốn tìm đúng cả cụm từ Vịnh Hạ Long, em gõ thế nào?",
+   "op": [
+    "Vịnh Hạ Long",
+    "\"Vịnh Hạ Long\"",
+    "(Vịnh Hạ Long)"
+   ]
   }
  },
  "6.08": {
@@ -849,7 +1066,13 @@
   },
   "quiz2": {
    "goc": "f48ae7",
-   "v": "Không đăng xuất thì người dùng máy sau đọc được thư của em."
+   "v": "Không đăng xuất thì người dùng máy sau đọc được thư của em.",
+   "q": "Dùng máy ở phòng máy chung, xong việc em phải?",
+   "op": [
+    "Đăng xuất",
+    "Để nguyên",
+    "Chỉ đóng tab đang mở"
+   ]
   }
  },
  "6.09": {
@@ -864,6 +1087,26 @@
   "quiz2": {
    "goc": "741777",
    "v": "Đây là chiêu lừa lấy mật khẩu. Không nơi trao thưởng nào cần mật khẩu của em."
+  },
+  "rules": {
+   "i": [
+    [
+     "cross",
+     "Không nháy liên kết lạ"
+    ],
+    [
+     "file",
+     "Không mở tệp đính kèm lạ"
+    ],
+    [
+     "users",
+     "Không hẹn gặp người chỉ quen qua mạng"
+    ],
+    [
+     "people",
+     "Hỏi người lớn khi nghi ngờ"
+    ]
+   ]
   }
  },
  "6.10": {
@@ -873,7 +1116,13 @@
   },
   "quiz2": {
    "goc": "ea3dce",
-   "v": "Từ khoá ngắn giúp nhìn là nhớ. Viết cả đoạn văn thì sơ đồ rối."
+   "v": "Từ khoá ngắn giúp nhìn là nhớ. Viết cả đoạn văn thì sơ đồ rối.",
+   "q": "Trên mỗi nhánh nên ghi gì?",
+   "op": [
+    "Cả đoạn văn",
+    "Từ khoá ngắn gọn",
+    "Chỉ đánh số thứ tự"
+   ]
   },
   "parts": {
    "goc": "51575e",
@@ -883,7 +1132,13 @@
  "6.11": {
   "quiz1": {
    "goc": "aac7d2",
-   "v": "Nút căn giữa luôn đặt chữ đúng giữa, dù em đổi cỡ chữ. Gõ phím cách thì sẽ lệch."
+   "v": "Nút căn giữa luôn đặt chữ đúng giữa, dù em đổi cỡ chữ. Gõ phím cách thì sẽ lệch.",
+   "q": "Căn giữa tiêu đề, cách nào *đúng*?",
+   "op": [
+    "Gõ nhiều phím cách",
+    "Nút căn giữa",
+    "Căn đều hai bên"
+   ]
   },
   "quiz2": {
    "goc": "56b207",
@@ -898,6 +1153,16 @@
   "quiz2": {
    "goc": "4c0a23",
    "v": "Merge Cells gộp các ô đang chọn thành một ô. Insert Above là chèn thêm hàng."
+  },
+  "edit": {
+   "x": "Trong thẻ Layout của bảng, em thêm hàng bằng Insert Above hoặc Below, thêm cột bằng Insert Left hoặc Right. Xoá bằng Delete, gộp ô bằng Merge Cells. Kéo đường biên để đổi độ rộng.",
+   "loi": "Trong thẻ Layout của bảng, em thêm hàng bằng Insert Above hoặc Below, thêm cột bằng Insert Left hoặc Right. Xoá bằng Delete, gộp ô bằng Merge Cells. Kéo đường biên để đổi độ rộng.",
+   "tm": [
+    1.24,
+    6.26,
+    7.0,
+    8.32
+   ]
   }
  },
  "6.13": {
@@ -932,7 +1197,13 @@
   },
   "quiz2": {
    "goc": "550f36",
-   "v": "Mỗi phần do một bạn làm nên phông, cỡ, lề khác nhau, cần chỉnh cho thống nhất rồi mới in."
+   "v": "Mỗi phần do một bạn làm nên phông, cỡ, lề khác nhau, cần chỉnh cho thống nhất rồi mới in.",
+   "q": "Gộp các tệp xong, việc cần làm tiếp là?",
+   "op": [
+    "In ngay",
+    "Đồng bộ định dạng",
+    "Đổi tên từng tệp gốc"
+   ]
   }
  },
  "7.01": {
@@ -942,7 +1213,13 @@
   },
   "quiz2": {
    "goc": "678ce6",
-   "v": "Nó nhận lệnh khi em chạm, đồng thời hiện hình cho em xem."
+   "v": "Nó nhận lệnh khi em chạm, đồng thời hiện hình cho em xem.",
+   "q": "Vì sao màn hình cảm ứng là thiết bị *vừa vào vừa ra*?",
+   "op": [
+    "Vì chỉ hiện hình, không nhận lệnh chạm",
+    "Vì vừa nhận lệnh chạm, vừa hiện hình",
+    "Vì vừa lưu dữ liệu, vừa xử lí phép tính"
+   ]
   }
  },
  "7.02": {
@@ -962,7 +1239,13 @@
   },
   "quiz2": {
    "goc": "da0c21",
-   "v": "Có bản sao ở nơi khác thì máy hỏng vẫn còn bài."
+   "v": "Có bản sao ở nơi khác thì máy hỏng vẫn còn bài.",
+   "q": "Việc nào giúp *không mất* bài khi máy hỏng?",
+   "op": [
+    "Đổi tên tệp",
+    "Sao lưu dữ liệu",
+    "Di chuyển tệp"
+   ]
   }
  },
  "7.04": {
@@ -1055,11 +1338,23 @@
  "7.09": {
   "quiz1": {
    "goc": "2b2525",
-   "v": "Merge & Center gộp các ô đã chọn rồi đặt chữ vào giữa. Hide là ẩn hàng, cột."
+   "v": "Merge & Center gộp các ô đã chọn rồi đặt chữ vào giữa. Wrap Text chỉ xuống dòng trong một ô.",
+   "q": "Muốn tiêu đề nằm giữa nhiều cột, em dùng?",
+   "op": [
+    "Wrap Text",
+    "Merge & Center",
+    "Number Format"
+   ]
   },
   "quiz2": {
    "goc": "a30672",
-   "v": "Định dạng chỉ đổi cách hiển thị, giá trị trong ô vẫn là 2,456."
+   "v": "Định dạng chỉ đổi cách hiển thị, giá trị trong ô vẫn là 2,456.",
+   "q": "Giảm số thập phân nên ô chứa 2,456 chỉ hiện 2,46. Máy dùng giá trị nào để tính?",
+   "op": [
+    "2,46",
+    "2,456",
+    "2,45"
+   ]
   }
  },
  "7.10": {
@@ -1069,7 +1364,13 @@
   },
   "quiz1": {
    "goc": "0b8b97",
-   "v": "Đường lưới chỉ hiện trên màn hình. Kẻ bằng Borders thì in ra mới có đường kẻ."
+   "v": "Đường lưới chỉ hiện trên màn hình. Kẻ bằng Borders thì in ra mới có đường kẻ.",
+   "q": "Muốn bảng in ra có đường kẻ, em dùng?",
+   "op": [
+    "Đường lưới mặc định",
+    "Borders",
+    "Fill Color"
+   ]
   },
   "quiz2": {
    "goc": "069773",
@@ -1083,21 +1384,45 @@
   },
   "quiz1": {
    "goc": "228a5e",
-   "v": "Trang tiêu đề cho người xem biết chủ đề và ai trình bày."
+   "v": "Trang tiêu đề cho người xem biết chủ đề và ai trình bày.",
+   "q": "Trang đầu tiên của bài trình chiếu thường là?",
+   "op": [
+    "Trang tiêu đề",
+    "Trang nội dung",
+    "Trang trống"
+   ]
   },
   "quiz2": {
    "goc": "cacb65",
-   "v": "Phím Tab lùi dòng vào thành ý nhỏ, Shift+Tab đưa ra thành ý lớn."
+   "v": "Phím Tab lùi dòng vào thành ý nhỏ, Shift+Tab đưa ra thành ý lớn.",
+   "q": "Biến một dòng thành *ý nhỏ*, em nhấn?",
+   "op": [
+    "Tab",
+    "Shift+Tab",
+    "Enter"
+   ]
   }
  },
  "7.12": {
   "quiz1": {
    "goc": "a98bfa",
-   "v": "Send to Back đưa ảnh xuống dưới nên chữ hiện ra. Bring to Front thì ảnh càng che."
+   "v": "Send to Back đưa ảnh xuống dưới nên chữ hiện ra. Bring to Front thì ảnh càng che.",
+   "q": "Ảnh đang che mất chữ, em chọn lệnh nào cho ảnh?",
+   "op": [
+    "Bring to Front",
+    "Send to Back",
+    "Rotate Right"
+   ]
   },
   "quiz2": {
    "goc": "7e607c",
-   "v": "Mỗi trang 5 đến 7 dòng ngắn để người xem kịp đọc mà vẫn nghe em nói."
+   "v": "Mỗi trang 5 đến 7 dòng ngắn để người xem kịp đọc mà vẫn nghe em nói.",
+   "q": "Mỗi trang chiếu nên có khoảng bao nhiêu dòng?",
+   "op": [
+    "5 đến 7 dòng",
+    "20 dòng",
+    "12 đến 15 dòng"
+   ]
   }
  },
  "7.13": {
@@ -1107,7 +1432,13 @@
   },
   "quiz2": {
    "goc": "70725b",
-   "v": "Hiệu ứng đơn giản giúp người xem chú ý vào nội dung."
+   "v": "Hiệu ứng đơn giản giúp người xem chú ý vào nội dung.",
+   "q": "Cách dùng hiệu ứng nào *hợp lí*?",
+   "op": [
+    "Mỗi dòng một hiệu ứng khác nhau",
+    "Đơn giản, đồng nhất",
+    "Đổi kiểu chuyển trang ở mỗi trang"
+   ]
   }
  },
  "7.14": {
@@ -1117,7 +1448,13 @@
   },
   "quiz2": {
    "goc": "a699fc",
-   "v": "Thấy là dừng ngay. Không thấy thì phải xét tới hết danh sách."
+   "v": "Thấy là dừng ngay. Không thấy thì phải xét tới hết danh sách.",
+   "q": "Thuật toán dừng khi nào?",
+   "op": [
+    "Chỉ khi hết danh sách",
+    "Khi tìm thấy hoặc hết danh sách",
+    "Chỉ khi tìm thấy"
+   ]
   }
  },
  "8.01": {
@@ -1143,11 +1480,23 @@
  "8.03": {
   "quiz1": {
    "goc": "0d45ab",
-   "v": "Dấu ngoặc kép buộc máy tìm đúng cả cụm từ, không tách rời từng từ."
+   "v": "Dấu ngoặc kép buộc máy tìm đúng cả cụm từ, không tách rời từng từ.",
+   "q": "Muốn tìm *đúng cụm từ* năng lượng tái tạo, em gõ?",
+   "op": [
+    "năng lượng tái tạo",
+    "\"năng lượng tái tạo\"",
+    "năng lượng -tái -tạo"
+   ]
   },
   "quiz2": {
    "goc": "da291c",
-   "v": "Ghi nguồn để tôn trọng tác giả và để người đọc kiểm tra lại được."
+   "v": "Ghi nguồn để tôn trọng tác giả và để người đọc kiểm tra lại được.",
+   "q": "Khi dùng thông tin từ một bài báo, em cần?",
+   "op": [
+    "Chép nguyên văn",
+    "Ghi rõ nguồn",
+    "Không ghi gì cả"
+   ]
   }
  },
  "8.04": {
@@ -1195,11 +1544,23 @@
  "8.07": {
   "quiz1": {
    "goc": "db5d70",
-   "v": "Biểu đồ đường cho thấy nhiệt độ lên xuống theo từng ngày. Biểu đồ tròn dùng cho tỉ lệ."
+   "v": "Biểu đồ đường cho thấy nhiệt độ lên xuống theo từng ngày. Biểu đồ tròn dùng cho tỉ lệ.",
+   "q": "Thể hiện nhiệt độ 7 ngày trong tuần, nên dùng biểu đồ nào?",
+   "op": [
+    "Biểu đồ tròn",
+    "Biểu đồ đường",
+    "Biểu đồ cột"
+   ]
   },
   "quiz2": {
    "goc": "2c6354",
-   "v": "Phải chọn vùng dữ liệu trước để phần mềm biết vẽ từ số liệu nào."
+   "v": "Phải chọn vùng dữ liệu trước để phần mềm biết vẽ từ số liệu nào.",
+   "q": "Bước đầu tiên khi tạo biểu đồ là?",
+   "op": [
+    "Chọn vùng dữ liệu",
+    "Sửa tiêu đề",
+    "Chọn dạng biểu đồ"
+   ]
   }
  },
  "8.08": {
@@ -1213,7 +1574,13 @@
   },
   "quiz2": {
    "goc": "a02365",
-   "v": "Phím Tab lùi dòng vào một cấp thành mục con. Enter chỉ tạo mục mới cùng cấp."
+   "v": "Phím Tab lùi dòng vào một cấp thành mục con. Enter chỉ tạo mục mới cùng cấp.",
+   "q": "Biến một dòng thành *mục con*, em nhấn?",
+   "op": [
+    "Tab",
+    "Enter",
+    "Shift+Tab"
+   ]
   }
  },
  "8.09": {
@@ -1223,17 +1590,44 @@
   },
   "quiz2": {
    "goc": "4947d5",
-   "v": "Nháy đúp vào lề dưới để mở chân trang. Sửa một lần, mọi trang đều đổi."
+   "v": "Nháy đúp vào lề dưới để mở chân trang. Sửa một lần, mọi trang đều đổi.",
+   "q": "Sửa nội dung chân trang, em làm gì?",
+   "op": [
+    "Nháy đúp vào lề dưới",
+    "Gõ lại từng trang",
+    "Nháy đúp vào phần thân trang"
+   ]
   }
  },
  "8.10": {
   "quiz1": {
    "goc": "42271a",
-   "v": "Nền tối cần chữ sáng để tương phản, người ngồi xa vẫn đọc được."
+   "v": "Nền tối cần chữ sáng để tương phản, người ngồi xa vẫn đọc được.",
+   "q": "Nền trang chiếu xanh đậm, chữ nên màu gì?",
+   "op": [
+    "Tím đậm",
+    "Trắng hoặc vàng nhạt",
+    "Xanh tím"
+   ]
   },
   "quiz2": {
    "goc": "6005e9",
-   "v": "Trang chiếu chỉ ghi ý chính, phần chi tiết để người thuyết trình nói."
+   "v": "Trang chiếu chỉ ghi ý chính, phần chi tiết để người thuyết trình nói.",
+   "q": "Nội dung trên trang chiếu nên viết thế nào?",
+   "op": [
+    "Chép nguyên đoạn văn",
+    "Cụm từ ngắn, mỗi dòng một ý",
+    "Đặt hết ý vào một dòng dài"
+   ]
+  },
+  "footer": {
+   "x": "Để thêm số trang và ngày giờ: vào Insert, chọn Header & Footer, đánh dấu Slide number, Date and time và Footer, gõ nội dung chân trang, rồi nháy Apply to All.",
+   "loi": "Để thêm số trang và ngày giờ: vào Insert, chọn Header & Footer, đánh dấu Slide number, Date and time và Footer, gõ nội dung chân trang, rồi nháy Apply to All.",
+   "tm": [
+    2.36,
+    3.8,
+    6.56
+   ]
   }
  },
  "8.11": {
@@ -1243,13 +1637,25 @@
   },
   "quiz2": {
    "goc": "672345",
-   "v": "Bản mẫu đặt sẵn màu, phông, bố cục nên không phải chỉnh từng trang."
+   "v": "Bản mẫu đặt sẵn màu, phông, bố cục nên không phải chỉnh từng trang.",
+   "q": "Lợi ích chính của bản mẫu là?",
+   "op": [
+    "Thêm nhiều hiệu ứng",
+    "Cả bài thống nhất, nhanh gọn",
+    "Tự viết sẵn nội dung bài"
+   ]
   }
  },
  "8.12": {
   "quiz1": {
    "goc": "f7c03c",
-   "v": "Viết thuật toán bằng ngôn ngữ lập trình thì máy tính mới hiểu và thực hiện được."
+   "v": "Viết thuật toán bằng ngôn ngữ lập trình thì máy tính mới hiểu và thực hiện được.",
+   "q": "Chương trình là gì?",
+   "op": [
+    "Ý tưởng trong đầu",
+    "Thuật toán viết bằng ngôn ngữ lập trình",
+    "Dãy bước viết bằng lời thường"
+   ]
   },
   "quiz2": {
    "goc": "cf3782",
@@ -1263,7 +1669,13 @@
   },
   "quiz1": {
    "goc": "e8602e",
-   "v": "Điểm số thay đổi trong lúc chơi nên phải lưu bằng biến. Hằng thì không đổi."
+   "v": "Điểm số thay đổi trong lúc chơi nên phải lưu bằng biến. Hằng thì không đổi.",
+   "q": "Điểm số trong trò chơi nên lưu bằng?",
+   "op": [
+    "Hằng",
+    "Biến",
+    "Biểu thức"
+   ]
   },
   "quiz2": {
    "goc": "cc0407",
@@ -1273,11 +1685,23 @@
  "8.16": {
   "quiz1": {
    "goc": "73e45e",
-   "v": "Lập trình viên trực tiếp làm ra phần mềm. Nghề khác chỉ dùng tin học để hỗ trợ."
+   "v": "Lập trình viên trực tiếp làm ra phần mềm. Nghề khác chỉ dùng tin học để hỗ trợ.",
+   "q": "Nghề nào *thuộc lĩnh vực tin học*?",
+   "op": [
+    "Lập trình viên",
+    "Kế toán viên",
+    "Kiến trúc sư"
+   ]
   },
   "quiz2": {
    "goc": "0c407c",
-   "v": "Khả năng học tin học không phụ thuộc giới tính."
+   "v": "Khả năng học tin học không phụ thuộc giới tính.",
+   "q": "Câu nào *đúng*?",
+   "op": [
+    "Nam luôn học giỏi tin học hơn nữ",
+    "Nam và nữ đều làm tin học giỏi",
+    "Nữ chỉ hợp việc tin học đơn giản"
+   ]
   }
  },
  "9.01": {
@@ -1293,7 +1717,13 @@
  "9.02": {
   "quiz1": {
    "goc": "cb9443",
-   "v": "Điểm chuẩn đổi theo từng năm. Thông tin năm 2019 đã cũ nên thiếu tính mới."
+   "v": "Điểm chuẩn đổi theo từng năm. Thông tin năm 2019 đã cũ nên thiếu tính mới.",
+   "q": "Điểm chuẩn năm 2019 vi phạm tiêu chí nào khi chọn trường năm nay?",
+   "op": [
+    "Tính mới",
+    "Tính đầy đủ",
+    "Tính chính xác"
+   ]
   },
   "quiz2": {
    "goc": "3b44cf",
@@ -1303,7 +1733,13 @@
  "9.03": {
   "quiz1": {
    "goc": "3d8cf6",
-   "v": "Rõ mục đích và yêu cầu thì mới chọn đúng từ khoá và biết kết quả nào hợp."
+   "v": "Rõ mục đích và yêu cầu thì mới chọn đúng từ khoá và biết kết quả nào hợp.",
+   "q": "Bước đầu tiên khi tìm kiếm thông tin là gì?",
+   "op": [
+    "Mở trợ lí AI",
+    "Xác định mục đích, yêu cầu",
+    "Gõ ngay từ khoá bất kì"
+   ]
   },
   "quiz2": {
    "goc": "9241ff",
@@ -1321,7 +1757,13 @@
   },
   "quiz2": {
    "goc": "b1f568",
-   "v": "Dùng bản bẻ khoá là dùng phần mềm mà không có quyền, tức là vi phạm bản quyền."
+   "v": "Dùng bản bẻ khoá là dùng phần mềm mà không có quyền, tức là vi phạm bản quyền.",
+   "q": "Dùng phần mềm bẻ khoá là vi phạm điều gì?",
+   "op": [
+    "Bản quyền",
+    "Quyền riêng tư",
+    "Không vi phạm"
+   ]
   }
  },
  "9.05": {
@@ -1331,13 +1773,46 @@
   },
   "quiz2": {
    "goc": "0cddc8",
-   "v": "Thí nghiệm chạy trên máy nên có sai cũng không gây nguy hiểm."
+   "v": "Thí nghiệm chạy trên máy nên có sai cũng không gây nguy hiểm.",
+   "q": "Lợi ích nào là của mô phỏng?",
+   "op": [
+    "Thí nghiệm nguy hiểm vẫn an toàn",
+    "Không cần học lí thuyết",
+    "Thay thế hoàn toàn thiết bị thật"
+   ]
+  },
+  "examples": {
+   "i": [
+    [
+     "bulb",
+     "Thí nghiệm vật lí ảo"
+    ],
+    [
+     "globe",
+     "Chuyển động các hành tinh"
+    ],
+    [
+     "gear",
+     "Lái xe, lái máy bay"
+    ],
+    [
+     "cloud",
+     "Dự báo thời tiết"
+    ]
+   ]
   }
  },
  "9.06": {
   "result": {
    "goc": "2fcbe8",
-   "x": "Kéo đỉnh kiểu gì đi nữa, tổng ba góc vẫn là 180°. Số đo không đổi, tính chất được kiểm chứng với mọi tam giác."
+   "x": "Kéo đỉnh kiểu gì đi nữa, tổng ba góc vẫn là 180°. Số đo không đổi, tính chất được kiểm chứng với mọi tam giác.",
+   "i": [
+    [
+     "check",
+     "Tổng ba góc luôn 180°",
+     "Kéo kiểu gì, tổng ba góc vẫn là 180°: tính chất được kiểm chứng"
+    ]
+   ]
   },
   "quiz1": {
    "goc": "20fcf3",
@@ -1345,7 +1820,13 @@
   },
   "quiz2": {
    "goc": "215185",
-   "v": "Mỗi vị trí kéo tới là một hình mới, nên kiểm tra được rất nhiều trường hợp."
+   "v": "Mỗi vị trí kéo tới là một hình mới, nên kiểm tra được rất nhiều trường hợp.",
+   "q": "Vì sao kéo đỉnh hình giúp kiểm chứng tính chất?",
+   "op": [
+    "Để hình đẹp hơn",
+    "Thử được nhiều trường hợp",
+    "Để số đo hiện chính xác hơn"
+   ]
   }
  },
  "9.07": {
@@ -1365,7 +1846,13 @@
   },
   "quiz1": {
    "goc": "3fd5f3",
-   "v": "Các nhánh đều mọc ra từ chủ đề trung tâm nên phải tạo nó trước."
+   "v": "Các nhánh đều mọc ra từ chủ đề trung tâm nên phải tạo nó trước.",
+   "q": "Bước đầu tiên khi tạo sơ đồ tư duy là?",
+   "op": [
+    "Chèn hình ảnh",
+    "Tạo chủ đề trung tâm",
+    "Thêm các nhánh con"
+   ]
   },
   "quiz2": {
    "goc": "b806ff",
@@ -1413,7 +1900,13 @@
   },
   "quiz2": {
    "goc": "ea8a6d",
-   "v": "Có ý tưởng và kịch bản thì mới biết cần quay gì, ghép thế nào."
+   "v": "Có ý tưởng và kịch bản thì mới biết cần quay gì, ghép thế nào.",
+   "q": "Bước đầu tiên khi làm video là gì?",
+   "op": [
+    "Chuẩn bị tư liệu",
+    "Lên ý tưởng, kịch bản",
+    "Thêm hiệu ứng"
+   ]
   },
   "myth": {
    "goc": "74128e",
@@ -1452,7 +1945,13 @@
   },
   "quiz2": {
    "goc": "f8280b",
-   "v": "Phần mềm nhớ chỗ để tệp. Dời tệp lung tung thì dự án không tìm thấy nữa."
+   "v": "Phần mềm nhớ chỗ để tệp. Dời tệp lung tung thì dự án không tìm thấy nữa.",
+   "q": "Vì sao nên gom tư liệu vào một thư mục?",
+   "op": [
+    "Giảm dung lượng gốc của tệp",
+    "Tránh mất liên kết tệp",
+    "Tăng độ phân giải cho video"
+   ]
   }
  },
  "9.11a": {
@@ -1476,7 +1975,13 @@
   },
   "quiz2": {
    "goc": "680c60",
-   "v": "Tách clip thành hai đoạn thì mới có chỗ ở giữa để đặt ảnh vào."
+   "v": "Tách clip thành hai đoạn thì mới có chỗ ở giữa để đặt ảnh vào.",
+   "q": "Muốn chèn một ảnh vào giữa clip, trước tiên cần?",
+   "op": [
+    "Split clip thành hai đoạn",
+    "Dùng Trim cắt ở giữa clip",
+    "Chỉnh Duration cho clip đó"
+   ]
   }
  },
  "9.12a": {
@@ -1578,7 +2083,13 @@
   },
   "quiz1": {
    "goc": "a84f28",
-   "v": "Lỗi lôgic không hiện thông báo, nên phải thử với nhiều bộ dữ liệu."
+   "v": "Lỗi lôgic không hiện thông báo, nên phải thử với nhiều bộ dữ liệu.",
+   "q": "Chương trình chạy không báo lỗi thì đã chắc chắn đúng?",
+   "op": [
+    "Đúng vậy",
+    "Chưa chắc, cần kiểm thử",
+    "Đúng, vì máy tự kiểm tra lôgic"
+   ]
   },
   "quiz2": {
    "goc": "974f94",
@@ -1596,7 +2107,13 @@
  "9.17": {
   "quiz1": {
    "goc": "8f6662",
-   "v": "Khoa học máy tính nghiên cứu thuật toán, trí tuệ nhân tạo. Ứng dụng tin học làm ra phần mềm, quản trị mạng."
+   "v": "Khoa học máy tính nghiên cứu thuật toán, trí tuệ nhân tạo. Ứng dụng tin học làm ra phần mềm, quản trị mạng.",
+   "q": "Nghiên cứu trí tuệ nhân tạo thuộc hướng nào?",
+   "op": [
+    "Khoa học máy tính",
+    "Ứng dụng tin học",
+    "Kĩ thuật điện tử"
+   ]
   },
   "quiz2": {
    "goc": "f3c36c",
@@ -1618,7 +2135,13 @@
   },
   "quiz2": {
    "goc": "ea8a13",
-   "v": "Dữ liệu là thứ máy lưu và xử lí, thông tin là ý nghĩa rút ra. Cùng số 37 có thể là nhiệt độ hay sĩ số lớp."
+   "v": "Dữ liệu là thứ máy lưu và xử lí, thông tin là ý nghĩa rút ra. Cùng số 37 có thể là nhiệt độ hay sĩ số lớp.",
+   "q": "Phát biểu nào đúng?",
+   "op": [
+    "Dữ liệu và thông tin là một",
+    "Thông tin là ý nghĩa của dữ liệu",
+    "Mỗi dữ liệu chỉ có một nghĩa duy nhất"
+   ]
   }
  },
  "10.02": {
@@ -1727,6 +2250,15 @@
   "quiz2": {
    "goc": "f41e43",
    "v": "1 + 1 = 2, viết trong hệ nhị phân là 10: viết 0 nhớ 1."
+  },
+  "myth": {
+   "i": [
+    [
+     "warning",
+     "Máy đổi sang thập phân để tính?",
+     "Không! Máy tính tính *trực tiếp* trên hệ nhị phân"
+    ]
+   ]
   }
  },
  "10.05": {
@@ -1740,7 +2272,13 @@
   },
   "repr": {
    "goc": "0c0339",
-   "x": "Chỉ cần 1 bit để biểu diễn dữ liệu lôgic: 1 là đúng, 0 là sai. Riêng Python coi số 0 là sai, mọi số khác 0 đều là đúng."
+   "x": "Chỉ cần 1 bit để biểu diễn dữ liệu lôgic: 1 là đúng, 0 là sai. Trong Python, số 0 là sai, mọi số khác 0 đều là đúng.",
+   "loi": "Chỉ cần 1 bit để biểu diễn dữ liệu lôgic: 1 là đúng, 0 là sai. Trong Python, số 0 là sai, mọi số khác 0 đều là đúng.",
+   "tm": [
+    0,
+    2.22,
+    3.96
+   ]
   },
   "quiz1": {
    "goc": "30b923",
@@ -1766,7 +2304,8 @@
      ".mp3",
      "Nén mất mát một phần, tệp nhỏ"
     ]
-   ]
+   ],
+   "h": "Không nén và nén mất mát"
   },
   "rgb": {
    "goc": "dc4f1e",
@@ -1792,7 +2331,13 @@
   },
   "quiz2": {
    "goc": "be299b",
-   "v": "Chạm giữ vào tệp thì hiện các nút sao chép, di chuyển, xoá."
+   "v": "Chạm giữ vào tệp thì hiện các nút sao chép, di chuyển, xoá.",
+   "q": "Muốn sao chép một tệp, em làm gì trước?",
+   "op": [
+    "Chạm giữ vào tệp",
+    "Bấm nút quay lại",
+    "Bấm nút tổng quan"
+   ]
   }
  },
  "10.08": {
@@ -1818,7 +2363,13 @@
  "10.10": {
   "quiz1": {
    "goc": "b20c58",
-   "v": "Google Translate nhận chữ gõ vào, giọng nói và tệp tải lên, không nhận thư giấy."
+   "v": "Google Translate nhận chữ gõ vào, giọng nói và tệp tài liệu, không nhận tệp nén .zip.",
+   "q": "Google Translate không nhập được bằng cách nào?",
+   "op": [
+    "Gõ văn bản",
+    "Nói qua micro",
+    "Tải tệp nén .zip"
+   ]
   },
   "quiz2": {
    "goc": "8b45b2",
@@ -1852,7 +2403,13 @@
   },
   "quiz2": {
    "goc": "b9d00a",
-   "v": "Stroke là đường viền, Fill là phần tô bên trong."
+   "v": "Stroke là đường viền, Fill là phần tô bên trong.",
+   "q": "Muốn đổi màu đường viền, em chỉnh mục nào?",
+   "op": [
+    "Fill",
+    "Stroke paint",
+    "Stroke style"
+   ]
   }
  },
  "10.14": {
@@ -1862,7 +2419,29 @@
   },
   "quiz2": {
    "goc": "14b3df",
-   "v": "Put on Path trong bảng chọn Text đặt chữ theo đường. Object to Path đổi hình khối thành đường."
+   "v": "Put on Path trong bảng chọn Text đặt chữ theo đường. Object to Path đổi hình khối thành đường.",
+   "q": "Lệnh nào đặt chữ chạy theo đường cong?",
+   "op": [
+    "Object to Path",
+    "Put on Path",
+    "Stroke to Path"
+   ]
+  },
+  "tool": {
+   "i": [
+    [
+     "op:+",
+     "Thêm, bớt điểm"
+    ],
+    [
+     "op:⇄",
+     "Gộp, tách điểm"
+    ],
+    [
+     "op:◆",
+     "Đổi trơn, góc"
+    ]
+   ]
   }
  },
  "10.15": {
@@ -2028,11 +2607,23 @@
   },
   "quiz1": {
    "goc": "16dc54",
-   "v": "while lặp tới khi điều kiện sai nên hợp khi chưa biết số lần. Biết trước số lần thì dùng for."
+   "v": "while lặp tới khi điều kiện sai nên hợp khi chưa biết số lần. Biết trước số lần thì dùng for.",
+   "q": "Khi nào nên dùng while thay cho for?",
+   "op": [
+    "Biết trước số lần lặp",
+    "Không biết trước số lần lặp",
+    "Khi không cần kiểm tra điều kiện"
+   ]
   },
   "quiz2": {
    "goc": "e2d66f",
-   "v": "Biến trong điều kiện phải thay đổi ở mỗi lượt, nếu không điều kiện đúng mãi."
+   "v": "Biến trong điều kiện phải thay đổi ở mỗi lượt, nếu không điều kiện đúng mãi.",
+   "q": "Làm sao tránh lặp vô hạn?",
+   "op": [
+    "Kiểm tra lại cú pháp trước khi chạy",
+    "Cập nhật biến để điều kiện sẽ sai",
+    "Gán lại giá trị đầu ở trong vòng lặp"
+   ]
   }
  },
  "10.22": {
@@ -2131,11 +2722,13 @@
   "builtin": {
    "goc": "9804de",
    "tm": [
-    2.1,
-    2.4,
+    1.92,
+    2.6,
     3.32,
-    3.68
-   ]
+    4.28
+   ],
+   "x": "Thật ra em đã dùng rất nhiều hàm dựng sẵn: print, input, len, int. Gọi hàm bằng tên hàm và cặp ngoặc, bên trong là các đối số.",
+   "loi": "Thật ra em đã dùng rất nhiều hàm dựng sẵn: print, input, len, int. Gọi hàm bằng tên hàm và cặp ngoặc, bên trong là các đối số."
   }
  },
  "10.27": {
@@ -2226,11 +2819,23 @@
   },
   "quiz1": {
    "goc": "409068",
-   "v": "Các giá trị đầu, cuối, rỗng hay bằng 0 dễ bị bỏ quên khi viết điều kiện."
+   "v": "Các giá trị đầu, cuối, rỗng hay bằng 0 dễ bị bỏ quên khi viết điều kiện.",
+   "q": "Vì sao phải thử dữ liệu vùng biên?",
+   "op": [
+    "Để tránh lỗi cú pháp khi gõ",
+    "Lỗi thường xuất hiện ở đó",
+    "Thay cho mọi bộ dữ liệu khác"
+   ]
   },
   "quiz2": {
    "goc": "c9ba11",
-   "v": "Chương trình dừng ở dòng đó để em xem từng biến. Tìm và sửa lỗi vẫn là việc của em."
+   "v": "Chương trình dừng ở dòng đó để em xem từng biến. Tìm và sửa lỗi vẫn là việc của em.",
+   "q": "Điểm dừng giúp em làm gì?",
+   "op": [
+    "Kiểm tra nhanh lỗi cú pháp",
+    "Xem giá trị biến tại một dòng",
+    "Bỏ qua dòng lệnh đang bị lỗi"
+   ]
   }
  },
  "10.31": {
@@ -2240,7 +2845,16 @@
   },
   "fact": {
    "goc": "6b1d7f",
-   "x": "Nhập n. Bắt đầu thử k = 2. Khi m còn lớn hơn 1, tìm ước nhỏ nhất k của m, in k, rồi chia m cho k và lặp lại. 60 phân tích thành 2, 2, 3, 5."
+   "x": "Nhập số n rồi gán cho m. Bắt đầu thử k = 2. Khi m còn lớn hơn 1, tìm ước nhỏ nhất k của m, in k, rồi chia m cho k và lặp lại. 60 phân tích thành 2, 2, 3, 5.",
+   "loi": "Nhập số n rồi gán cho m. Bắt đầu thử k = 2. Khi m còn lớn hơn 1, tìm ước nhỏ nhất k của m, in k, rồi chia m cho k và lặp lại. 60 phân tích thành 2, 2, 3, 5.",
+   "tm": [
+    0,
+    0.72,
+    2.53,
+    3.64,
+    4.89,
+    5.72
+   ]
   },
   "quad": {
    "goc": "16b111",
@@ -2252,7 +2866,19 @@
   },
   "myth": {
    "goc": "c0a007",
-   "x": "Nhiều bạn chỉ xét a khác 0. Nếu người dùng nhập a = 0, chương trình sẽ chia cho 0 và dừng với lỗi."
+   "x": "Nhiều bạn chỉ xét a khác 0. Nếu người dùng nhập a = 0, chương trình có thể in sai, hoặc chia cho 0 và dừng với lỗi.",
+   "loi": "Nhiều bạn chỉ xét a khác 0. Nếu người dùng nhập a = 0, chương trình có thể in sai, hoặc chia cho 0 và dừng với lỗi.",
+   "i": [
+    [
+     "warning",
+     "Chỉ xét a khác 0?",
+     "Quên *a = 0* thì in sai, hoặc chia cho 0 và dừng"
+    ]
+   ],
+   "tm": [
+    0,
+    1.54
+   ]
   },
   "quiz1": {
    "goc": "9eb174",
@@ -2286,13 +2912,25 @@
   },
   "quiz2": {
    "goc": "9220f8",
-   "v": "2100 chia hết cho 100 nhưng không chia hết cho 400 nên không nhuận."
+   "v": "2100 chia hết cho 100 nhưng không chia hết cho 400 nên không nhuận.",
+   "q": "Năm 2100 có phải năm nhuận?",
+   "op": [
+    "Có",
+    "Không",
+    "Chưa đủ dữ kiện"
+   ]
   }
  },
  "10.33": {
   "quiz1": {
    "goc": "739fc5",
-   "v": "Thiết kế là tạo hình ảnh đẹp và truyền được thông điệp, nên cần óc sáng tạo và mắt thẩm mĩ."
+   "v": "Thiết kế là tạo hình ảnh đẹp và truyền được thông điệp, nên cần óc sáng tạo và mắt thẩm mĩ.",
+   "q": "Kĩ năng nào quan trọng với nhà thiết kế đồ hoạ?",
+   "op": [
+    "Lắp ráp, sửa chữa phần cứng",
+    "Sáng tạo, cảm nhận cái đẹp",
+    "Cài đặt, quản trị mạng LAN"
+   ]
   },
   "quiz2": {
    "goc": "1293be",
@@ -2302,11 +2940,18 @@
  "10.34": {
   "quiz1": {
    "goc": "1f9b79",
-   "v": "Kiểm thử là chạy thử nhiều trường hợp để tìm lỗi trước khi chuyển giao."
+   "v": "Kiểm thử là chạy thử nhiều trường hợp để tìm lỗi trước khi chuyển giao.",
+   "q": "Công đoạn nào giúp tìm lỗi trước khi chuyển giao?"
   },
   "quiz2": {
    "goc": "3e755a",
-   "v": "Kĩ sư phần mềm phân tích, thiết kế hệ thống. Lập trình viên viết mã theo thiết kế."
+   "v": "Kĩ sư phần mềm phân tích, thiết kế hệ thống. Lập trình viên viết mã theo thiết kế.",
+   "q": "Ai phụ trách phân tích, thiết kế hệ thống?",
+   "op": [
+    "Lập trình viên",
+    "Kĩ sư phần mềm",
+    "Quản trị dự án"
+   ]
   }
  },
  "11.01": {
@@ -2320,7 +2965,13 @@
   },
   "quiz2": {
    "goc": "06943b",
-   "v": "Phần mềm gọi dịch vụ của hệ điều hành, rồi hệ điều hành mới điều khiển phần cứng."
+   "v": "Phần mềm gọi dịch vụ của hệ điều hành, rồi hệ điều hành mới điều khiển phần cứng.",
+   "q": "Phần mềm ứng dụng điều khiển phần cứng qua đâu?",
+   "op": [
+    "Trực tiếp",
+    "Hệ điều hành",
+    "Trình duyệt web"
+   ]
   }
  },
  "11.02": {
@@ -2330,7 +2981,13 @@
   },
   "quiz1": {
    "goc": "b1b733",
-   "v": "Hợp mảnh xếp các mảnh của tệp nằm liền nhau nên đầu đọc ít phải di chuyển. Check disk chỉ tìm và sửa lỗi."
+   "v": "Hợp mảnh xếp các mảnh của tệp nằm liền nhau nên đầu đọc ít phải di chuyển. Check disk chỉ tìm và sửa lỗi.",
+   "q": "Tiện ích nào giúp đọc tệp nhanh hơn?",
+   "op": [
+    "Check disk",
+    "Hợp mảnh",
+    "Sao lưu"
+   ]
   },
   "quiz2": {
    "goc": "a3e146",
@@ -2344,11 +3001,38 @@
   },
   "quiz2": {
    "goc": "74d273",
-   "v": "Google Docs mở ngay trong trình duyệt, không cần cài đặt."
+   "v": "Google Docs mở ngay trong trình duyệt, không cần cài đặt.",
+   "q": "Google Docs thuộc loại nào?",
+   "op": [
+    "Chạy trên Internet",
+    "Phải cài đặt",
+    "Phần mềm nguồn mở"
+   ]
   },
   "types": {
    "goc": "908cf4",
    "x": "Phần mềm thương mại phải mua và thường giữ kín mã. Phần mềm tự do cho em quyền dùng, sửa và chia sẻ, không chỉ là khỏi trả tiền. Phần mềm nguồn mở cung cấp mã nguồn để ai cũng xem và sửa được."
+  },
+  "gpl": {
+   "x": "Giấy phép GPL phổ biến nhất cho phần mềm nguồn mở: được sao chép, phân phối và sửa đổi, nhưng khi phân phối phải công bố mã nguồn phần đã sửa.",
+   "loi": "Giấy phép GPL phổ biến nhất cho phần mềm nguồn mở: được sao chép, phân phối và sửa đổi, nhưng khi phân phối phải công bố mã nguồn phần đã sửa.",
+   "i": [
+    [
+     "copyright",
+     "GNU GPL",
+     "Được sao chép, sửa đổi; khi phân phối phải *công bố* mã nguồn"
+    ]
+   ],
+   "tm": [
+    0
+   ]
+  },
+  "recap": {
+   "r": [
+    "Nguồn mở: *có mã nguồn*",
+    "GPL: phân phối phải *công bố*",
+    "Trực tuyến: *không cần cài*"
+   ]
   }
  },
  "11.04": {
@@ -2370,7 +3054,13 @@
   },
   "quiz2": {
    "goc": "92a3a7",
-   "v": "AND chỉ bằng 1 khi cả hai đều bằng 1."
+   "v": "AND chỉ bằng 1 khi cả hai đều bằng 1.",
+   "q": "Cổng nào chỉ cho ra 1 khi cả hai đầu vào đều bằng 1?",
+   "op": [
+    "AND",
+    "OR",
+    "NOT"
+   ]
   }
  },
  "11.05": {
@@ -2398,7 +3088,13 @@
   },
   "quiz2": {
    "goc": "bfdfe4",
-   "v": "Google Drive lưu tệp trên mạng. Paint và Notepad chạy trên máy."
+   "v": "Google Drive lưu tệp trên mạng. File Explorer quản lí tệp trên máy, còn Google Chrome là trình duyệt web.",
+   "q": "Đâu là dịch vụ lưu trữ đám mây?",
+   "op": [
+    "Google Drive",
+    "File Explorer",
+    "Google Chrome"
+   ]
   }
  },
  "11.07": {
@@ -2412,7 +3108,13 @@
   },
   "quiz1": {
    "goc": "f4a82d",
-   "v": "Nháy kép buộc máy tìm đúng nguyên cụm, không tách từng từ."
+   "v": "Nháy kép buộc máy tìm đúng nguyên cụm, không tách từng từ.",
+   "q": "Muốn tìm đúng một cụm từ, em làm gì?",
+   "op": [
+    "Viết hoa",
+    "Đặt trong nháy kép",
+    "Đặt trong ngoặc đơn"
+   ]
   },
   "quiz2": {
    "goc": "9b099b",
@@ -2422,17 +3124,35 @@
  "11.08": {
   "quiz1": {
    "goc": "5f8dab",
-   "v": "Nhãn như giấy nhớ, một thư dán được nhiều nhãn. Thư mục thì mỗi thư chỉ nằm một chỗ."
+   "v": "Nhãn như giấy nhớ, một thư dán được nhiều nhãn. Thư mục thì mỗi thư chỉ nằm một chỗ.",
+   "q": "Một thư có thể gắn mấy nhãn?",
+   "op": [
+    "Chỉ một",
+    "Nhiều nhãn",
+    "Tối đa hai"
+   ]
   },
   "quiz2": {
    "goc": "1ab775",
-   "v": "Chọn Bạn bè thì người ngoài không xem được. Công khai là ai cũng xem."
+   "v": "Chọn Bạn bè thì chỉ bạn bè xem được. Công khai là ai cũng xem, còn Chỉ mình tôi thì ẩn với tất cả.",
+   "q": "Em muốn người lạ không xem được ảnh, nhưng người quen trên Facebook vẫn xem được. Chọn gì?",
+   "op": [
+    "Công khai",
+    "Bạn bè",
+    "Chỉ mình tôi"
+   ]
   }
  },
  "11.09": {
   "quiz1": {
    "goc": "31a1f6",
-   "v": "Có mã OTP là kẻ gian lấy được tiền hoặc tài khoản. Ngân hàng không bao giờ hỏi mã này."
+   "v": "Có mã OTP là kẻ gian lấy được tiền hoặc tài khoản. Ngân hàng không bao giờ hỏi mã này.",
+   "q": "Có người gọi xin mã OTP, em làm gì?",
+   "op": [
+    "Đọc mã ngay",
+    "Không cung cấp",
+    "Chỉ đọc ba số đầu"
+   ]
   },
   "quiz2": {
    "goc": "f32c59",
@@ -2446,7 +3166,13 @@
   },
   "quiz2": {
    "goc": "317f59",
-   "v": "Phải thống kê dữ liệu mượn sách mới ra kết quả, đó là khai thác thông tin."
+   "v": "Phải thống kê dữ liệu mượn sách mới ra kết quả, đó là khai thác thông tin.",
+   "q": "Tìm sách mượn nhiều nhất năm là việc gì?",
+   "op": [
+    "Truy xuất dữ liệu",
+    "Khai thác thông tin",
+    "Cập nhật dữ liệu"
+   ]
   }
  },
  "11.11": {
@@ -2457,6 +3183,20 @@
   "quiz2": {
    "goc": "e76345",
    "v": "Điểm 15 không hợp lệ trên thang 10, nên dữ liệu không còn toàn vẹn."
+  },
+  "indep": {
+   "i": [
+    [
+     "cross",
+     "Phụ thuộc",
+     "Đổi cách lưu phải sửa phần mềm"
+    ],
+    [
+     "check",
+     "Độc lập",
+     "Phần mềm không phải sửa"
+    ]
+   ]
   }
  },
  "11.12": {
@@ -2550,7 +3290,13 @@
   },
   "quiz2": {
    "goc": "005f75",
-   "v": "HeidiSQL cho bấm chọn thay vì gõ lệnh. Dữ liệu vẫn do MySQL quản lí."
+   "v": "HeidiSQL cho bấm chọn thay vì gõ lệnh. Dữ liệu vẫn do MySQL quản lí.",
+   "q": "HeidiSQL giúp gì?",
+   "op": [
+    "Thay MySQL",
+    "Giao diện đồ hoạ",
+    "Chạy máy chủ SQL"
+   ]
   }
  },
  "11.18k": {
@@ -2578,7 +3324,13 @@
  "11.18u": {
   "quiz1": {
    "goc": "2b408d",
-   "v": "Tên nhạc sĩ lặp lại ở nhiều hàng, vừa tốn chỗ vừa dễ sai lệch."
+   "v": "Tên nhạc sĩ lặp lại ở nhiều hàng, vừa tốn chỗ vừa dễ sai lệch.",
+   "q": "Gộp một bảng gây ra vấn đề gì?",
+   "op": [
+    "Dư thừa dữ liệu",
+    "Mất quyền truy cập",
+    "Không sao lưu được"
+   ]
   },
   "quiz2": {
    "goc": "891f2f",
@@ -2610,7 +3362,13 @@
  "11.19u": {
   "quiz1": {
    "goc": "9147b2",
-   "v": "Kiểu này tự tạo mã mới không trùng, lại tìm nhanh."
+   "v": "Kiểu này tự tạo mã mới không trùng, lại tìm nhanh.",
+   "q": "Trường mã nhạc sĩ nên chọn kiểu gì?",
+   "op": [
+    "VARCHAR",
+    "INT tự tăng",
+    "FLOAT"
+   ]
   },
   "quiz2": {
    "goc": "f769ac",
@@ -2629,7 +3387,8 @@
   },
   "quiz2": {
    "goc": "9b5c5e",
-   "v": "Chế độ \"w\" để ghi, \"r\" để đọc. Chế độ \"x\" chỉ tạo tệp mới, báo lỗi nếu tệp đã có."
+   "v": "Chế độ \"w\" để ghi, \"r\" để đọc. Chế độ \"x\" chỉ tạo tệp mới, báo lỗi nếu tệp đã có.",
+   "q": "Mở tệp để ghi mới, xoá nội dung cũ, dùng chế độ nào?"
   }
  },
  "11.20u": {
@@ -2673,13 +3432,18 @@
  "11.22k": {
   "tip": {
    "goc": "1d85dc",
-   "x": "Mẹo nhỏ: đoạn mã trên so sánh bằng dấu > nên xếp giảm dần. Đổi thành dấu < thì xếp tăng dần.",
+   "x": "Mẹo nhỏ: đoạn mã ở phần 1 so sánh bằng dấu > nên xếp giảm dần. Đổi thành dấu < thì xếp tăng dần.",
    "i": [
     [
      "check",
      "Đổi > thành <",
      "Đang xếp *giảm dần*, đổi là thành *tăng dần*"
     ]
+   ],
+   "loi": "Mẹo nhỏ: đoạn mã ở phần 1 so sánh bằng dấu > nên xếp giảm dần. Đổi thành dấu < thì xếp tăng dần.",
+   "tm": [
+    0,
+    4.66
    ]
   },
   "quiz1": {
@@ -2702,11 +3466,18 @@
   },
   "quiz1": {
    "goc": "ef411d",
-   "v": "Khoá ngoài phải trỏ tới bản ghi có thật, nên chỉ lấy giá trị khoá chính đã có."
+   "v": "Khoá ngoài phải trỏ tới bản ghi có thật, nên chỉ lấy giá trị khoá chính đã có.",
+   "q": "Khoá ngoài nhận giá trị từ đâu?",
+   "op": [
+    "Gõ tự do",
+    "Khoá chính bảng tham chiếu",
+    "Khoá chính của cùng bảng"
+   ]
   },
   "quiz2": {
    "goc": "cb77f4",
-   "v": "Xoá đi thì bản nhạc trỏ tới nhạc sĩ không tồn tại, nên hệ quản trị chặn lại."
+   "v": "Xoá đi thì bản nhạc trỏ tới nhạc sĩ không tồn tại, nên hệ quản trị chặn lại.",
+   "q": "Mặc định, xoá nhạc sĩ còn bản nhạc tham chiếu thì?"
   }
  },
  "11.23k": {
@@ -2798,15 +3569,41 @@
  "11.24u": {
   "backup": {
    "goc": "5fb5a3",
-   "x": "Sao lưu: chọn cơ sở dữ liệu, chọn xuất ra tệp .sql, đánh dấu các tuỳ chọn xoá đối tượng cũ và chèn dữ liệu."
+   "x": "Sao lưu: chọn cơ sở dữ liệu, chọn xuất ra tệp .sql, đánh dấu các tuỳ chọn xoá đối tượng cũ và chèn dữ liệu.",
+   "i": [
+    [
+     "mouse",
+     "Chọn cơ sở dữ liệu"
+    ],
+    [
+     "file",
+     "Xuất ra tệp .sql"
+    ],
+    [
+     "check",
+     "Chọn Drop, Create, Insert"
+    ]
+   ]
   },
   "quiz1": {
    "goc": "efb64e",
-   "v": "Tệp .sql chứa các lệnh tạo bảng và chèn dữ liệu, chạy lại là có đủ như cũ."
+   "v": "Tệp .sql chứa các lệnh tạo bảng và chèn dữ liệu, chạy lại là có đủ như cũ.",
+   "q": "Tệp sao lưu chứa gì?",
+   "op": [
+    "Các bảng tính Excel",
+    "Các câu lệnh SQL",
+    "Các đoạn mã Python"
+   ]
   },
   "quiz2": {
    "goc": "bbe6c2",
-   "v": "Load SQL file nạp tệp sao lưu vào cửa sổ truy vấn để chạy. Export là chiều ngược lại."
+   "v": "Load SQL file nạp tệp sao lưu vào cửa sổ truy vấn để chạy. Export là chiều ngược lại.",
+   "q": "Phục hồi dùng lệnh nào?",
+   "op": [
+    "Load SQL file",
+    "Save SQL file",
+    "Export"
+   ]
   }
  },
  "11.25k": {
@@ -2858,7 +3655,13 @@
   },
   "quiz2": {
    "goc": "a98f95",
-   "v": "Ảnh bitmap là lưới điểm ảnh, mỗi điểm một màu. Đường cong là của ảnh vectơ."
+   "v": "Ảnh bitmap là lưới điểm ảnh, mỗi điểm một màu. Đường cong là của ảnh vectơ.",
+   "q": "Ảnh bitmap gồm những gì?",
+   "op": [
+    "Các điểm ảnh",
+    "Các đường cong",
+    "Các khung hình"
+   ]
   }
  },
  "11.26k": {
@@ -2946,7 +3749,13 @@
   },
   "quiz2": {
    "goc": "98e22f",
-   "v": "Loop forever là lặp mãi. Delay là thời gian giữa các khung."
+   "v": "Loop forever là lặp mãi. Delay là thời gian giữa các khung, As animation bật chế độ ảnh động.",
+   "q": "Muốn ảnh động lặp mãi, chọn gì?",
+   "op": [
+    "Delay",
+    "Loop forever",
+    "As animation"
+   ]
   }
  },
  "11.29k": {
@@ -2998,11 +3807,23 @@
  "11.30u": {
   "quiz1": {
    "goc": "c657fc",
-   "v": "Fade Out làm tiếng nhỏ dần rồi tắt. Crop để cắt hình, Zoom để phóng to."
+   "v": "Fade Out làm tiếng nhỏ dần rồi tắt. Fade In là to dần lên, Mute là tắt hẳn ngay.",
+   "q": "Nhạc nhỏ dần về cuối là hiệu ứng gì?",
+   "op": [
+    "Fade Out",
+    "Fade In",
+    "Mute"
+   ]
   },
   "quiz2": {
    "goc": "4789cf",
-   "v": "Phụ đề phải hiện đúng lúc nhân vật nói thì người xem mới theo kịp."
+   "v": "Phụ đề phải hiện đúng lúc nhân vật nói thì người xem mới theo kịp.",
+   "q": "Phụ đề cần khớp với gì?",
+   "op": [
+    "Kích thước khung hình",
+    "Thời gian phân cảnh",
+    "Thứ tự tệp tư liệu"
+   ]
   }
  },
  "11.31k": {
@@ -3030,11 +3851,23 @@
  "11.31u": {
   "quiz1": {
    "goc": "165cf5",
-   "v": "Có kịch bản thì mới biết cần cảnh nào, lời nào, nhạc nào."
+   "v": "Có kịch bản thì mới biết cần cảnh nào, lời nào, nhạc nào.",
+   "q": "Việc đầu tiên khi làm phim hoạt hình?",
+   "op": [
+    "Tìm, vẽ ảnh",
+    "Viết kịch bản",
+    "Ghi âm lời thoại"
+   ]
   },
   "quiz2": {
    "goc": "c32b5e",
-   "v": "Record Narration là ghi lời thuyết minh. Fade Out làm nhỏ dần âm thanh."
+   "v": "Record Narration là ghi lời thuyết minh. Fade Out làm nhỏ dần âm thanh.",
+   "q": "Lệnh nào ghi âm lời thoại?",
+   "op": [
+    "Record Narration",
+    "Fade Out",
+    "Noise Reduction"
+   ]
   }
  },
  "12.01": {
@@ -3050,11 +3883,23 @@
  "12.02": {
   "quiz1": {
    "goc": "af5fbf",
-   "v": "AI nhận ra giao dịch bất thường trong hàng triệu giao dịch."
+   "v": "AI nhận ra giao dịch bất thường trong hàng triệu giao dịch.",
+   "q": "AI giúp ngân hàng việc gì?",
+   "op": [
+    "Chẩn đoán ảnh y học",
+    "Phát hiện gian lận",
+    "Điều khiển xe tự lái"
+   ]
   },
   "quiz2": {
    "goc": "31c19d",
-   "v": "AI cần thu thập nhiều dữ liệu cá nhân nên dễ xâm phạm riêng tư."
+   "v": "AI cần thu thập nhiều dữ liệu cá nhân nên dễ xâm phạm riêng tư.",
+   "q": "Đâu là một cảnh báo về AI?",
+   "op": [
+    "Không đọc được chữ",
+    "Xâm phạm riêng tư",
+    "Không tạo được ảnh"
+   ]
   }
  },
  "12.03": {
@@ -3070,7 +3915,13 @@
  "12.04": {
   "quiz1": {
    "goc": "946a08",
-   "v": "IP lo địa chỉ và dẫn đường gói tin. TCP lo dữ liệu đủ và đúng thứ tự, HDMI chỉ là cổng kết nối."
+   "v": "IP lo địa chỉ và dẫn đường gói tin. TCP lo dữ liệu đủ và đúng thứ tự, HTTP dùng để xem trang web.",
+   "q": "Giao thức nào lo định tuyến gói tin?",
+   "op": [
+    "IP",
+    "TCP",
+    "HTTP"
+   ]
   },
   "quiz2": {
    "goc": "df030c",
@@ -3084,7 +3935,13 @@
   },
   "quiz2": {
    "goc": "bafff1",
-   "v": "Chế độ Private cho các máy trong lớp nhìn thấy nhau. Public ẩn máy để an toàn ở nơi công cộng."
+   "v": "Chế độ Private cho các máy trong lớp nhìn thấy nhau. Public ẩn máy để an toàn ở nơi công cộng.",
+   "q": "Chia sẻ trong lớp nên chọn chế độ mạng nào?",
+   "op": [
+    "Public",
+    "Private",
+    "Guest"
+   ]
   }
  },
  "12.06": {
@@ -3116,7 +3973,13 @@
   },
   "quiz2": {
    "goc": "ac78fd",
-   "v": "Thẻ <br/> chỉ có một thẻ, không bao quanh nội dung nào."
+   "v": "Thẻ <br/> chỉ có một thẻ, không bao quanh nội dung nào.",
+   "q": "Thẻ <br/> thuộc loại nào?",
+   "op": [
+    "Thẻ đôi",
+    "Thẻ đơn",
+    "Thẻ đóng"
+   ]
   }
  },
  "12.08": {
@@ -3206,7 +4069,13 @@
   },
   "quiz1": {
    "goc": "36d7b6",
-   "v": "Mọi trang cùng liên kết tới một tệp CSS, sửa tệp đó là cả trăm trang đổi theo."
+   "v": "Mọi trang cùng liên kết tới một tệp CSS, sửa tệp đó là cả trăm trang đổi theo.",
+   "q": "Đổi màu tiêu đề cả trăm trang, nên dùng?",
+   "op": [
+    "CSS trực tiếp",
+    "CSS ngoài",
+    "CSS trong"
+   ]
   },
   "quiz2": {
    "goc": "93cdc7",
@@ -3221,6 +4090,20 @@
   "quiz2": {
    "goc": "b1fe32",
    "v": "Hai mẫu cùng bộ chọn thì mẫu viết sau ghi đè mẫu viết trước."
+  },
+  "inherit": {
+   "x": "CSS có tính kế thừa: nhiều thuộc tính chữ của phần tử cha tự áp dụng cho con cháu của nó, trừ khi con cháu có mẫu riêng ghi đè.",
+   "loi": "CSS có tính kế thừa: nhiều thuộc tính chữ của phần tử cha tự áp dụng cho con cháu của nó, trừ khi con cháu có mẫu riêng ghi đè.",
+   "i": [
+    [
+     "tree",
+     "Kế thừa",
+     "Nhiều thuộc tính chữ của *cha* tự áp dụng cho con, cháu"
+    ]
+   ],
+   "tm": [
+    0
+   ]
   }
  },
  "12.15": {
@@ -3300,17 +4183,35 @@
   },
   "quiz2": {
    "goc": "f79db9",
-   "v": "Mặc định các div xếp dọc. Đặt display: flex thì các khối con nằm cùng một hàng."
+   "v": "Mặc định các div xếp dọc. Đặt display: flex thì các khối con nằm cùng một hàng.",
+   "q": "Xếp các div trên một hàng dùng?",
+   "op": [
+    "display: flex",
+    "display: block",
+    "margin: 0 auto"
+   ]
   }
  },
  "12.19": {
   "quiz1": {
    "goc": "3f2309",
-   "v": "Khôi phục dữ liệu làm bằng phần mềm chuyên dụng, cùng nhóm với cài đặt và diệt virus."
+   "v": "Khôi phục dữ liệu làm bằng phần mềm chuyên dụng, cùng nhóm với cài đặt và diệt virus.",
+   "q": "Khôi phục dữ liệu bị mất thuộc nhóm việc nào?",
+   "op": [
+    "Phần cứng",
+    "Phần mềm",
+    "Mạng"
+   ]
   },
   "quiz2": {
    "goc": "437f34",
-   "v": "Phải hỏi và nghe rõ khách mô tả lỗi thì mới sửa đúng chỗ hỏng."
+   "v": "Phải hỏi và nghe rõ khách mô tả lỗi thì mới sửa đúng chỗ hỏng.",
+   "q": "Kĩ năng nào cần khi tiếp khách?",
+   "op": [
+    "Giao tiếp",
+    "Lắp linh kiện",
+    "Cài phần mềm"
+   ]
   }
  },
  "12.20": {
@@ -3320,13 +4221,25 @@
   },
   "quiz2": {
    "goc": "7cbbaf",
-   "v": "Càng nhiều thiết bị và dịch vụ lên mạng thì càng cần người vận hành, bảo vệ."
+   "v": "Càng nhiều thiết bị và dịch vụ lên mạng thì càng cần người vận hành, bảo vệ.",
+   "q": "Lí do nhu cầu nhân lực tăng?",
+   "op": [
+    "Máy tính tự sửa lỗi",
+    "Bùng nổ IoT, đám mây",
+    "Phần mềm tự chặn tin tặc"
+   ]
   }
  },
  "12.21": {
   "quiz1": {
    "goc": "c843fc",
-   "v": "Bệnh án là hồ sơ của người bệnh nên thuộc ngành y tế."
+   "v": "Trong sản xuất, chuyên viên CNTT vận hành hệ thống tự động và thiết bị IoT tại nhà máy.",
+   "q": "Vận hành dây chuyền tự động thuộc ngành nào?",
+   "op": [
+    "Sản xuất",
+    "Ngân hàng",
+    "Giáo dục"
+   ]
   },
   "quiz2": {
    "goc": "bb8de2",
@@ -3340,11 +4253,23 @@
   },
   "quiz1": {
    "goc": "7fe156",
-   "v": "Repeater nhận tín hiệu yếu rồi khuếch đại để truyền xa hơn."
+   "v": "Repeater nhận tín hiệu yếu rồi khuếch đại để truyền xa hơn.",
+   "q": "Thiết bị khuếch đại tín hiệu để đi xa?",
+   "op": [
+    "Repeater",
+    "Router",
+    "Server"
+   ]
   },
   "quiz2": {
    "goc": "e06da9",
-   "v": "Switch nhớ địa chỉ MAC của máy ở từng cổng, nên gửi đúng cổng cần nhận."
+   "v": "Switch nhớ địa chỉ MAC của máy ở từng cổng, nên gửi đúng cổng cần nhận.",
+   "q": "Switch dựa vào gì để gửi đúng cổng?",
+   "op": [
+    "Địa chỉ MAC",
+    "Tên máy",
+    "Tên miền"
+   ]
   }
  },
  "12.22u": {
@@ -3354,7 +4279,13 @@
   },
   "quiz1": {
    "goc": "83b60c",
-   "v": "HDMI truyền cả hình và tiếng. VGA chỉ truyền hình."
+   "v": "HDMI truyền cả hình và tiếng. VGA chỉ truyền hình.",
+   "q": "Cổng truyền cả hình và tiếng?",
+   "op": [
+    "VGA",
+    "HDMI",
+    "Cổng LAN"
+   ]
   },
   "quiz2": {
    "goc": "d3ef34",
@@ -3372,7 +4303,22 @@
   },
   "quiz2": {
    "goc": "c88e38",
-   "v": "Giữa biển không có cáp và trạm phát sóng, chỉ có vệ tinh phủ tới."
+   "v": "Giữa biển không có cáp và trạm phát sóng, chỉ có vệ tinh phủ tới.",
+   "q": "Tàu ngoài khơi kết nối Internet bằng?",
+   "op": [
+    "Vệ tinh",
+    "Cáp xoắn",
+    "Cáp quang"
+   ]
+  },
+  "wireless": {
+   "x": "Đường truyền không dây gồm mạng vệ tinh phủ sóng cả vùng biển, vùng núi; mạng thông tin di động số bắt đầu từ chuẩn GSM; và Wi-Fi phủ sóng trong nhà, trường học.",
+   "loi": "Đường truyền không dây gồm mạng vệ tinh phủ sóng cả vùng biển, vùng núi; mạng thông tin di động số bắt đầu từ chuẩn GSM; và Wi-Fi phủ sóng trong nhà, trường học.",
+   "tm": [
+    0,
+    3.82,
+    6.1
+   ]
   }
  },
  "12.23u": {
@@ -3382,7 +4328,21 @@
   },
   "quiz2": {
    "goc": "fefd0f",
-   "v": "Biết web làm gì, cho ai xem thì mới chọn được bố cục và màu sắc."
+   "v": "Biết web làm gì, cho ai xem thì mới chọn được bố cục và màu sắc.",
+   "q": "Bước đầu tiên chuẩn bị làm web?",
+   "op": [
+    "Chọn màu",
+    "Định hình ý tưởng",
+    "Chuẩn bị tư liệu"
+   ]
+  },
+  "fonts": {
+   "x": "Nên dùng phông chữ không chân, Sans Serif, cho nội dung vì dễ đọc trên màn hình. Phông có chân, Serif, thường hợp với tiêu đề cỡ lớn. Bảng màu nên ít màu, hài hoà.",
+   "loi": "Nên dùng phông chữ không chân, Sans Serif, cho nội dung vì dễ đọc trên màn hình. Phông có chân, Serif, thường hợp với tiêu đề cỡ lớn. Bảng màu nên ít màu, hài hoà.",
+   "tm": [
+    0,
+    4.0
+   ]
   }
  },
  "12.24k": {
@@ -3410,7 +4370,13 @@
   },
   "quiz2": {
    "goc": "6055a3",
-   "v": "Điện thoại và máy tính hiển thị khác nhau, nên phải xem trước trên từng loại."
+   "v": "Điện thoại và máy tính hiển thị khác nhau, nên phải xem trước trên từng loại.",
+   "q": "Trước khi công bố nên làm gì?",
+   "op": [
+    "Viết thêm mã nguồn HTML",
+    "Xem trước nhiều thiết bị",
+    "Đổi tên tệp"
+   ]
   }
  },
  "12.25k": {
@@ -3472,21 +4438,45 @@
   },
   "quiz1": {
    "goc": "cfb602",
-   "v": "Mỗi bước bỏ đi một nửa nên chỉ cần khoảng 30 bước. Tìm tuần tự có thể tới 1 tỉ bước."
+   "v": "Mỗi bước bỏ đi một nửa nên chỉ cần khoảng 30 bước. Tìm tuần tự có thể tới 1 tỉ bước.",
+   "q": "Tìm trong 1 tỉ phần tử đã sắp xếp, nhanh nhất?",
+   "op": [
+    "Tìm tuần tự",
+    "Tìm nhị phân",
+    "Tìm ngẫu nhiên"
+   ]
   },
   "quiz2": {
    "goc": "aba880",
-   "v": "Dữ liệu quá lớn thì phải chia cho nhiều máy cùng xử lí."
+   "v": "Dữ liệu quá lớn thì phải chia cho nhiều máy cùng xử lí.",
+   "q": "Dữ liệu lớn cần loại hệ thống nào?",
+   "op": [
+    "Một máy bàn",
+    "Hệ thống phân tán",
+    "Hệ thống nhúng"
+   ]
   }
  },
  "12.27u": {
   "quiz1": {
    "goc": "64e0ed",
-   "v": "Google Forms tạo biểu mẫu rồi nhúng vào trang. Google Drive để lưu tệp."
+   "v": "Google Forms tạo biểu mẫu rồi nhúng vào trang. Google Drive để lưu tệp.",
+   "q": "Biểu mẫu được tạo bằng ứng dụng nào?",
+   "op": [
+    "Google Forms",
+    "Google Slides",
+    "Google Drive"
+   ]
   },
   "quiz2": {
    "goc": "9f65f6",
-   "v": "Bản tóm tắt nằm trong tab Câu trả lời của Google Forms, có sẵn biểu đồ."
+   "v": "Bản tóm tắt nằm trong tab Câu trả lời của Google Forms, có sẵn biểu đồ.",
+   "q": "Xem biểu đồ thống kê phản hồi ở đâu?",
+   "op": [
+    "Bản tóm tắt",
+    "Tab Cài đặt",
+    "Bản xem trước"
+   ]
   }
  },
  "12.28k": {
@@ -3496,31 +4486,67 @@
   },
   "quiz1": {
    "goc": "70b033",
-   "v": "Power Query thêm được cột điều kiện, đổi số tuổi thành nhóm tuổi."
+   "v": "Power Query thêm được cột điều kiện, đổi số tuổi thành nhóm tuổi.",
+   "q": "Tạo cột Nhóm tuổi từ Số tuổi dùng công cụ nào?",
+   "op": [
+    "Power Query",
+    "PivotChart",
+    "Sort & Filter"
+   ]
   },
   "quiz2": {
    "goc": "3aa732",
-   "v": "Nhóm đông luôn có số lượng lớn hơn, nên phải so theo phần trăm mới công bằng."
+   "v": "Nhóm đông luôn có số lượng lớn hơn, nên phải so theo phần trăm mới công bằng.",
+   "q": "Các nhóm chênh lệch số khách, nên so sánh bằng?",
+   "op": [
+    "Số lượng",
+    "Phần trăm",
+    "Tổng luỹ kế"
+   ]
   }
  },
  "12.28u": {
   "quiz1": {
    "goc": "7e8e50",
-   "v": "Trang con đổ dọc theo trang cha. Các trang cùng cấp mới nằm ngang trên thanh điều hướng."
+   "v": "Trang con đổ dọc theo trang cha. Các trang cùng cấp mới nằm ngang trên thanh điều hướng.",
+   "q": "Muốn bảng chọn trải ngang, tạo trang thế nào?",
+   "op": [
+    "Trang con lồng nhau",
+    "Trang cùng cấp trang chủ",
+    "Trang ẩn khỏi bảng chọn"
+   ]
   },
   "quiz2": {
    "goc": "d70a10",
-   "v": "Mẫu giao diện quy định màu và phông chung, đổi một lần là cả website đổi theo."
+   "v": "Mẫu giao diện quy định màu và phông chung, đổi một lần là cả website đổi theo.",
+   "q": "Đổi màu và phông cả website nhanh nhất?",
+   "op": [
+    "Sửa từng trang",
+    "Đổi mẫu giao diện",
+    "Đổi bố cục trang"
+   ]
   }
  },
  "12.29k": {
   "quiz1": {
    "goc": "260670",
-   "v": "Bay trong buồng lái ảo thì sai cũng không ai bị thương, lại đỡ tốn nhiên liệu."
+   "v": "Bay trong buồng lái ảo thì sai cũng không ai bị thương, lại đỡ tốn nhiên liệu.",
+   "q": "Tập xử lí bão trong buồng lái ảo có lợi gì?",
+   "op": [
+    "Giảm rủi ro",
+    "Thay hẳn bay thật",
+    "Loại bỏ mọi sai số"
+   ]
   },
   "quiz2": {
    "goc": "0efb27",
-   "v": "Máy tính dựng mô hình khí quyển rồi chạy thử để đoán thời tiết những ngày tới."
+   "v": "Máy tính dựng mô hình khí quyển rồi chạy thử để đoán thời tiết những ngày tới.",
+   "q": "Đâu là một ứng dụng mô phỏng?",
+   "op": [
+    "Dự báo thời tiết",
+    "Lưu trữ đám mây",
+    "Quản lí thư viện"
+   ]
   }
  },
  "12.30k": {
@@ -3530,7 +4556,13 @@
   },
   "quiz2": {
    "goc": "c425bd",
-   "v": "Đổi thông số rồi quan sát mới thấy quy luật, đó là mục đích của mô phỏng."
+   "v": "Đổi thông số rồi quan sát mới thấy quy luật, đó là mục đích của mô phỏng.",
+   "q": "Học với mô phỏng, sau khi đổi thông số em làm gì?",
+   "op": [
+    "Đặt lại mặc định",
+    "Quan sát kết quả",
+    "Mở mô phỏng khác"
+   ]
   }
  }
 }

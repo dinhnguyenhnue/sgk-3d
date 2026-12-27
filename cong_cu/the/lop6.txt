@@ -22,7 +22,7 @@
 6.02/4.2=Tính một triệu lần vẫn ra đúng như lần đầu.
 6.02+bang=Người và máy làm cùng bốn việc#Hoạt động|Con người|Máy tính#Thu nhận|mắt, tai, tay|bàn phím, chuột, micro#Xử lí|bộ não|CPU#Lưu trữ|trí nhớ, sổ tay|RAM, ổ đĩa#Truyền|lời nói, cử chỉ|màn hình, loa, máy in
 6.02+thu=Kể một việc em làm sáng nay và tách nó ra đủ bốn hoạt động.
-6.02+nham=Bấm máy tính cầm tay là máy tự nghĩ ra đáp số.|Máy chạy đúng chương trình người ta viết sẵn cho phép cộng, phép chia.
+6.02+nham=Máy tính làm chính xác nên kết quả lúc nào cũng đúng.|Máy chỉ tính theo số em nhập. Nhập sai số thì kết quả vẫn sai.
 6.03/1.1=Dãy 0 đến 7 chia làm hai nửa, số 4 nằm bên phải.
 6.03/1.2=Còn 4, 5, 6, 7. Chia tiếp thì số 4 nằm bên trái.
 6.03/1.3=Còn 4 và 5. Số 4 nằm bên trái. Ghép lại được 100.
@@ -56,6 +56,8 @@
 6.04/6.3=Có loại vừa cắm dây được, vừa bắt sóng được.
 6.04/8.2=Mượn máy ở quầy rồi ngồi đâu đọc cũng được.
 6.04/9.1=Mất Internet chỉ là mất đường ra thế giới.
+6.04/4.6=Chính là máy tính, điện thoại của em.
+6.04/8.3=Mang máy tính xách tay ra sân trường mà không cần kéo dây mạng.
 6.04+bang=Hộp nào làm việc gì#Thiết bị|Nhiệm vụ#Modem|đưa Internet từ nhà mạng vào nhà#Router|dẫn đường giữa mạng nhà và Internet#Switch|nối nhiều máy bằng dây#Access point|phát sóng Wi-Fi#Máy tính, điện thoại|nơi em gửi và nhận dữ liệu
 6.04+thu=Nhìn hộp mạng ở nhà: đếm cổng cắm, tìm sợi cáp đi ra ngoài nhà, xem đèn nào nháy.
 6.04+nham=Có sóng Wi-Fi là có Internet.|Wi-Fi chỉ nối máy với hộp trong nhà. Đường ra ngoài hỏng thì sóng vẫn đầy mà không vào được trang nào.
@@ -75,8 +77,8 @@
 6.06/5.3=Tra từ điển, xem thời sự cũng làm tương tự.
 6.06+bang=Gọi cho đúng tên#Từ|Là gì#Trang web|một trang có chữ, hình, liên kết#Website|nhiều trang web chung một địa chỉ gốc#Trang chủ|trang mở ra đầu tiên#Địa chỉ website|ví dụ vtv.vn#Trình duyệt|phần mềm để xem trang web
 6.06+thu=Mở trang chủ của một tờ báo rồi đi qua năm liên kết liên tiếp. Ghi lại em dừng ở đâu.
-6.06+nham=Internet và Web là một.|Internet là đường sá. Web là một loại xe chạy trên đường đó, bên cạnh thư điện tử, gọi video.
-6.07/3.1=Gõ địa chỉ máy tìm kiếm hoặc gõ thẳng vào ô địa chỉ.
+6.06+nham=Trang web và website là một.|Trang web là một trang đơn lẻ. Website là tập hợp nhiều trang web liên quan có chung một địa chỉ gốc.
+6.07/3.1=Gõ địa chỉ máy tìm kiếm hoặc gõ thẳng từ khoá vào ô địa chỉ.
 6.07/3.2=Ít từ, đúng ý, không cần viết thành câu.
 6.07/3.3=Đọc tiêu đề, địa chỉ và dòng mô tả.
 6.07/3.4=Chưa đúng ý thì quay lại, đổi từ khoá.
@@ -101,9 +103,10 @@
 6.09/4.1=Rê chuột lên xem địa chỉ thật trước đã.
 6.09/4.3=Ảnh và tên trên mạng có thể là giả.
 6.09/4.4=Chụp lại màn hình rồi đưa cho người lớn xem.
+6.09/2.4=Không gửi ảnh riêng tư của em và gia đình cho người lạ.
 6.09+bang=Thấy gì thì làm gì#Dấu hiệu|Em làm#Báo trúng thưởng, giục làm ngay|xoá, không bấm liên kết#Xin mật khẩu, mã xác nhận|không đưa cho bất kì ai#Bạn thân vay tiền qua tin nhắn|gọi điện hỏi lại bạn#Bị dọa, bị nói xấu|chụp lại, báo bố mẹ và thầy cô
 6.09+thu=Cùng bố mẹ xem lại mật khẩu nhà mình: có dài từ 12 kí tự không, có dùng chung một mật khẩu cho nhiều nơi không?
-6.09+nham=Có phần mềm diệt virus rồi thì bấm gì cũng được.|Nó không chặn được lời lừa đảo. Em tự gõ mật khẩu ra thì không phần mềm nào cứu kịp.
+6.09+nham=Chỉ mật khẩu mới cần giữ kín, còn số điện thoại đăng lên cũng được.|Số điện thoại, địa chỉ, ảnh chụp nhà đều là thông tin cá nhân. Kẻ xấu có thể dùng để lừa hoặc tìm đến em.
 6.10/4.2=Mỗi nhánh một màu, nhìn màu là nhớ ra ý.
 6.10/4.3=Thấy nhánh nào còn trống là biết cần nghĩ thêm.
 6.10/6.1=Ô ở giữa màn hình, gõ ngắn gọn.
@@ -127,14 +130,17 @@
 6.12/3.2=Lưới ô sáng lên theo tay em.
 6.12/3.3=Nhấn Tab để nhảy sang ô kế bên.
 6.12/4.2=Chọn hàng, cột trước. Phím Delete chỉ xoá chữ, không xoá hàng.
+6.12/4.1=Thêm hàng bằng Insert Above hoặc Below, thêm cột bằng Insert Left hoặc Right.
 6.12+bang=Sửa bảng#Muốn|Làm#Thêm hàng|Insert Above, Insert Below#Thêm cột|Insert Left, Insert Right#Bỏ hàng, cột|Delete Rows, Delete Columns#Gộp ô tiêu đề|Merge Cells#Thêm hàng ở cuối thật nhanh|Tab ở ô cuối cùng
 6.12+thu=Đổi thời khoá biểu của lớp từ đoạn văn thành bảng. Cần mấy hàng, mấy cột?
 6.12+nham=Bảng lúc nào cũng tốt hơn đoạn văn.|Bảng hợp để so sánh nhiều thứ theo cùng tiêu chí. Kể chuyện, giải thích thì vẫn cần đoạn văn.
 6.13/1.1=Ô tìm kiếm hiện ra bên trái màn hình.
 6.13/2.1=Hộp thoại có hai ô: từ cũ và từ mới.
+6.13/2.3=Ô Replace with gõ sữa tươi.
+6.13/2.4=Nháy Replace để đổi từng chỗ, hoặc Replace All để đổi tất cả.
 6.13+bang=Các lựa chọn khi tìm#Lựa chọn|Tác dụng#Find Next|nhảy tới chỗ kế tiếp#Match case|phân biệt chữ hoa, chữ thường#Find whole words only|chỉ khớp cả từ, "An" không dính "Anh"#Replace|đổi chỗ đang chọn#Replace All|đổi tất cả, báo số chỗ đã đổi
 6.13+thu=Trong một bài dài, đếm xem em lặp từ "rất" bao nhiêu lần chỉ bằng Ctrl+F.
-6.13+nham=Replace All luôn an toàn.|Đổi "An" thành "Bình" thì "Lan" hoá ra "LBình". Hãy chọn khớp cả từ và phân biệt chữ hoa.
+6.13+nham=Lỡ bấm Replace All bị đổi nhầm thì phải tự sửa lại từng chữ.|Nhấn Ctrl+Z ngay để hoàn tác cả lượt thay thế vừa rồi, rồi kiểm tra lại trước khi thay.
 6.14/1.1=Gom về một thư mục, đánh số thứ tự 01, 02, 03.
 6.14/1.2=Làm sau khi biết tên sổ và ảnh lớp.
 6.14/1.4=Nhờ một bạn chưa đọc bao giờ soát giúp.
@@ -144,7 +150,7 @@
 6.14/5.3=In thử một trang trước khi in cả cuốn.
 6.14+bang=Bảng kiểm trước khi in#Mục|Đạt khi#Phông chữ|cả cuốn cùng một phông#Cỡ chữ|tiêu đề bằng nhau, nội dung bằng nhau#Ảnh|rõ mặt, có tên bên dưới#Số trang|liên tục từ đầu tới cuối#Chính tả|không còn gạch đỏ nào chưa xem
 6.14+thu=Phân công nhóm bốn bạn làm sổ lưu niệm trong một tuần: ai làm gì, xong ngày nào?
-6.14+nham=Ghép tệp xong là in được ngay.|Mỗi phần một phông, một cỡ. Phải làm cho giống nhau rồi mới in.
+6.14+nham=Dùng Text from File sẽ làm mất các tệp gốc của các bạn.|Lệnh này chỉ chép nội dung vào tệp chung, các tệp gốc trong thư mục vẫn còn nguyên.
 6.15/2.1=Thứ em có trước khi bắt đầu.
 6.15/2.2=Thứ phải có khi làm xong.
 6.15/3.1=Ví dụ a = 8, b = 6.
@@ -173,14 +179,14 @@
 6.16/4.2=Mỗi lượt đều tiến gần tới lúc dừng.
 6.16+bang=Ba cấu trúc#Cấu trúc|Câu mẫu|Ví dụ#Tuần tự|làm A rồi làm B|đánh răng rồi rửa mặt#Rẽ nhánh|nếu… thì… (nếu không thì…)|nếu mưa thì mang ô#Lặp|lặp tới khi…|rửa bát tới khi hết
 6.16+thu=Tìm đủ ba cấu trúc trong việc nấu một nồi cơm.
-6.16+nham=Lặp nghĩa là làm mãi mãi.|Lặp đúng thì luôn có điều kiện dừng. Quên điều kiện, robot chạy tới hết pin.
+6.16+nham=Một thuật toán chỉ dùng được một cấu trúc, không ghép chung với nhau.|Các cấu trúc lồng vào nhau được. Trong vòng lặp rửa bát vẫn có rẽ nhánh: bát còn bẩn thì rửa lại.
 6.17/2.1=Có gì, cần tìm gì?
 6.17/2.2=Viết ra giấy từng bước, đọc lại thử.
 6.17/2.3=Mỗi bước đổi thành một hai khối lệnh.
 6.17/2.4=Thử với số dễ tính nhẩm để biết đúng hay sai.
 6.17/4.1=Có thể viết bằng lời, bằng sơ đồ, bằng tiếng Việt.
 6.17/4.2=Cùng thuật toán ấy, viết bằng Scratch hay Python đều được.
-6.17+bang=Từ thuật toán sang khối lệnh#Bước trong thuật toán|Khối lệnh#Nhập a|hỏi … và đợi#Tổng = a + b|đặt Tổng thành a + b#Trung bình = Tổng : 2|đặt TB thành Tổng / 2#Báo kết quả|nói TB
+6.17+bang=Từ thuật toán sang khối lệnh#Bước trong thuật toán|Khối lệnh#Nhập a, b|hỏi … và đợi#Tổng = a + b|đặt Tổng thành a + b#Trung bình = Tổng : 2|đặt TB thành Tổng / 2#Báo kết quả|nói TB
 6.17+thu=Sửa chương trình để tính trung bình của ba số. Phải đổi mấy khối?
 6.17+nham=Chương trình chạy được là đúng.|Chạy không báo lỗi vẫn có thể ra số sai. Thử với số em tự tính được.
 6.08/2.1=Vài giây là tới, gửi một lần cho cả lớp, kèm được tệp.
